@@ -39,10 +39,10 @@ Ex: Se tenho Força 1, minha Porrada é 2. Ou seja, para acertar alguém com Con
 ## Cenário
 
 *Atirar Copo:*
-Ao segurar um copo ou outro objeto pequeno que pode ser arremessado, rode 1d4, em um 3 ou um 4, você atinge o alvo e pode rodar um acerto certo contra ele
+Ao segurar um copo ou outro objeto pequeno que possa ser arremessado, role 1d4. Com um resultado 3 ou 4, você atinge o alvo.
 
 *Utilizar Objeto para Bater:*
-Ao utilizar um objeto como uma cadeira ou um copo para atingir seu alvo você aumenta em um o número da sua Porrada
+Ao utilizar um objeto, como uma cadeira ou um copo, para atingir seu alvo, você aumenta em 1 o valor da sua Porrada.
 
 *Se proteger Utilizando Objeto Grande:*
 Enquanto segura um objeto grande, como uma cadeira, você recebe um aumento de tipo de dado. Ex: de 1d6 vai para um 1d8
