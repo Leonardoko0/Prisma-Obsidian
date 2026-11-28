@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -256,8 +256,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "247047f17dd9eeb3",
+  "active": "bfe5de59d2c6429b",
   "lastOpenFiles": [
+    "Cenas Furtivas.md",
     "Lista de Oq Fazer.md",
     "Cenas.md",
     "Rpg/Regras/Combate.md",
@@ -266,7 +267,6 @@
     "Perseguição.md",
     "Cenas Briga de Bar.md",
     "Cartas de Fuga.md",
-    "Cenas Furtivas.md",
     "Lucky 44.md",
     "Sistema de Salas.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
