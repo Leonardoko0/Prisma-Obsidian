@@ -10,5 +10,11 @@ Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais/pontos para 
 ### Ponto Secundário
 Normalmente existem entre 3 pontos ou 5, sendo que 3 ou menos desses pontos os players podem olhar logo de inicio, já os outros só podem ser investigados partindo de outro ponto de investigação.
 
-Apenas um player pode investiga um ponto secundário por vez, porém um outro jogador pode auxiliar. Para isso o teste do auxiliar é divido em 4 para cima, ou seja, um 18 se torna 5
+Apenas um player pode investiga um ponto secundário por vez, porém um outro jogador pode auxiliar. Para isso o teste do auxiliar é divido em 2 para cima, ou seja, um 17 se torna 9.
+
+
+|     |     |
+| --- | --- |
+|     |     |
+
 ### Ponto Principal
