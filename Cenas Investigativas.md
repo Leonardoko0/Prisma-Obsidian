@@ -34,4 +34,5 @@ Você segue várias pequenas pistas que te levam para a pista que aconteceu ante
 Você segue várias pequenas pistas que te levam para a pista que aconteceu posteriormente a isso ou ao mesmo tempo.
 
 *Recriar cena específica* (DT 10)
+Você junta todas as informações
 ### Ponto Principal
