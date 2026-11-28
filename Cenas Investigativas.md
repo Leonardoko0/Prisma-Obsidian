@@ -5,4 +5,4 @@ Uma Investigação é a um aspecto bem importante para qualquer um que queira de
 Investigações são divididas em: Cenas Alvo e Elos
 
 ## Cenas Alvo
-Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais pa
+Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais/pontos para os jogadores investigarem e receberem informações sobre isso
