@@ -28,7 +28,7 @@ Algumas dessas ações precisam que você tenha ido bem na investigação para s
 
 *Ir para ponto anterior a esse acontecimento* (DT 5)
 
-*Ir para ponto posterior a esse acontecimento*
+*Ir para ponto posterior a esse acontecimento* (DT 5)
 
-*Recriar cena específica*
+*Recriar cena específica* (DT 10)
 ### Ponto Principal
