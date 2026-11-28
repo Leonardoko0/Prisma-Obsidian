@@ -24,7 +24,8 @@ Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição
 Algumas dessas ações precisam que você tenha ido bem na investigação para serem desbloqueadas, suas DTs extra estão do lado de seu nome
 #### **Adendo**
 
-*Receber Elo*
+*Receber Elo* (Ganha por padrão DT+5)
+Ao 
 
 *Ir para ponto anterior a esse acontecimento* (DT 5)
 
