@@ -45,3 +45,5 @@ Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 
 | difícil  | 35  |
 | Detetive | 45  |
 |  Oculus  | 60  |
+
+Ao passar da Dt, 
