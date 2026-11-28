@@ -20,5 +20,5 @@ DTs para pontos
 | difícil  | 15  |
 | Detetive | 20  |
 Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição do que seu personagem vê e também todos os investigadores principais recebem +1d20 na investigação do ponto principal, isso é acumulável. Além disso você também pode fazer algumas ações nesse ponto
-####  
+#### Adento   
 ### Ponto Principal
