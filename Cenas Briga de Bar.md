@@ -9,7 +9,9 @@
 "Um grupo se aproxima com intenções maliciosas e então começam a chantegear o homem que no mesmo momento lança um golpe com um copo na mão e deixa o homem inconciênte"
 
 O sistema de briga de bar é uma mecânica feita para quando não se tem real inteções de matar alguém enquanto essas duas pessoas brigam até suas forças acabarem dentro de um bar qualquer.
-Todo o combate é baseado em dois atributos: Con e For, além disso todo o cenário conta com várias coisas para deixar tudo isso mais interesante.
+Todo o combate é baseado em dois atributos: Con e For, além disso todo o cenário conta com várias coisas para deixar tudo isso mais interessante.
+
+Existem dois Atributos no combate, A Cabeça-dura e A Porrada
 
 
 |  Status  | Cabeça-dura |
