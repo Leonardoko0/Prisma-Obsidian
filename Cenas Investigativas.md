@@ -8,5 +8,5 @@ Investigações são divididas em: Cenas Alvo e Elos
 Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais/pontos para os jogadores investigarem e receberem informações sobre isso. Esses locais são divididos em vários locais secundários e um ou poucos principais na mesma localidade.
 
 ### Ponto Secundário
-Normalmente existem 3 pontos 
+Normalmente existem 3 pontos ou 5, sendo que 3 desses pontos os players podem  
 ### Ponto Principal
