@@ -37,4 +37,10 @@ Você junta todas as informações da cena e então recria a mesma. Com isso voc
 ### Ponto Principal
 Normalmente existem 1 ou 2  pontos, eles são investigações mais extensas e é aqui onde os jogadores vão tirar boa parte dos acontecimentos e Elos. Por padrão, dois jogares serão os investigadores principais, enquanto os outros dois serão auxiliares e seus resultados serão divididos pela metade.
 
-Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 acumul
+Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 acumulável. e então todos devem rodar investigação e somar seus testes.
+
+|  Fácil   |  5  |
+| :------: | :-: |
+|  Padrão  | 10  |
+| difícil  | 15  |
+| Detetive | 20  |
