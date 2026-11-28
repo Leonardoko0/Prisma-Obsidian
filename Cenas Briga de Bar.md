@@ -1,12 +1,12 @@
 #Regras [[Cenas]]
 
-"Um homem entra pela velha porta de madeira, no melhor estilo Velho Oeste, Ele caminha até o balcão como se ninguém ao seu redor importasse"
+"Um homem entra pela velha porta de madeira, no melhor estilo Velho Oeste possível, Ele caminha até o balcão como se ninguém ao seu redor importasse"
 
 "Todos ao redor começam a olhar para aquele estranho homem, desarmado e carregando apenas um saco de unidades"
 
 "O homem se senta e pede bebidas pra si"
 
-"Um grupo se aproxima com intenções maliciosas e começa a "conversar". No mesmo instante, o homem levanta e desfere uma porrada com o copo que tinha em mãos, deixando um dos tolos inconsciente"
+"Um grupo se aproxima com intenções maliciosas e começa a "conversar". No mesmo instante, o homem levanta e desfere uma porrada com o copo que tinha em mãos, deixando um dos tolos inconsciente na mesma hora"
 
 O sistema de Briga de Bar é uma mecânica criada para situações em que não há intenções reais de matar alguém, e duas pessoas que acabam entrando em uma briga até que suas forças se esgotem, dentro de um bar qualquer..
 
