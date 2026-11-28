@@ -12,9 +12,10 @@ Normalmente existem entre 3 pontos ou 5, sendo que 3 ou menos desses pontos os p
 
 Apenas um player pode investiga um ponto secundário por vez, porém um outro jogador pode auxiliar. Para isso o teste do auxiliar é divido em 2 para cima, ou seja, um 17 se torna 9.
 
+DTs para pontos 
 
-|     |     |
-| --- | --- |
-|     |     |
+| Fácil |     |
+| ----- | --- |
+|       |     |
 
 ### Ponto Principal
