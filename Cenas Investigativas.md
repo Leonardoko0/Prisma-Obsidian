@@ -47,4 +47,6 @@ Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 
 
 Ao passar da DT, os jogares vão receber uma grande descrição das coisas que percebem e receberam uma quantidade de elos por isso. Além disso toda a Cena Alvo pode ser recriada se o resultado do teste for superior em 10 da DT. 
 ## Elos
-Elos são pontos de histórias ou de informações que ajudam a resolver uma investigação maior e mais complexa. Eles podem variar de diversas formas, podem ser boatos ou até mesmo o formato da sola do sapato que voc
+Elos são pontos de histórias ou de informações que ajudam a resolver uma investigação maior e mais complexa. Eles podem variar de diversas formas, podem ser boatos ou até mesmo o formato da sola do sapato que você descobriu em uma pegada enlamaçada em uma cena alvo.
+
+Existem dois i
