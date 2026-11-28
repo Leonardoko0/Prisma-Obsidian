@@ -14,8 +14,10 @@ Apenas um player pode investiga um ponto secundário por vez, porém um outro jo
 
 DTs para pontos 
 
-| Fácil |     |
-| ----- | --- |
-|       |     |
+|  Fácil   |  5  |
+| :------: | :-: |
+|  Padrão  |     |
+| difícil  |     |
+| Detetive |     |
 
 ### Ponto Principal
