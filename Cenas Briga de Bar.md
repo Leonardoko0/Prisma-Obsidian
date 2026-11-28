@@ -41,4 +41,4 @@ Ao segurar um copo ou outro objeto pequeno que pode ser arremessado, rode 1d4, e
 Ao utilizar um objeto como uma cadeira ou um copo para atingir seu alvo você aumenta em um o número da sua Porrada
 
 *Se proteger Utilizando Objeto Grande:*
-Enquanto segura um objeto grande, como uma cadeira, você
+Enquanto segura um objeto grande, como uma cadeira, você recebe um aumento de tipo de dado. Ex: de 1d6 vai para um 1d8
