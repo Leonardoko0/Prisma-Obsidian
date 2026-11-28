@@ -16,8 +16,7 @@ Existem dois atributos durante o combate: Cabeça-dura e Porrada, medidos por Co
 
 A Cabeça-dura determina o dado que o alvo deverá rolar quando for atingido por um ataque. Já a Porrada determina quantos resultados finais devem ser retirados do dado de Cabeça-dura.
 
-**Exemplo:** Se tenho Força 1, minha Porrada é 2. Ou seja, para acertar alguém com Constituição 3 (1d10), devo obter um resultado entre 9 e 10.
-
+Ex: Se tenho Força 1, minha Porrada é 2. Ou seja, para acertar alguém com Constituição 3 (1d10), tenho que tirar um resultado entre 9 e 10.
 
 |  Status  | Cabeça-dura |
 | :------: | :---------: |
