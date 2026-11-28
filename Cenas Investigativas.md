@@ -3,3 +3,6 @@
 Uma Investigação é a um aspecto bem importante para qualquer um que queira descobrir a podridão que são os seres pensantes, e você meu caro amigo, é mais um olhando todos esses problemas enquanto não pode fazer nada. Bem vindo ao mundo real
 
 Investigações são divididas em: Cenas Alvo e Elos
+
+## Cenas Alvo
+Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais pa
