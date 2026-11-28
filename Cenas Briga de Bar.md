@@ -36,4 +36,5 @@ Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido po
 
 *Atirar Copo:*
 
-*Uti*
+*Utilizar Objeto para Bater*
+
