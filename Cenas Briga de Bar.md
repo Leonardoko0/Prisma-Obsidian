@@ -10,7 +10,13 @@
 
 O sistema de Briga de Bar é uma mecânica criada para situações em que não há intenções reais de matar alguém, e duas pessoas que acabam entrando em uma briga até que suas forças se esgotem, dentro de um bar qualquer..
 
-Todo o combate é baseado em dois atributos: Constituição (Con) e Força (For). Além disso, o próprio cenário tem com vários elementos que podem ser usados para tornar a luta mais interessantes.
+Todo o combate é baseado em dois atributos: Constituição (Con) e Força (For). Além disso, o próprio cenário tem com vários elementos que podem ser usados para tornar a luta mais interessante.
+
+Existem dois atributos durante o combate: Cabeça-dura e Porrada, medidos por Constituição e Força, respectivamente.
+
+A Cabeça-dura determina o dado que o alvo deverá rolar quando for atingido por um ataque. Já a Porrada determina quantos resultados finais devem ser retirados do dado de Cabeça-dura.
+
+**Exemplo:** Se tenho Força 1, minha Porrada é 2. Ou seja, para acertar alguém com Constituição 3 (1d10), devo obter um resultado entre 9 e 10.
 
 
 |  Status  | Cabeça-dura |
