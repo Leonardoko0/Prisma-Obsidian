@@ -33,6 +33,6 @@ Você segue várias pequenas pistas que te levam para a pista que aconteceu ante
 *Ir para ponto posterior a esse acontecimento* (DT 5)
 Você segue várias pequenas pistas que te levam para a pista que aconteceu posteriormente a isso ou ao mesmo tempo.
 
-*Recriar cena específica* (DT 10)
-Você junta todas as informações
+*Recriar cena específica* (DT 10 grátis)
+Você junta todas as informações da cena e então recria a mesma. Com isso você pode 
 ### Ponto Principal
