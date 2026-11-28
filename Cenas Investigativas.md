@@ -51,5 +51,5 @@ Elos são pontos de histórias ou de informações que ajudam a resolver uma inv
 
 Existem dois tipos de Elos, os Elos Pontes e o Elos Vantajosos
 ### Elos Pontes
-Elos Pontes são pontos que ajudam na investigação de forma direta. Um corte em um corpo 
+Elos Pontes são pontos que ajudam na investigação de forma direta. Um corte em um corpo faz você descobrir a arma utilizada no crime, e ao 
 ### Elos Vantajosos
