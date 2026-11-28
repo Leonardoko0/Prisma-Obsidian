@@ -35,6 +35,7 @@ Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido po
 ## Cenário
 
 *Atirar Copo:*
+Ao segurar um copo ou outro objeto pequeno que pode ser arremessado, rode 1d4, em um 3 ou um 4, voc
 
 *Utilizar Objeto para Bater:*
 
