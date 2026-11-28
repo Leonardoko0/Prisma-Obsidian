@@ -6,4 +6,6 @@
 
 "O homem se senta e pede bebidas pra si mesmo"
 
-"Um grupo se aproxima com intenções maliciosas e então começam a chantegear o homem que no mesmo momento lança um golpe com "
+"Um grupo se aproxima com intenções maliciosas e então começam a chantegear o homem que no mesmo momento lança um golpe com um copo na mão e deixa o homem inconciênte"
+
+O sistema de briga de bar é uma mecânica feita para quando não se tem real inteções de matar alguém enquanto essas duas pessoas brigam até suas forças acabar
