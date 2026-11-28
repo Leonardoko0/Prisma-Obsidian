@@ -23,7 +23,6 @@ Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição
 
 Algumas dessas ações precisam que você tenha ido bem na investigação para serem desbloqueadas, suas DTs extra estão do lado de seu nome
 #### **Adendo**
-
 *Receber Elo* (Ganha por padrão DT+5)
 Você pode aprofundar seus pensamentos e receber um tipo de Elo
 
@@ -33,6 +32,6 @@ Você segue várias pequenas pistas que te levam para a pista que aconteceu ante
 *Ir para ponto posterior a esse acontecimento* (DT 5)
 Você segue várias pequenas pistas que te levam para a pista que aconteceu posteriormente a isso ou ao mesmo tempo.
 
-*Recriar cena específica* (Apenas +DT 10 egrátis)
+*Recriar cena específica* (Apenas +DT 10 e grátis)
 Você junta todas as informações da cena e então recria a mesma. Com isso você pode receber um Elo Ponte
 ### Ponto Principal
