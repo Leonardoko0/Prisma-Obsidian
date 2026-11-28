@@ -11,7 +11,7 @@
 O sistema de briga de bar é uma mecânica feita para quando não se tem real inteções de matar alguém enquanto essas duas pessoas brigam até suas forças acabarem dentro de um bar qualquer.
 Todo o combate é baseado em dois atributos: Con e For, além disso todo o cenário conta com várias coisas para deixar tudo isso mais interessante.
 
-Existem dois Atributos no combate, A Cabeça-dura e A Porrada
+Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido por Con e For respectivamente. Cabeça-dura mede o dado que o al
 
 
 |  Status  | Cabeça-dura |
