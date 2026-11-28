@@ -28,8 +28,10 @@ Algumas dessas ações precisam que você tenha ido bem na investigação para s
 Você pode aprofundar seus pensamentos e receber um tipo de Elo
 
 *Ir para ponto anterior a esse acontecimento* (DT 5)
-Você segue várias pequenas pistas que te levam para a pista que aconteceu anteri
+Você segue várias pequenas pistas que te levam para a pista que aconteceu anteriormente a isso ou ao mesmo tempo.
+
 *Ir para ponto posterior a esse acontecimento* (DT 5)
+Você segue várias pequenas pistas que te levam para a pista que aconteceu posteriormente a isso ou ao mesmo tempo.
 
 *Recriar cena específica* (DT 10)
 ### Ponto Principal
