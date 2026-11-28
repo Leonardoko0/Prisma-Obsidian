@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -256,16 +256,16 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "247047f17dd9eeb3",
+  "active": "e2be67a6d0e7161e",
   "lastOpenFiles": [
-    "Cenas Briga de Bar.md",
-    "Cenas Investigativas.md",
     "Lista de Oq Fazer.md",
     "Cenas Furtivas.md",
+    "Cenas Investigativas.md",
+    "Perseguição.md",
+    "Cenas Briga de Bar.md",
     "Cenas.md",
     "Rpg/Regras/Combate.md",
     "Rpg/Regras/Regras.md",
-    "Perseguição.md",
     "Cartas de Fuga.md",
     "Lucky 44.md",
     "Sistema de Salas.md",
