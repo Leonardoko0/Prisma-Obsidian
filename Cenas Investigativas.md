@@ -20,11 +20,13 @@ DTs para pontos
 | difícil  | 15  |
 | Detetive | 20  |
 Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição do que seu personagem vê e também todos os investigadores principais recebem +1d20 na investigação do ponto principal, isso é acumulável. Além disso você também pode fazer algumas ações nesse ponto
+
+Algumas dessas ações precisam que você tenha ido bem na investigação para serem desbloqueadas, suas DTs extra estão do lado de seu nome
 #### **Adendo**
 
 *Receber Elo*
 
-*Ir para ponto anterior a esse acontecimento* (DT)
+*Ir para ponto anterior a esse acontecimento* (DT 5)
 
 *Ir para ponto posterior a esse acontecimento*
 
