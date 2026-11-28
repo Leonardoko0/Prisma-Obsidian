@@ -46,4 +46,4 @@ Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 
 | Detetive | 45  |
 |  Oculus  | 60  |
 
-Ao passar da DT, os jogares vão receber uma grande descrição das coisas que percebem e receberam uma quantidade de elos por isso. além disso toda a cena alvo pode ser reescrita
+Ao passar da DT, os jogares vão receber uma grande descrição das coisas que percebem e receberam uma quantidade de elos por isso. Além disso toda a Cena Alvo pode ser recriada se o resultado do teste for superior em 10 da DT. 
