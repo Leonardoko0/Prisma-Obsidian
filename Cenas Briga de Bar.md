@@ -35,7 +35,6 @@ Ex: Se tenho Força 1, minha Porrada é 2. Ou seja, para acertar alguém com Con
 |  For 3   |      3      |
 |  For 4   |      3      |
 |  For 5   |      4      |
-
 ## Cenário
 
 *Atirar Copo:*

@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -256,10 +256,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "bfe5de59d2c6429b",
+  "active": "e2be67a6d0e7161e",
   "lastOpenFiles": [
-    "Lista de Oq Fazer.md",
     "Cenas Briga de Bar.md",
+    "Lista de Oq Fazer.md",
     "Cenas Furtivas.md",
     "Cenas.md",
     "Rpg/Regras/Combate.md",
