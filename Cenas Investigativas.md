@@ -3,7 +3,6 @@
 Uma Investigação é a um aspecto bem importante para qualquer um que queira descobrir a podridão que são os seres pensantes, e você meu caro amigo, é mais um olhando todos esses problemas enquanto não pode fazer nada. Bem vindo ao mundo real
 
 Investigações são divididas em: Cenas Alvo e Elos
-
 ## Cenas Alvo
 Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais/pontos para os jogadores investigarem e receberem informações sobre isso. Esses locais são divididos em vários locais secundários e um ou poucos principais na mesma localidade.
 
@@ -47,3 +46,5 @@ Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 
 |  Oculus  | 60  |
 
 Ao passar da DT, os jogares vão receber uma grande descrição das coisas que percebem e receberam uma quantidade de elos por isso. Além disso toda a Cena Alvo pode ser recriada se o resultado do teste for superior em 10 da DT. 
+## Elos
+Elos são pontos de histórias ou de informações
