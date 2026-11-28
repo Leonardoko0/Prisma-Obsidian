@@ -4,4 +4,6 @@
 
 "Todos ao arredor estão olhando para estranho homem sem armas e só com um saco de unidades"
 
-"O homem se sen"
+"O homem se senta e pede bebidas pra si mesmo"
+
+"Um grupo se aproxima com intenções maliciosas e então começam a chantegear o homem que no mesmo momento lança um golpe com "
