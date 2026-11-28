@@ -49,4 +49,6 @@ Ao passar da DT, os jogares vão receber uma grande descrição das coisas que p
 ## Elos
 Elos são pontos de histórias ou de informações que ajudam a resolver uma investigação maior e mais complexa. Eles podem variar de diversas formas, podem ser boatos ou até mesmo o formato da sola do sapato que você descobriu em uma pegada enlamaçada em uma cena alvo.
 
-Existem dois tipos de Elos, os Elos Pontes e o Elos Avantajada 
+Existem dois tipos de Elos, os Elos Pontes e o Elos Vantajosos
+### Elos Pontes
+### Elos Vantajosos
