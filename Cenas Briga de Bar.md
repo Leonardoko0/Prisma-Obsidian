@@ -11,7 +11,7 @@
 O sistema de briga de bar é uma mecânica feita para quando não se tem real inteções de matar alguém enquanto essas duas pessoas brigam até suas forças acabarem dentro de um bar qualquer.
 Todo o combate é baseado em dois atributos: Con e For, além disso todo o cenário conta com várias coisas para deixar tudo isso mais interessante.
 
-Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido por Con e For respectivamente. Cabeça-dura mede o dado que o alvo rodará quando atingir você e a Porrada mede quantos números finais o alvo deve retirar no dado de cabeça dura. Ex eu tenho For 1, ou seja para acertar alguém com Con 3 eu devo tirar
+Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido por Con e For respectivamente. Cabeça-dura mede o dado que o alvo rodará quando atingir você e a Porrada mede quantos números finais o alvo deve retirar no dado de cabeça dura. Ex eu tenho For 1, ou seja, para acertar alguém com Con 3 eu devo tirar 9 ou 10
 
 
 |  Status  | Cabeça-dura |
@@ -31,3 +31,9 @@ Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido po
 |  For 3   |      3      |
 |  For 4   |      3      |
 |  For 5   |      4      |
+
+## Cenário
+
+*Atirar Copo:*
+
+*Uti*
