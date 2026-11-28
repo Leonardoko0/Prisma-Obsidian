@@ -1,11 +1,12 @@
 #Prisma [[Prisma]]
 - ~~Terminar as Cartas de Tarot~~
 - ~~Terminar de balancear os Aparatos ~~
+- Anotar Sistema de Briga de Bar
+- Anotar Sistema de Investigação
 - Implantes
 - Novos Itens Gerais e Operacionais (Slints para ossos, bandagens)
 - Efeitos Status
 - Dinheiro: Explicar relativamente o custo das coisas e explicar pontos de influencia
-- Anotar Sistema de Briga de Bar
 - Fazer algumas novas armas (Arco e blá blá blá)
 - Terminar os Tipos de Dano
 - Terminar o Sistema de Salas
