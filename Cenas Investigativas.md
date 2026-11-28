@@ -16,8 +16,8 @@ DTs para pontos
 
 |  Fácil   |  5  |
 | :------: | :-: |
-|  Padrão  |     |
-| difícil  |     |
-| Detetive |     |
+|  Padrão  | 10  |
+| difícil  | 15  |
+| Detetive | 20  |
 
 ### Ponto Principal
