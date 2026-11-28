@@ -1,4 +1,4 @@
-#Regras [[Regras]]
+#Regras [[Cenas]]
 
 No inicio de uma cena furtiva todos rodam um de 100 e adicionam seus bonus que são modificados. Esse será o seu nível de "**Sombra**" e não pode passar de 100
 
