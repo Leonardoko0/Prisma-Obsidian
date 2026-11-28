@@ -39,8 +39,9 @@ Normalmente existem 1 ou 2  pontos, eles são investigações mais extensas e é
 
 Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 acumulável. e então todos devem rodar investigação e somar seus testes.
 
-|  Fácil   |  5  |
+|  Fácil   | 15  |
 | :------: | :-: |
-|  Padrão  | 10  |
-| difícil  | 15  |
-| Detetive | 20  |
+|  Padrão  | 25  |
+| difícil  | 35  |
+| Detetive | 45  |
+|  Oculus  | 60  |
