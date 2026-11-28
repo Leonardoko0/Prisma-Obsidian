@@ -19,5 +19,5 @@ DTs para pontos
 |  Padrão  | 10  |
 | difícil  | 15  |
 | Detetive | 20  |
-Toda vez que completar
+Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição do que seu personagem vê
 ### Ponto Principal
