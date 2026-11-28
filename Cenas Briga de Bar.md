@@ -8,9 +8,9 @@
 
 "Um grupo se aproxima com intenções maliciosas e começa a "conversar". No mesmo instante, o homem levanta e desfere uma porrada com o copo que tinha em mãos, deixando um dos tolos inconsciente"
 
-O sistema de Briga de Bar é uma mecânica criada para situações em que não há intenções reais de matar alguém, e duas pessoas acabam entrando em uma briga até que suas forças se esgotem, dentro de um bar qualquer..
+O sistema de Briga de Bar é uma mecânica criada para situações em que não há intenções reais de matar alguém, e duas pessoas que acabam entrando em uma briga até que suas forças se esgotem, dentro de um bar qualquer..
 
-Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido por Con e For respectivamente. Cabeça-dura mede o dado que o alvo rodará quando atingir você e a Porrada mede quantos números finais o alvo deve retirar no dado de cabeça dura. Ex eu tenho For 1, ou seja, para acertar alguém com Con 3 eu devo tirar 9 ou 10
+Todo o combate é baseado em dois atributos: Constituição (Con) e Força (For). Além disso, o próprio cenário tem com vários elementos que podem ser usados para tornar a luta mais interessantes.
 
 
 |  Status  | Cabeça-dura |
