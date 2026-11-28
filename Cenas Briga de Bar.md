@@ -12,20 +12,20 @@ O sistema de briga de bar é uma mecânica feita para quando não se tem real in
 Todo o combate é baseado em dois atributos: Con e For, além disso todo o cenário conta com várias coisas para deixar tudo isso mais interesante.
 
 
-| Status | Cabeça-dura | Desmaio  |
-| ------ | :---------: | :------: |
-| Con    |             |          |
-| Con    |             |          |
-| Con    |             |          |
-| Con    |             |          |
-| Con    |             |          |
-| Con    |             |          |
-| Con    |             |          |
-|        |   Porrada   | Desmaiar |
-|        |     For     |          |
-|        |     For     |          |
-|        |     For     |          |
-|        |     For     |          |
-|        |     For     |          |
-|        |     For     |          |
-|        |     For     |          |
+|  Status  | Cabeça-dura | Desmaio  |
+| :------: | :---------: | :------: |
+| Con -1/- |             |          |
+|  Con 0   |             |          |
+|  Con 1   |             |          |
+|  Con 2   |             |          |
+|  Con 3   |             |          |
+|  Con 4   |             |          |
+|  Con 5   |             |          |
+|    -     |   Porrada   | Desmaiar |
+| For -1/- |             |          |
+|  For 0   |             |          |
+|  For 1   |             |          |
+|  For 2   |             |          |
+|  For 3   |             |          |
+|  For 4   |             |          |
+|   For    |             |          |
