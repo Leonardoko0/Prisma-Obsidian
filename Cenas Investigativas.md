@@ -25,7 +25,7 @@ Algumas dessas ações precisam que você tenha ido bem na investigação para s
 #### **Adendo**
 
 *Receber Elo* (Ganha por padrão DT+5)
-Você pode aprofundar seus penso
+Você pode aprofundar seus pensamentos
 
 *Ir para ponto anterior a esse acontecimento* (DT 5)
 
