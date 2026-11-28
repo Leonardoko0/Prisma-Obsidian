@@ -51,4 +51,5 @@ Elos são pontos de histórias ou de informações que ajudam a resolver uma inv
 
 Existem dois tipos de Elos, os Elos Pontes e o Elos Vantajosos
 ### Elos Pontes
+Elos Pontes são  
 ### Elos Vantajosos
