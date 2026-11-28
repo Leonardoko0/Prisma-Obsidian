@@ -35,6 +35,4 @@ Você segue várias pequenas pistas que te levam para a pista que aconteceu post
 *Recriar cena específica* (Apenas +DT 10 e grátis)
 Você junta todas as informações da cena e então recria a mesma. Com isso você pode receber um Elo Ponte
 ### Ponto Principal
-Normalmente existem 1 ou 2  pontos, eles são investigações mais extensas e é aqui onde os jogadores vão tirar boa parte dos acontecimentos e Elos. Por padrão
-
-Apenas um player pode investiga um ponto secundário por vez, porém um outro jogador pode auxiliar. Para isso o teste do auxiliar é divido em 2 para cima, ou seja, um 17 se torna 9.
+Normalmente existem 1 ou 2  pontos, eles são investigações mais extensas e é aqui onde os jogadores vão tirar boa parte dos acontecimentos e Elos. Por padrão, dois jogares serão os investigadores principais, enquanto os outros dois serão auxiliares e seus resultados serão divididos pela metade
