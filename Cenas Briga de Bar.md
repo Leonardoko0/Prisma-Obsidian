@@ -38,6 +38,7 @@ Existem dois Atributos no combate, A Cabeça-dura e A Porrada, cada um medido po
 Ao segurar um copo ou outro objeto pequeno que pode ser arremessado, rode 1d4, em um 3 ou um 4, você atinge o alvo e pode rodar um acerto certo contra ele
 
 *Utilizar Objeto para Bater:*
-Ao utilizar um objeto como uma cadeira ou um copo para atingir seu alvo, você pode 
+Ao utilizar um objeto como uma cadeira ou um copo para atingir seu alvo você aumenta em um o número da sua Porrada
 
 *Se proteger Utilizando Objeto Grande:*
+Enquanto segura um objeto grande, como uma cadeira, você
