@@ -24,7 +24,9 @@ Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição
 
 *Receber Elo*
 
-*Ir para ponto anterior a esse acontecimento*
+*Ir para ponto anterior a esse acontecimento* (DT)
 
-*Ir para ponto posterior a esse acontec*
+*Ir para ponto posterior a esse acontecimento*
+
+*Recriar cena específica*
 ### Ponto Principal
