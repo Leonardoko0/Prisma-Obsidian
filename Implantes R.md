@@ -5,10 +5,12 @@ As capacidades físicas são muito importantes ao inserir um implante dentro de 
 
 A capacidade física, como a capacidade metal, é um contador definido pelos seus atributos e é ele que define qual é sua capacidade máxima de implantes.
 
-| Atributo |     |
-| -------- | --- |
-|          |     |
-
+| Atributo | Físico |
+| -------- | ------ |
+| Con      | +3     |
+| For      | +2     |
+| Agi      | +1     |
+Ou seja, um personagem com 2 de Con, 1 de For e 3 de Agi
 ## Capacidade Mentais
 ## Anti Metallergia
 ## Vitais Metalacium
