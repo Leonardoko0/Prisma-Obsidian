@@ -62,8 +62,10 @@ Existem dois tipos de Elos, os Elos Pontes e o Elos Vantajosos
 ### Elos Pontes
 Os Elos Pontes são informações que contribuem diretamente para a investigação, são eles que conectam diferentes acontecimentos e descobertas.
 
-Por exemplo, um corte em um corpo pode permitir que você identifique a arma do crime. Ao ver essa mesma arma mais tarde, talvez você possa descobrir onde ela foi comprada ou, quem sabe, utilizando outros Elos Pontes, chegar até o assassino.
-
-Elos Pontes são pontos que ajudam na investigação de forma direta. Um corte em um corpo faz você descobrir a arma utilizada no crime, e ao ver a mesma arma você pode descobrir onde foi comprada ou quem sabe usando outros Elos Pontes você não descubra quem foi o assassino. 
+Por exemplo, um corte em um corpo pode permitir que você identifique a arma do crime. Ao ver essa mesma arma mais tarde, talvez você possa descobrir onde ela foi comprada ou, quem sabe, utilizando outros Elos Pontes, chegar até o assassino.. 
 ### Elos Vantajosos
+Os Elos Vantajosos são informações que não ajudam diretamente ma resolução da investigação, mas podem conceder diferentes vantagens ao investigador.
+
+Por exemplo, encontrar uma marca fumegante no chão permite identificar que a arma utilizada no crime possuía propriedades incandescentes. Com essa informação, você pode se preparar para futuros confrontos, recebendo 5 pontos de resistência contra esse tipo de arma.
+
 Elos Vantajosos são pontos que não ajudam diretamente na investigação, porém pode dar ao investigador vantagem diversas. Um corte fumegante no chão permite que você analise que a arma utilizada no crime foi uma arma incandescente e por isso você receba 5 de resistência contra essa arma 
