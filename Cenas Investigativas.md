@@ -9,9 +9,9 @@ Investigações são divididas em: Cenas Alvo e Elos
 Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais/pontos para os jogadores investigarem e receberem informações sobre isso. Esses locais são divididos em vários locais secundários e um ou poucos principais na mesma localidade.
 
 ### Ponto Secundário
-Normalmente, existem entre 3 e 5 pontos secundários em uma Cena Alvo. Desses, 3 ou menos podem ser investigados pelos jogadores logo no início. Os outro só poderão ser acessados por meio de informações obtidas em outros pontos de investigação.
+Normalmente, existem entre 3 e 5 pontos secundários em uma Cena Alvo. Desses, 3 ou menos podem ser investigados pelos jogadores logo no início. Os outros só poderão ser acessados por meio de outros pontos de investigação.
 
-Apenas um player pode investiga um ponto secundário por vez, porém um outro jogador pode auxiliar. Para isso o teste do auxiliar é divido em 2 para cima, ou seja, um 17 se torna 9.
+Só um jogador pode investigar um ponto secundário por vez, porém outro jogador pode auxiliá-lo. Nesse caso, o resultado do teste do auxiliar será dividido por 2, arredondando para cima. Ou seja, um resultado 17 se torna 9.
 
 DTs para pontos 
 
