@@ -38,7 +38,7 @@ Você junta todas as informações da cena e então recria a mesma. Com isso voc
 ### Ponto Principal
 Normalmente, uma Cena Alvo possui de 1 a 2 pontos principais. Essas investigações são mais extensas e são os locais onde os jogadores vão descobrir boa parte dos acontecimentos e receberão a maior quantidade de Elos.
 
-Por padrão, dois jogadores servem como investigadores principais, enquanto os outros dois atuarão como auxiliares. Os resultados dos testes dos auxiliares serão divididos pela metade.
+Por padrão, todos os jogares rodam 1d20, dois jogadores servem como investigadores principais, enquanto os outros dois atuarão como auxiliares. Os resultados dos testes dos auxiliares serão divididos pela metade.
 (essa quantidade pode mudar dependendo da quantidade de player na mesa)
 
 Sempre que um ponto secundário for concluído, os investigadores principais recebem +1d20 acumulativo em seus testes.
