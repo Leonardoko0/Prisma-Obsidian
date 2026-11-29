@@ -1,1 +1,0 @@
-#Veículo [[Exoveículos]][[Tipos]]
