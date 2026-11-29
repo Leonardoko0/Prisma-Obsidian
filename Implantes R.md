@@ -22,5 +22,8 @@ A capacidade mental, como a capacidade física, é um contador definido pelos se
 |   Int    |   +2   |
 |   Car    |   +1   |
 ## Anti Metallergia
-Um personagem que tenha passado de 50% na contagem física mental começa a ter que consumir remédios Anti Metallergicos que impedem o Vitais Metalacium. Para 
+Um personagem que tenha passado de 50% na contagem física mental começa a ter que consumir remédios Anti Metallergicos que impedem o Vitais Metalacium. 
+
+**Olhar Itens gerais**
 ## Vitais Metalacium
+Vitais Metalacium é um efeito químico físico 
