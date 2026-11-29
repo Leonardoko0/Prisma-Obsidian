@@ -10,7 +10,8 @@ A capacidade física, como a capacidade metal, é um contador definido pelos seu
 | Con      | +3     |
 | For      | +2     |
 | Agi      | +1     |
-Ou seja, um personagem com 2 de Con, 1 de For e 3 de Agi
+Ou seja, um personagem com 2 de Con, 1 de For e 3 de Agi possui: (3x2 + 1x2 + 1x3 = 11 Pontos)
 ## Capacidade Mentais
+
 ## Anti Metallergia
 ## Vitais Metalacium
