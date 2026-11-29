@@ -6,14 +6,21 @@ As capacidades físicas são muito importantes ao inserir um implante dentro de 
 A capacidade física, como a capacidade metal, é um contador definido pelos seus atributos e é ele que define qual é sua capacidade máxima de implantes.
 
 | Atributo | Físico |
-| -------- | ------ |
-| Con      | +3     |
-| For      | +2     |
-| Agi      | +1     |
+| :------: | :----: |
+|   Con    |   +3   |
+|   For    |   +2   |
+|   Agi    |   +1   |
 Ou seja, um personagem com 2 de Con, 1 de For e 3 de Agi possui: (3x2 + 1x2 + 1x3 = 11 Pontos)
 ## Capacidade Mentais
 As capacidade mentais são um aspecto interessante de possuir um implante, apesar dos implantes atacarem o físico, todos os implantes atacam sua mente tanto em um sentido de controlar o implante quanto no sentido de você não enlouquecer.
 
-A capacidade mental, como a capacidade f, é um contador definido pelos seus atributos e é ele que define qual é sua capacidade máxima de implantes.
+A capacidade mental, como a capacidade física, é um contador definido pelos seus atributos e é ele que define qual é sua capacidade máxima de implantes.
+
+| Atributo | Mental |
+| :------: | :----: |
+|   Sen    |   +3   |
+|   Int    |   +2   |
+|   Car    |   +1   |
 ## Anti Metallergia
+Um personagem que 
 ## Vitais Metalacium
