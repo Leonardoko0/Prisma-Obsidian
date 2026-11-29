@@ -13,7 +13,7 @@ Na sua rodada você pode realizar algumas ações sendo elas: Uma ação Padrão
 Lista todas as ações Padrões que você pode realizar custando ou não estâmina
 ## [[Ação de Movimento]]
 Lista todas as ações de Movimento que você pode realizar custando ou não estâmina
-## [[Ação Prismática]]
+## [[ⓧAção Prismática]]
 Descreve as ações Prismáticas e como normalmente podem usadas
 ## [[Reações]]
 Lista todas as Reações padrões que você pode realizar. Sempre custando estâmina
@@ -23,5 +23,5 @@ Explica como funciona a barra de estâmina e alguns outros detalhes
 Explica detalhes das armaduras
 ## [[Combate de Ambiente]]
 Explica como funciona o combate de ambiente
-## [[Tipo de Danos]]
+## [[ⓧTipo de Danos]]
 Lista e conta um pouco sobre os tipos de danos possíveis 
