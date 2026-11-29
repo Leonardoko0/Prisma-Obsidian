@@ -11,7 +11,7 @@ Uma "Cena Alvo" é uma literal cena onde vão possuir alguns locais/pontos para 
 ### Ponto Secundário
 Normalmente, existem entre 3 e 5 pontos secundários em uma Cena Alvo. Desses, 3 ou menos podem ser investigados pelos jogadores logo no início. Os outros só poderão ser acessados por meio de outros pontos de investigação.
 
-Só um jogador pode investigar um ponto secundário por vez, porém outro jogador pode auxiliá-lo. Nesse caso, o resultado do teste do auxiliar será dividido por 2, arredondando para cima. Ou seja, um resultado 17 se torna 9.
+Só um jogador pode investigar um ponto secundário por vez, porém outro jogador pode auxiliá-lo. Nesse caso, o resultado do teste do auxiliar será dividido por 2 e arredondando para cima.
 
 DTs para pontos 
 
@@ -20,7 +20,7 @@ DTs para pontos
 |  Padrão  | 10  |
 | difícil  | 15  |
 | Detetive | 20  |
-Toda vez que completar/passar da DT do ponto, você recebe uma míni descrição do que seu personagem vê e também todos os investigadores principais recebem +1d20 na investigação do ponto principal, isso é acumulável. Além disso você também pode fazer algumas ações nesse ponto
+Sempre que um jogador alcançar ou superar a DT de um ponto secundário, ele recebe uma pequena descrição daquilo que seu personagem consegue perceber. Além disso, todos os investigadores principais recebem +1d20 em seus testes de investigação do ponto principal. Esse bônus é acumulativo.
 
 Algumas dessas ações precisam que você tenha ido bem na investigação para serem desbloqueadas, suas DTs extra estão do lado de seu nome
 #### **Adendo**
