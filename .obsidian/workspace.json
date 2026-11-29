@@ -47,7 +47,8 @@
               "title": "Implantes R"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -199,7 +200,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "129fdb495341a08d",
+  "active": "6d7499d8c82a0b61",
   "lastOpenFiles": [
     "Lista de Oq Fazer.md",
     "Implantes R.md",
