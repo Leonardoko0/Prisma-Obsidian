@@ -20,7 +20,7 @@ DTs para pontos
 |  Padrão  | 10  |
 | difícil  | 15  |
 | Detetive | 20  |
-Sempre que um jogador alcançar ou superar a DT de um ponto secundário, ele recebe uma pequena descrição daquilo que seu personagem consegue perceber. Além disso, todos os investigadores principais recebem +1d20 em seus testes de investigação do ponto principal. Esse bônus é acumulativo.
+Sempre que um jogador alcançar ou superar a DT de um ponto secundário, ele recebe uma pequena descrição daquilo que seu personagem consegue perceber ou intender. Além disso, todos os investigadores principais recebem +1d20 em seus testes de investigação do ponto principal. Esse bônus é acumulativo.
 
 Algumas dessas ações precisam que você tenha ido bem na investigação para serem desbloqueadas, suas DTs extra estão do lado de seu nome
 #### **Adendo**
