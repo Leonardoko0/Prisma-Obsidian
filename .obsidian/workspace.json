@@ -47,8 +47,7 @@
               "title": "Implantes R"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,10 +199,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6d7499d8c82a0b61",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Lista de Oq Fazer.md",
     "Implantes R.md",
+    "Lista de Oq Fazer.md",
     "Influencia no Prisma.md",
     "Cenas.md",
     "Cenas Investigativas.md",

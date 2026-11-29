@@ -26,4 +26,4 @@ Um personagem que tenha passado de 50% na contagem física mental começa a ter 
 
 **Olhar Itens gerais**
 ## Vitais Metalacium
-Vitais Metalacium é um efeito químico físico que no sentido mais literal de todos: *Explode* sua carne em mil pedacinhos. Por sorte esse efeito só ocorre quando um 
+Vitais Metalacium é um efeito químico físico que no sentido mais literal de todos: *Explode* sua carne em mil pedacinhos. Por sorte esse efeito só ocorre quando a capacidade física mental é superada ou quando não se toma remédios Anti Metallergicos por muito tempo e contínua usando uma quantidade grande de implantes.
