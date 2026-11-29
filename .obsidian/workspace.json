@@ -103,8 +103,7 @@
               "title": "Perseguição"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,12 +255,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "e2be67a6d0e7161e",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Cenas Furtivas.md",
-    "Cenas Investigativas.md",
-    "Cenas Briga de Bar.md",
     "Lista de Oq Fazer.md",
+    "Cenas Investigativas.md",
+    "Cenas Furtivas.md",
+    "Cenas Briga de Bar.md",
     "Perseguição.md",
     "Cenas.md",
     "Rpg/Regras/Combate.md",

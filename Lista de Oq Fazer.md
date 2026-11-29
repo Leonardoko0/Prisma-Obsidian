@@ -2,7 +2,7 @@
 - ~~Terminar as Cartas de Tarot~~
 - ~~Terminar de balancear os Aparatos ~~
 - ~~Anotar Sistema de Briga de Bar~~
-- Anotar Sistema de Investigação
+- ~~Anotar Sistema de Investigação~~
 - Implantes
 - Novos Itens Gerais e Operacionais (Slints para ossos, bandagens)
 - Efeitos Status
