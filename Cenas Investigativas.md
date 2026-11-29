@@ -24,7 +24,7 @@ Sempre que um jogador alcançar ou superar a DT de um ponto secundário, ele rec
 
 Além da investigação convencional, os jogadores também podem realizar algumas ações específicas em cada ponto. Algumas dessas ações precisam que você tenha ido bem na investigação para serem desbloqueadas, suas DTs extra estão do lado de seu nome
 #### **Adendo**
-*Receber Elo* (Ganha por padrão DT+5)
+*Receber Elo* (Ganha como ação extra DT+5)
 Você pode aprofundar seus pensamentos e receber um tipo de Elo
 
 *Ir para ponto anterior a esse acontecimento* (DT 5)
@@ -36,7 +36,7 @@ Você segue várias pequenas pistas que te levam para a pista que aconteceu post
 *Recriar cena específica* (Apenas +DT 10 e grátis)
 Você junta todas as informações da cena e então recria a mesma. Com isso você pode receber um Elo Ponte
 ### Ponto Principal
-Normalmente existem 1 ou 2  pontos, eles são investigações mais extensas e é aqui onde os jogadores vão tirar boa parte dos acontecimentos e Elos. Por padrão, dois jogares serão os investigadores principais, enquanto os outros dois serão auxiliares e seus resultados serão divididos pela metade.
+Normalmente, uma Cena Alvo possui de 1 a 2 pontos principais. Essas investigações são mais extensas e são os locais onde os jogadores vão descobrir boa parte dos acontecimentos e receberão a maior quantidade de Elos.
 
 Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 acumulável. e então todos devem rodar investigação e somar seus testes.
 
