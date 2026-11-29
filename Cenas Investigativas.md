@@ -43,7 +43,7 @@ Por padrão, todos os jogares rodam 1d20, dois jogadores servem como investigado
 
 Sempre que um ponto secundário for concluído, os investigadores principais recebem +1d20 acumulativo em seus testes.
 
-Ao iniciar a investigação do ponto principal, todos os jogadores devem realizar seus testes de Investigação e somar os resultados.
+Ao começar a investigação do ponto principal, todos os jogadores devem realizar seus testes de Investigação e somar os resultados.
 
 |  Fácil   | 15  |
 | :------: | :-: |
@@ -56,7 +56,7 @@ Ao alcançar ou superar a DT estabelecida, os jogadores recebem uma descrição 
 
 Além disso, toda a Cena Alvo poderá ser recriada caso o resultado do teste seja pelo menos 10 pontos superior à DT estabelecida.
 ## Elos
-Elos são pontos de histórias ou de informações que ajudam a resolver uma investigação maior e mais complexa. Eles podem variar de diversas formas, podem ser boatos ou até mesmo o formato da sola do sapato que você descobriu em uma pegada enlamaçada em uma cena alvo.
+Os Elos são fragmentos de histórias ou informações que ajudam a solucionar investigações maiores e mais complexas. Eles podem assumir diversas formas, desde simples boatos até detalhes aparentemente insignificantes, como o formato da sola de um sapato identificado em uma pegada enlamaçada durante uma Cena Alvo.
 
 Existem dois tipos de Elos, os Elos Pontes e o Elos Vantajosos
 ### Elos Pontes
