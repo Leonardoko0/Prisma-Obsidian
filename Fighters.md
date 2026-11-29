@@ -1,4 +1,4 @@
-#base [[Sistema de Base]] [[Customização]]
+#base [[ⓧSistema de Base]] [[Customização]]
 # Tamanho
 ## Vectors
 Ocupam um espaço de 1 tile espacial

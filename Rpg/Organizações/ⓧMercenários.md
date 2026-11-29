@@ -1,1 +1,1 @@
-#Mundo [[Organizações e Facções]]
+#Mundo [[ⓧOrganizações e Facções]]

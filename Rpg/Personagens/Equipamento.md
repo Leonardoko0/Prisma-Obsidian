@@ -17,5 +17,5 @@ Cada arma representa uma escolha estratégica. Seu funcionamento, limitações e
 Dominar uma arma não é apenas saber usá-la, mas entender **quando** e **por que** utilizá-la.
 ### [[Aparatos]]
 ### [[Itens Gerais]]
-### [[Implantes]] 
+### [[ⓧImplantes]] 
 ### [[Vestimentas e Armaduras]]
