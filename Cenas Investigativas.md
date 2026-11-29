@@ -56,10 +56,12 @@ Ao alcançar ou superar a DT estabelecida, os jogadores recebem uma descrição 
 
 Além disso, toda a Cena Alvo poderá ser recriada caso o resultado do teste seja pelo menos 10 pontos superior à DT estabelecida.
 ## Elos
-Os Elos são fragmentos de histórias ou informações que ajudam a solucionar investigações maiores e mais complexas. Eles podem assumir diversas formas, desde simples boatos até detalhes aparentemente insignificantes, como o formato da sola de um sapato identificado em uma pegada enlamaçada durante uma Cena Alvo.
+Os Elos são fragmentos de histórias ou informações que ajudam a solucionar investigações maiores e mais complexas. Eles podem ter diversas formas, desde boatos até detalhes como o formato da sola de um sapato encontrado em uma pegada enlamaçada durante uma Cena Alvo.
 
 Existem dois tipos de Elos, os Elos Pontes e o Elos Vantajosos
 ### Elos Pontes
+
+
 Elos Pontes são pontos que ajudam na investigação de forma direta. Um corte em um corpo faz você descobrir a arma utilizada no crime, e ao ver a mesma arma você pode descobrir onde foi comprada ou quem sabe usando outros Elos Pontes você não descubra quem foi o assassino. 
 ### Elos Vantajosos
 Elos Vantajosos são pontos que não ajudam diretamente na investigação, porém pode dar ao investigador vantagem diversas. Um corte fumegante no chão permite que você analise que a arma utilizada no crime foi uma arma incandescente e por isso você receba 5 de resistência contra essa arma 
