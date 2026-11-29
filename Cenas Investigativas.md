@@ -66,6 +66,5 @@ Por exemplo, um corte em um corpo pode permitir que você identifique a arma do 
 ### Elos Vantajosos
 Os Elos Vantajosos são informações que não ajudam diretamente ma resolução da investigação, mas podem conceder diferentes vantagens ao investigador.
 
-Por exemplo, encontrar uma marca fumegante no chão permite identificar que a arma utilizada no crime possuía propriedades incandescentes. Com essa informação, você pode se preparar para futuros confrontos, recebendo 5 pontos de resistência contra esse tipo de arma.
+Por exemplo, Um corte fumegante no chão permite que você analise que a arma utilizada no crime foi uma arma incandescente e por isso você receba 5 de resistência contra essa arma 
 
-Elos Vantajosos são pontos que não ajudam diretamente na investigação, porém pode dar ao investigador vantagem diversas. Um corte fumegante no chão permite que você analise que a arma utilizada no crime foi uma arma incandescente e por isso você receba 5 de resistência contra essa arma 
