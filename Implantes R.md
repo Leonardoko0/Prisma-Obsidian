@@ -3,5 +3,5 @@ Implantes são uma das coisas mais comuns em todo o universo, ou pelo menos em a
 
 ## Capacidades Físicas
 ## Capacidade Mentais
-## 
-##
+## Anti Metallergia
+## Vitais Metalacium
