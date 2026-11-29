@@ -1,4 +1,4 @@
-#Prisma [[Mundo]] [[Regras]] [[Criação De Personagem]] [[Bestiário]]
+#Prisma [[ⓧMundo]] [[Regras]] [[Criação De Personagem]] [[Bestiário]]
 ## Prisma De Onde Veio
 Esse é meu RPG, O Prisma.
 
