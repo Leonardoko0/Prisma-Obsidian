@@ -12,6 +12,6 @@ A capacidade física, como a capacidade metal, é um contador definido pelos seu
 | Agi      | +1     |
 Ou seja, um personagem com 2 de Con, 1 de For e 3 de Agi possui: (3x2 + 1x2 + 1x3 = 11 Pontos)
 ## Capacidade Mentais
-
+As capacidade mentais são um aspecto interessante de possuir um implante, apesar dos implantes atacarem o físico, todos os im
 ## Anti Metallergia
 ## Vitais Metalacium
