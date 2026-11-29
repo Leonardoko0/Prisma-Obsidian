@@ -43,7 +43,7 @@ Por padrão, dois jogadores servem como investigadores principais, enquanto os o
 
 Sempre que um ponto secundário for concluído, os investigadores principais recebem +1d20 acumulativo em seus testes.
 
-Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 acumulável. e então todos devem rodar investigação e somar seus testes.
+Ao iniciar a investigação do ponto principal, todos os jogadores devem realizar seus testes de Investigação e somar os resultados.
 
 |  Fácil   | 15  |
 | :------: | :-: |
@@ -52,7 +52,9 @@ Toda vez que o um Ponto secundário é completo os investigadores recebem +1d20 
 | Detetive | 45  |
 |  Oculus  | 60  |
 
-Ao passar da DT, os jogares vão receber uma grande descrição das coisas que percebem e receberam uma quantidade de Elos por isso. Além disso toda a Cena Alvo pode ser recriada se o resultado do teste for superior em 10 da DT. 
+Ao alcançar ou superar a DT estabelecida, os jogadores recebem uma descrição detalhada daquilo que conseguiram perceber, além de uma quantidade de Elos correspondente à investigação.
+
+Além disso, toda a Cena Alvo poderá ser recriada caso o resultado do teste seja pelo menos 10 pontos superior à DT estabelecida.
 ## Elos
 Elos são pontos de histórias ou de informações que ajudam a resolver uma investigação maior e mais complexa. Eles podem variar de diversas formas, podem ser boatos ou até mesmo o formato da sola do sapato que você descobriu em uma pegada enlamaçada em uma cena alvo.
 
