@@ -52,7 +52,7 @@ Ao iniciar a investigação do ponto principal, todos os jogadores devem realiza
 | Detetive | 45  |
 |  Oculus  | 60  |
 
-Ao alcançar ou superar a DT estabelecida, os jogadores recebem uma descrição detalhada daquilo que conseguiram perceber, além de uma quantidade de Elos correspondente à investigação.
+Ao alcançar ou superar a DT estabelecida, os jogadores recebem uma descrição detalhada daquilo que conseguiram perceber, junto de uma quantidade de Elos dependendo do resultado.
 
 Além disso, toda a Cena Alvo poderá ser recriada caso o resultado do teste seja pelo menos 10 pontos superior à DT estabelecida.
 ## Elos
