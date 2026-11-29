@@ -3,6 +3,7 @@
 - ~~Terminar de balancear os Aparatos ~~
 - ~~Anotar Sistema de Briga de Bar~~
 - ~~Anotar Sistema de Investigação~~
+- ~~Implantes Regra~~
 - Implantes
 - Novos Itens Gerais e Operacionais (Slints para ossos, bandagens)
 - Efeitos Status
