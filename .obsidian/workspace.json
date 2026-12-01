@@ -33,7 +33,8 @@
               "title": "Cenas Furtivas"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,7 +186,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "129fdb495341a08d",
+  "active": "87e8cb7213becdc9",
   "lastOpenFiles": [
     "Cenas Furtivas.md",
     "ⓧJet Ski veloz (Mudar nome).md",
