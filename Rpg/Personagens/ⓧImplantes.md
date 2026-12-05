@@ -1,8 +1,10 @@
 #Personagem [[Equipamento]]
 ## Implantes 
 ### Olho de Gato
-- Físico:
-- 
+- Físico: 1
+- Mental: 3
+- Requerimento: +1 em sentido 
+- Espaço:
 ###
 ###
 ###
