@@ -97,11 +97,27 @@ Uma vez por descanso longo. Você pode anular metade de um dano de queda inferio
 - Espaço: Cabeça (1 Espaço)
 Uma vez por descanso curto. Você pode respirar de baixo de líquidos que possuam oxigênio por uma cena.
 ### Módulo de Alimentação com Especiarias
+- Físico: 2
+- Mental: 5
+- Requerimento: +2
+- Espaço: Cabeça (1 Espaço) 
+###
 - Físico: 
 - Mental: 
 - Requerimento: 
 - Espaço: 
 ###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
 ###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
 ###
-##
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
