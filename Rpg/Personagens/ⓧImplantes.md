@@ -108,7 +108,7 @@ Aumenta sua resistência a bebidas e a picância em 5, além disso permite que v
 - Requerimento: Treinado em Furtividade, +3 em Agilidade 
 - Espaço: Pés
 Em uma cena furtiva, caminhar se esgueirando recupera 1 de sombra por tile ao invés de perder
-###
+### Módulo Aparente Químico Físico Comum (M.A.Q.F.C)
 - Físico: 
 - Mental: 
 - Requerimento: 
