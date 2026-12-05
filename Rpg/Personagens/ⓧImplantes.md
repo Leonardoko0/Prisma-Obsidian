@@ -88,7 +88,8 @@ Escolha +5  língua para ser fluente
 - Físico: 3
 - Mental: 3
 - Requerimento: +2 Sentido e treinado em Destreza Manual
-- Espaço: 
+- Espaço: Perna/Pés
+Uma vez por descanso longo. Você p
 ###
 - Físico:
 - Mental: 
