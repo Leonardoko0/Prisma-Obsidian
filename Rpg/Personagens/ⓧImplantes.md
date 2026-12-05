@@ -90,8 +90,8 @@ Escolha +5  língua para ser fluente
 - Requerimento: +2 Sentido e treinado em Destreza Manual
 - Espaço: Perna/Pés
 Uma vez por descanso longo. Você pode anular metade de um dano de queda inferior a 10d6 de dano
-### Módulo de Thallasso 
-- Físico:
-- Mental: 
-- Requerimento: 
-- Espaço: 
+### Módulo de Thalasso
+- Físico: 4
+- Mental: 2
+- Requerimento: +1 em Constituição, +1 
+- Espaço: Cabeça (1 Espaço)
