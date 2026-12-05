@@ -89,7 +89,7 @@ Escolha +5  língua para ser fluente
 - Mental: 3
 - Requerimento: +2 Sentido e treinado em Destreza Manual
 - Espaço: Perna/Pés
-Uma vez por descanso longo. Você p
+Uma vez por descanso longo. Você pode anular metade de um dano de queda inferior a 10d6 de dano
 ###
 - Físico:
 - Mental: 
