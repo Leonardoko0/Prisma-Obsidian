@@ -93,5 +93,6 @@ Uma vez por descanso longo. Você pode anular metade de um dano de queda inferio
 ### Módulo de Thalasso
 - Físico: 4
 - Mental: 2
-- Requerimento: +1 em Constituição, +1 
+- Requerimento: +1 em Constituição, +1 em Sentido
 - Espaço: Cabeça (1 Espaço)
+Uma vez por descanso curto. Você pode respirar de baixo de líquidos que possuam oxigenio 
