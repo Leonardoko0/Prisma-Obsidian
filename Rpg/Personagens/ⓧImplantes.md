@@ -35,7 +35,7 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Mental: 2
 - Requerimento: Treinado em Atletismo e +2 em Força
 - Espaço: Perna e Pé
-2 Usos por descanso longo. Você pode gastar um 
+2 Usos por descanso longo. Você pode gastar um uso na rodada para se mover 4,5m
 ###
 - Físico: 
 - Mental: 
