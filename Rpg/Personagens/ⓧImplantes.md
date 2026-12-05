@@ -41,8 +41,8 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Mental: 3
 - Requerimento: Força 3, Treinado em alguma arma Corporal Pesada 
 - Espaço: Braços
-2 Usos por Descanso Longo
-###
+2 Usos por descanso longo. Ao acertar um crítico, gaste um uso para adicionar sua Força ou Agilidade uma segunda vez no ataque 
+### Módulo de Tiro Crítico 
 - Físico: 
 - Mental: 
 - Requerimento: 
