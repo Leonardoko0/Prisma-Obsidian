@@ -109,13 +109,13 @@ Aumenta sua resistência a bebidas e a picância em 5, além disso permite que v
 - Espaço: Pés
 Em uma cena furtiva, caminhar se esgueirando recupera 1 de sombra por tile ao invés de perder
 ### Módulo Aparente Químico Físico Comum (M.A.Q.F.C)
-- Físico: 
-- Mental: 
+- Físico: 5
+- Mental: 4
 - Requerimento: 
 - Espaço: 
 ### Módulo Aparente Químico Físico de Luxo (M.A.Q.D de Luxo)
-- Físico: 
-- Mental: 
+- Físico: 7
+- Mental: 5
 - Requerimento: 
 - Espaço: 
 ###
