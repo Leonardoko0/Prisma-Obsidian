@@ -12,11 +12,12 @@ Aumenta sua percepção em +2 em ações ligadas com a visão, Além disso, perm
 - Requerimento: +2 em Inteligência  
 - Espaço: Olhos
 +2 em tecnologia quando usado em ações ligadas a hackear. Permite Hackear sem ser treinado
-### Mão do 
-- Físico: 1
-- Mental: 3
-- Requerimento: +1 em sentido 
-- Espaço: Olhos
+### Mão do Chaveiro
+- Físico: 2
+- Mental: 2
+- Requerimento: +2 em agilidade e treinado em Destreza Manual 
+- Espaço: Mãos
+Aumenta sua Destreza 
 ###
 - Físico: 1
 - Mental: 3
