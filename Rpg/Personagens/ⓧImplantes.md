@@ -45,7 +45,7 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 ### Módulo de Tiro Crítico Alvo Letal (M.T.C.A.L)
 - Físico: 3
 - Mental: 5
-- Requerimento: Agilidade ou Inteligê
+- Requerimento: Agilidade ou Inteligência +3,
 - Espaço: 
 ###
 - Físico: 
