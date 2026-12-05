@@ -39,8 +39,9 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 ### Módulo de Batida Crítica Dupla Letal (M.B.C.D.L)
 - Físico: 5
 - Mental: 3
-- Requerimento: Força 3, Treinado em 
-- Espaço: 
+- Requerimento: Força 3, Treinado em alguma arma Corporal Pesada 
+- Espaço: Braços
+2 Usos por Descanso Longo
 ###
 - Físico: 
 - Mental: 
