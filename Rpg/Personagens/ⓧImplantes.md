@@ -101,7 +101,7 @@ Uma vez por descanso curto. Você pode respirar de baixo de líquidos que possua
 - Mental: 5
 - Requerimento: +2 Constituição
 - Espaço: Cabeça (1 Espaço) 
-Aumenta sua resistência a bebidas e a picância em  
+Aumenta sua resistência a bebidas e a picância em 5, além disso permite que você se adapte para comer comidas realmente ruins
 ###
 - Físico: 
 - Mental: 
