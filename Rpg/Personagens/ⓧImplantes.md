@@ -69,15 +69,25 @@ Ao recarregar uma arma manualmente, recarregar +2 balas por ação
 ### Tradutor Simples
 - Físico: 2
 - Mental: 6
+- Requerimento: +1 Inteligência
+- Espaço: Cabeça (1 espaço)
+### Tradutor Avançado
+- Físico: 2
+- Mental: 9
+- Requerimento: +2 Inteligência
+- Espaço: 
+### Tradutor Turbo
+- Físico: 2
+- Mental: 12
 - Requerimento: 
 - Espaço: 
-### Tradutor Avançado
-- Físico: 
+###
+- Físico:
 - Mental: 
 - Requerimento: 
 - Espaço: 
-### Tradutor Turbo
-- Físico: 
+###
+- Físico:
 - Mental: 
 - Requerimento: 
 - Espaço: 
