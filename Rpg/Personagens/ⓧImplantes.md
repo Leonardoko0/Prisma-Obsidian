@@ -99,8 +99,9 @@ Uma vez por descanso curto. Você pode respirar de baixo de líquidos que possua
 ### Módulo de Alimentação com Especiarias
 - Físico: 2
 - Mental: 5
-- Requerimento: +2
+- Requerimento: +2 Constituição
 - Espaço: Cabeça (1 Espaço) 
+Aumenta sua resistência a bebidas e a picância em  
 ###
 - Físico: 
 - Mental: 
