@@ -18,8 +18,9 @@ Aumenta sua percepção em +2 em ações ligadas com a visão, Além disso, perm
 - Requerimento: +2 em agilidade e treinado em Destreza Manual 
 - Espaço: Mãos
 Aumenta sua Destreza Manual em +2 em ações ligadas com portas, chaves e fechaduras. Permite você realizar uma segunda ação de Lock Picking
-###
-- Físico: 1
-- Mental: 3
-- Requerimento: +1 em sentido 
-- Espaço: Olhos
+### Dispenser Braçal de Gás
+- Físico: 3
+- Mental: 1
+- Requerimento: N/A
+- Espaço: Braço/Mão
+Permite 
