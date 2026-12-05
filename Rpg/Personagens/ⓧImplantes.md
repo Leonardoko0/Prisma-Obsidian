@@ -52,13 +52,13 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Físico: 6
 - Mental: 4
 - Requerimento: +2 Constituição 
-- Espaço: Pele
+- Espaço: Geral (2 espaços)
 Abaixa todo o dano (COM) recebido em 3
 ### Compartimento Tático Médico
-- Físico: 
-- Mental: 
+- Físico: 4
+- Mental: 4
 - Requerimento: 
-- Espaço: 
+- Espaço: Geral (2 espaços)
 ### 
 - Físico: 
 - Mental: 
