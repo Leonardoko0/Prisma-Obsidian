@@ -113,12 +113,13 @@ Em uma cena furtiva, caminhar se esgueirando recupera 1 de sombra por tile ao in
 - Mental: 4
 - Requerimento: +2 Carisma
 - Espaço: Cabeça (2 Espaços)
-Permite que você se disfarce tirando algumas de suas características de raça e trocando por outras. Aumenta sua enganação em +5 c
+Permite que você se disfarce tirando algumas de suas características de raça e trocando por outras. Aumenta sua enganação em +5 contra a percepção inimiga
 ### Módulo Aparente Químico Físico de Luxo (M.A.Q.D de Luxo)
 - Físico: 7
 - Mental: 5
 - Requerimento: +3 Carisma, Treinado em Etiqueta Social
 - Espaço: Cabeça (1 Espaços)
+Permite que você se disfarce quase totalç. Aumenta sua enganação em +5 contra a percepção inimiga
 ###
 - Físico: 
 - Mental: 
