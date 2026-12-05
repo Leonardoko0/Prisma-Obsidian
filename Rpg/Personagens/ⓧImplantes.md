@@ -66,17 +66,17 @@ Guarda um objeto médico e permite utiliza-lo como uma ação livre
 - Requerimento: Treinado em Destreza Manual 
 - Espaço: Mão
 Ao recarregar uma arma manualmente, recarregar +2 balas por ação
-### 
+### Tradutor Simples
+- Físico: 2
+- Mental: 6
+- Requerimento: 
+- Espaço: 
+### Tradutor Avançado
 - Físico: 
 - Mental: 
 - Requerimento: 
 - Espaço: 
-###
-- Físico: 
-- Mental: 
-- Requerimento: 
-- Espaço: 
-###
+### Tradutor Turbo
 - Físico: 
 - Mental: 
 - Requerimento: 
