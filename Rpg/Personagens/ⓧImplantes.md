@@ -71,19 +71,22 @@ Ao recarregar uma arma manualmente, recarregar +2 balas por ação
 - Mental: 6
 - Requerimento: +1 Inteligência
 - Espaço: Cabeça (1 espaço)
+Escolha +1 língua para ser fluente
 ### Tradutor Avançado
 - Físico: 2
 - Mental: 9
 - Requerimento: +2 Inteligência
 - Espaço: Cabeça (1 espaço)
+Escolha +3 língua para ser fluente
 ### Tradutor Turbo
 - Físico: 2
 - Mental: 12
 - Requerimento: +4 Inteligência
 - Espaço: Cabeça (2 espaço)
-### Módulo de Queda G
-- Físico:
-- Mental: 
+Escolha +5  língua para ser fluente
+### Módulo de Queda Gatuna
+- Físico: 3
+- Mental: 3
 - Requerimento: 
 - Espaço: 
 ###
