@@ -105,8 +105,9 @@ Aumenta sua resistência a bebidas e a picância em 5, além disso permite que v
 ### Módulo de Passo Gatuno 
 - Físico: 7
 - Mental: 3
-- Requerimento: Treinado em  
-- Espaço: 
+- Requerimento: Treinado em Furtividade, +3 em Agilidade 
+- Espaço: Pés
+Em uma cena furtiva, caminhar se esgueirando recupera 1 de sombra por tile ao invés de perder
 ###
 - Físico: 
 - Mental: 
