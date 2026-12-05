@@ -60,11 +60,11 @@ Abaixa todo o dano (COM) recebido em 3
 - Requerimento: N/A
 - Espaço: Geral (1 espaços)
 Guarda um objeto médico e permite utiliza-lo como uma ação livre
-### 
-- Físico: 
-- Mental: 
-- Requerimento: 
-- Espaço: 
+### Dedo Duplo
+- Físico: 5
+- Mental: 2
+- Requerimento: Treinado em Destreza Manual 
+- Espaço: Mão
 ### 
 - Físico: 
 - Mental: 
