@@ -111,12 +111,12 @@ Em uma cena furtiva, caminhar se esgueirando recupera 1 de sombra por tile ao in
 ### Módulo Aparente Químico Físico Comum (M.A.Q.F.C)
 - Físico: 5
 - Mental: 4
-- Requerimento: 
-- Espaço: 
+- Requerimento:
+- Espaço: Cabeça (2 Espaços)
 ### Módulo Aparente Químico Físico de Luxo (M.A.Q.D de Luxo)
 - Físico: 7
 - Mental: 5
-- Requerimento: 
+- Requerimento: Cabeça (1 Espaços)
 - Espaço: 
 ###
 - Físico: 
