@@ -51,9 +51,10 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 ### Pele Ferro
 - Físico: 6
 - Mental: 4
-- Requerimento: Constituição 
-- Espaço: 
-###
+- Requerimento: +2 Constituição 
+- Espaço: Pele
+Abaixa todo o dano (COM) recebido em 3
+### Compartimento Tático Médico
 - Físico: 
 - Mental: 
 - Requerimento: 
