@@ -123,5 +123,6 @@ Permite que você se disfarce quase totalmente fazendo seu rosto se transforma e
 ### Módulo Glutão
 - Físico: 5
 - Mental: 1
-- Requerimento: -1  
-- Espaço: 
+- Requerimento: -1 Inteligência ou 3 em Constituição 
+- Espaço: Corpo (1 Espaço)
+Em uma cena de descanso, Ao comer de forma desenfreada 
