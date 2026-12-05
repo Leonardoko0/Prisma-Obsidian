@@ -48,10 +48,10 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Requerimento: Agilidade ou Inteligência +3
 - Espaço: Braços
 2 Usos por descanso longo. Ao acertar um disparo com uma arma a distância, gaste um uso para adicionar sua Agi ou Int no ataque
-###
-- Físico: 
-- Mental: 
-- Requerimento: 
+### Pele Ferro
+- Físico: 6
+- Mental: 4
+- Requerimento: Constituição 
 - Espaço: 
 ###
 - Físico: 
@@ -64,6 +64,16 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Requerimento: 
 - Espaço: 
 ### 
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
+###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
+###
 - Físico: 
 - Mental: 
 - Requerimento: 
