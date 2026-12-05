@@ -27,7 +27,7 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 ### Slide Metálico
 - Físico: 4
 - Mental: 2
-- Requerimento:  
+- Requerimento: Treinado em Atletismo  
 - Espaço: 
 ### Dash de Perna
 - Físico: 2
