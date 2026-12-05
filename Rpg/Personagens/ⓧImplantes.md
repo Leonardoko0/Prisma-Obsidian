@@ -25,7 +25,15 @@ Aumenta sua Destreza Manual em +2 em ações ligadas com portas, chaves e fechad
 - Espaço: Braço/Mão
 Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire todo o gás para se mover 3 tiles espaciais de uma só vez enquanto no vácuo.
 ### Slide Metálico
+- Físico: 
+- Mental: 
+- Requerimento: +2 em agilidade e treinado em Destreza Manual 
+- Espaço: Mãos
 ### Dash de Perna
+- Físico: 2
+- Mental: 2
+- Requerimento: +2 em agilidade e treinado em Destreza Manual 
+- Espaço: Mãos
 ###
 ###
 ###
