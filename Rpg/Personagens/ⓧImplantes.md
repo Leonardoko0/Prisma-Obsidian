@@ -27,14 +27,30 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 ### Slide Metálico
 - Físico: 
 - Mental: 
-- Requerimento: +2 em agilidade e treinado em Destreza Manual 
-- Espaço: Mãos
+- Requerimento: 
+- Espaço: 
 ### Dash de Perna
 - Físico: 2
 - Mental: 2
 - Requerimento: +2 em agilidade e treinado em Destreza Manual 
 - Espaço: Mãos
 ###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
 ###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
 ###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
 ###
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
