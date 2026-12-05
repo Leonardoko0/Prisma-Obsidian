@@ -119,9 +119,9 @@ Permite que você se disfarce tirando algumas de suas características de raça 
 - Mental: 5
 - Requerimento: +3 Carisma, Treinado em Etiqueta Social
 - Espaço: Cabeça (1 Espaços)
-Permite que você se disfarce quase totalç. Aumenta sua enganação em +5 contra a percepção inimiga
-###
-- Físico: 
-- Mental: 
-- Requerimento: 
+Permite que você se disfarce quase totalmente fazendo seu rosto se transforma e outro. Aumenta sua enganação em +10 contra a percepção inimiga
+### Módulo Glutão
+- Físico: 5
+- Mental: 1
+- Requerimento: -1  
 - Espaço: 
