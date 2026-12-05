@@ -4,7 +4,8 @@
 - Físico: 1
 - Mental: 3
 - Requerimento: +1 em sentido 
-- Espaço:
+- Espaço: Olhos
+Aumentra
 ###
 ###
 ###
