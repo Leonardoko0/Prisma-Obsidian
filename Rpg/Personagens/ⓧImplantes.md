@@ -47,7 +47,7 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Mental: 5
 - Requerimento: Agilidade ou Inteligência +3
 - Espaço: Braços
-
+2 Usos por descanso longo. Ao acertar um disparo com uma arma a distância, gaste um uso para adicionar sua Agi ou Int no ataque
 ###
 - Físico: 
 - Mental: 
