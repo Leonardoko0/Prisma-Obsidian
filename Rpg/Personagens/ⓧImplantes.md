@@ -23,4 +23,4 @@ Aumenta sua Destreza Manual em +2 em ações ligadas com portas, chaves e fechad
 - Mental: 1
 - Requerimento: N/A
 - Espaço: Braço/Mão
-Permite 
+Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire todo o gás 
