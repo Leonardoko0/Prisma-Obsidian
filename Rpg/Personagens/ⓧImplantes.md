@@ -17,7 +17,7 @@ Aumenta sua percepção em +2 em ações ligadas com a visão, Além disso, perm
 - Mental: 2
 - Requerimento: +2 em agilidade e treinado em Destreza Manual 
 - Espaço: Mãos
-Aumenta sua Destreza 
+Aumenta sua Destreza Manual em +2 em ações ligadas com portas, chaves e fechaduras. Permite você realizar
 ###
 - Físico: 1
 - Mental: 3
