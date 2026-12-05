@@ -113,7 +113,7 @@ Em uma cena furtiva, caminhar se esgueirando recupera 1 de sombra por tile ao in
 - Mental: 
 - Requerimento: 
 - Espaço: 
-###
+### Módulo Aparente Químico Físico de Luxo (M.A.Q.D de Luxo)
 - Físico: 
 - Mental: 
 - Requerimento: 
