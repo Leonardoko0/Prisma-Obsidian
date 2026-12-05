@@ -29,6 +29,7 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Mental: 2
 - Requerimento: Treinado em Acrobacia e +2 em Agilidade
 - Espaço: Perna e Pé
+3 Usos por descanso longo. Aumenta sua velocidade de movimento pelo combate
 ### Dash de Perna
 - Físico: 2
 - Mental: 2
