@@ -32,7 +32,7 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 ### Dash de Perna
 - Físico: 2
 - Mental: 2
-- Requerimento: +2 em Treinado em Atletismo e +2 em Força
+- Requerimento: Treinado em Atletismo e +2 em Força
 - Espaço: Perna e Pé
 ###
 - Físico: 
