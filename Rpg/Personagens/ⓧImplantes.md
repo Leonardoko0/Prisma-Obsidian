@@ -58,3 +58,13 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Mental: 
 - Requerimento: 
 - Espaço: 
+### 
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
+### 
+- Físico: 
+- Mental: 
+- Requerimento: 
+- Espaço: 
