@@ -4,7 +4,7 @@
 - ~~Anotar Sistema de Briga de Bar~~
 - ~~Anotar Sistema de Investigação~~
 - ~~Implantes Regra~~
-- Implantes
+- ~~Implantes~~
 - Novos Itens Gerais e Operacionais (Slints para ossos, bandagens)
 - Efeitos Status
 - Dinheiro: Explicar relativamente o custo das coisas e explicar pontos de influencia
