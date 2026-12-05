@@ -1,1 +1,2 @@
 #Personagem [[Equipamento]]
+## Implantes Ope
