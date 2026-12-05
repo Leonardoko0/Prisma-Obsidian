@@ -42,10 +42,10 @@ Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire 
 - Requerimento: Força 3, Treinado em alguma arma Corporal Pesada 
 - Espaço: Braços
 2 Usos por descanso longo. Ao acertar um crítico, gaste um uso para adicionar sua Força ou Agilidade uma segunda vez no ataque 
-### Módulo de Tiro Crítico 
-- Físico: 
-- Mental: 
-- Requerimento: 
+### Módulo de Tiro Crítico Alvo Letal (M.T.C.A.L)
+- Físico: 3
+- Mental: 5
+- Requerimento: Agilidade ou Inteligê
 - Espaço: 
 ###
 - Físico: 
