@@ -125,4 +125,4 @@ Permite que você se disfarce quase totalmente fazendo seu rosto se transforma e
 - Mental: 1
 - Requerimento: -1 Inteligência ou 3 em Constituição 
 - Espaço: Corpo (1 Espaço)
-Em uma cena de descanso, Ao comer de forma desenfreada 
+Em uma cena de descanso, Ao comer de forma desenfreada e autodestrutiva. Recupere +2 Dados de vida
