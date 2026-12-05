@@ -57,8 +57,9 @@ Abaixa todo o dano (COM) recebido em 3
 ### Compartimento Tático Médico
 - Físico: 4
 - Mental: 4
-- Requerimento: 
-- Espaço: Geral (2 espaços)
+- Requerimento: N/A
+- Espaço: Geral (1 espaços)
+Guarda um objeto médico e permite utiliza-lo como uma ação livre
 ### 
 - Físico: 
 - Mental: 
