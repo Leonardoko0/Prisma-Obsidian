@@ -22,7 +22,7 @@ Aumenta sua Destreza Manual em +2 em ações ligadas com portas, chaves e fechad
 - Físico: 3
 - Mental: 1
 - Requerimento: N/A
-- Espaço: Braço/Mão
+- Espaço: Braço/Mão/Geral (1 Espaço)
 Permite trocar a direção no meio do vácuo. Uma vez por descanso longo, atire todo o gás para se mover 3 tiles espaciais de uma só vez enquanto no vácuo.
 ### Slide Metálico
 - Físico: 4
@@ -65,6 +65,7 @@ Guarda um objeto médico e permite utiliza-lo como uma ação livre
 - Mental: 2
 - Requerimento: Treinado em Destreza Manual 
 - Espaço: Mão
+Ao recarregar uma arma manualmente, recarregar +2 balas por ação
 ### 
 - Físico: 
 - Mental: 
