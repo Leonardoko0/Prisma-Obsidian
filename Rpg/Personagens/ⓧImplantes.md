@@ -1,2 +1,6 @@
 #Personagem [[Equipamento]]
 ## Implantes 
+###
+###
+###
+###
