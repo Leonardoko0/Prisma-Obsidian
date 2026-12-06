@@ -102,11 +102,11 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Efeito: Conserta sua armadura totalmente
 ## Munições
 
-|    -    |     SM     |     ME     |     HV     |     SH     |     LG     |     CH     |
-| :-----: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| Pequena | 100u & 0,5 | 125u & 1,0 | 200u & 1,5 | 150u & 1,0 | 150u & 1.0 | 125u & 0,5 |
-|  Média  | 150u & 1,0 | 250u & 2,0 | 350u & 3,0 | 250u & 2,0 | 250u & 2,0 | 250u & 1,0 |
-| Grande  | 200u & 1,5 | 325u & 3,0 | 500u & 4,5 | 350u & 3,0 | 350u & 3,0 | 375u & 1,5 |
+|    -    |  SM  |  ME  |  HV  |  SH  |     LG     |     CH     |
+| :-----: | :--: | :--: | :--: | :--: | :--------: | :--------: |
+| Pequena | 100u | 125u | 200u | 150u | 150u & 1.0 | 125u & 0,5 |
+|  Média  | 150u | 250u | 350u | 250u | 250u & 2,0 | 250u & 1,0 |
+| Grande  | 200u | 325u | 500u | 350u | 350u & 3,0 | 375u & 1,5 |
 
 ### Balas pequenas
 #### Pacote Pequeno (15)
