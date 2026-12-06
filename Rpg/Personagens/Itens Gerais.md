@@ -219,11 +219,11 @@ Seu peso e carga vária dependendo da quantidade de balas armazenadas e o tipo d
 |   32-64   | 800u  |    4    |   3   |
 |  64-128   | 1600u |    8    |   4   |
 | Cartuchos | Preço |  Peso   | Carga |
-|    1-6    |       |         |       |
-|   6-12    |       |         |       |
-|   12-18   |       |         |       |
-|   18-24   |       |         |       |
-|   24-48   |       |         |       |
+|    1-6    | 300u  |   0,5   |   1   |
+|   6-12    | 500u  |    1    |   1   |
+|   12-18   | 800u  |    2    |   2   |
+|   18-24   | 1200u |    3    |   2   |
+|   24-48   | 1800u |    5    |   3   |
 |  Longas   | Preço |  Peso   | Carga |
 |    1-8    |       |         |       |
 |   9-18    |       |         |       |
