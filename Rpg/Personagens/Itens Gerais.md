@@ -175,6 +175,14 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Efeito: Finaliza efeito de Fratura e Fratura Exposta
 
 ## Vida
+### Kit Médico Amarelo 
+ Preço: 50u
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
+- Efeito:  Cura 2d4+ metade 
+### Kit Médico Vermelho
+### Kit Médico Prisma
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
