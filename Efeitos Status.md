@@ -39,9 +39,9 @@ Recebe -2 na DT
 Recebe -5 na DT e não pode realizar reações 
 ## Armas e Armaduras
 ### Lâmina Lascada
-###
-###
-###
+### Lâmina Rachada
+### Lâmina Quebrada
+### Ferrolho Empoeirado
 ###
 ###
 ###
