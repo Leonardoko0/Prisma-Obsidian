@@ -39,13 +39,14 @@ Recebe -2 na DT
 Recebe -5 na DT e não pode realizar reações 
 ## Armas e Armaduras
 ### Lâmina Lascada
+Sua arma corpo a corpo deixa de adicionar sua força ou agilidade no ataque
 ### Lâmina Rachada
 ### Lâmina Quebrada
 ### Ferrolho Empoeirado
 ### Ferrolho Sobreaquecido
 ### Ferrolho Derretido
 ### Armadura Esburacada
-###
+### Armadura de Vidro
 ## Corrupção
 ### Edens Corruptae (1)
 "A podridão do Erebus corrompe e devora toda alma forte"
