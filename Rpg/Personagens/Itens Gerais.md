@@ -79,18 +79,21 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 ### ENEMY plate (Black Powder)
 - Preço: 200u
 - Peso: 1
+- Carga:
 - Usos: 1
-- Efeito: Concerta 50 porcento da sua armadura
+- Efeito: Conserta 50 porcento da sua armadura
 ### ENEMY plate (Full Damage)
 - Preço: 350u
 - Peso: 1,5
+- Carga:
 - Usos: 1
-- Efeito: Concerta sua armadura totalmente
+- Efeito: Conserta sua armadura totalmente
 ### ENEMY plate (BP Pack)
 - Preço: 500u
 - Peso: 2
+- Carga:
 - Usos: 3
-- Efeito: Concerta 50% da sua armadura
+- Efeito: Conserta 50% da sua armadura
 ### ENEMY plate (FD Pack)
 - Preço: 800u
 - Peso: 3,5
