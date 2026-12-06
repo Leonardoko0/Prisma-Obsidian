@@ -125,33 +125,41 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 #### Pacote Pequeno (30)
 - Preço 125u
 - Peso 1
-- Carga: 0,5
+- Carga: 1
 #### Pacote Médio (60)
 - Preço 250u
 - Peso 2
+- Carga: 1
 #### Pacote Grande (90)
 - Preço 325
 - Peso 3
+- Carga: 2
 ### Balas Grandes
 #### Pacote Pequeno (20)
 - Preço 200u
 - Peso 1,5
+- Carga: 2
 #### Pacote Médio (40)
 - Preço 350u
 - Peso 3
+- Carga: 3
 #### Pacote Grande (60)
 - Preço 500u
 - Peso 4,5
+- Carga: 4
 ### Cartuchos
 #### Pacote Pequeno (12)
 - Preço 150u
 - Peso 1
+- Carga: 1
 #### Pacote Médio (24)
 - Preço 250
 - Peso 2
+- Carga: 1
 #### Pacote Grande (36)
 - Preço 350
 - Peso 3
+- Carga: 3
 ### Balas Longas
 #### Pacote Pequeno (10)
 - Preço 150u
