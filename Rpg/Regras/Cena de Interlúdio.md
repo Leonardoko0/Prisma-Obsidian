@@ -1,2 +1,2 @@
 #Regras [[Cenas]]
-Cenas de Interlúdio são cenas ondes os personagens encontram um local se
+Cenas de Interlúdio são cenas ondes os personagens encontram um local seguro ou um local para passar a noite e param para descansar. Nessas cenas normalmente não há perigo e é um ótimo espaço para jogares 
