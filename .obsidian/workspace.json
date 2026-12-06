@@ -90,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -242,11 +242,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "c2ff82756767ecc3",
+  "active": "becaff7da790cd2e",
   "lastOpenFiles": [
-    "Rpg/Personagens/Itens Gerais.md",
     "Efeitos Status.md",
     "Lista de Oq Fazer.md",
+    "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Regras/Estâmina.md",
