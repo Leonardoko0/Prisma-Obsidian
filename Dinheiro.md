@@ -16,5 +16,7 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 | Muito Bom |  250u   | Praticamente uma casa funcional com quartos para todos  |
 |   Luxo    |  1000u  |    Uma casa com direito a piscina aquecida e mordomo    |
 # Comida
-| Qualidade | Custo/D | Exemplo |
-| :-------: | :-----: | :-----: |
+|     Exemplo     | Custo |             Luxo             |
+| :-------------: | :---: | :--------------------------: |
+|  Um espetinho   |  5u   | Um luxo comum de uma ferinha |
+| Bebida Enlatada |  5u   |                              |
