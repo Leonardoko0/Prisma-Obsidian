@@ -39,9 +39,9 @@ Estâmina não regenera mais
 Perde metade do Movimento
 ## Fraco
 Recebe -2 em testes físicos
-Receber esse efeito uma segunda vez fica 
+Receber esse efeito uma segunda vez, fica Debilitado 
 ## Debilitado
--
+Rebe -5 em testes físicos
 ##
 ##
 # Efeitos Positivos
