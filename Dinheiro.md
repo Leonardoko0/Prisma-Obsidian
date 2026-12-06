@@ -7,9 +7,10 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 
 # Dormitórios
 
-| Qualidade | Custo |               Exemplo               |
-| :-------: | :---: | :---------------------------------: |
-| Horrível  |   0   |    O chão de uma cidade qualquer    |
-|   Ruim    |  10u  | Um quarto fedido com uma cama velha |
-|    Ok     |  25u  |  Um quanto relativamente apertado   |
-|    Bom    | 100u  |      Um quarto grande que com       |
+| Qualidade | Custo/D |                         Exemplo                         |
+| :-------: | :-----: | :-----------------------------------------------------: |
+| Horrível  |    0    |              O chão de uma cidade qualquer              |
+|   Ruim    |   10u   |           Um quarto fedido com uma cama velha           |
+|    Ok     |   25u   |            Um quanto relativamente apertado             |
+|    Bom    |  100u   | Um quarto grande que comporta a equipe confortavelmente |
+| Muito Bom |  250u   |  Praticamente uma casa funcional com quarto para todos  |
