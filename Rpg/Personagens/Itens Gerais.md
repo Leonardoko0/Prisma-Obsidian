@@ -176,12 +176,12 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 ### Carga
 Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 
-| Tipo da Carga | Preço Adicional | Peso Adicional |     |
-| :-----------: | :-------------: | :------------: | --- |
-|    Energia    |        0        |       0        |     |
-|    Pressão    |        0        |       0        |     |
-|    Plasma     |  25u x Pacote   |       0        |     |
-|    Flecha     |        0        |  0,5 x Pacote  |     |
+| Tipo da Carga | Preço Adicional | Peso Adicional | Carga Adicional |
+| :-----------: | :-------------: | :------------: | :-------------: |
+|    Energia    |        0        |       0        |        0        |
+|    Pressão    |        0        |       0        |        0        |
+|    Plasma     |  25u x Pacote   |       0        |  0,33 x Pacote  |
+|    Flecha     |        0        |  0,5 x Pacote  |  0,5 x Pacote   |
 
 #### Pacote Pequeno (6)
 - Preço 125u
@@ -190,6 +190,7 @@ Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 #### Pacote Médio (12)
 - Preço 250u
 - Peso 1
+- Carga: 1
 #### Pacote Grande (18)
 - Preço 375u
 - Peso 1,5
