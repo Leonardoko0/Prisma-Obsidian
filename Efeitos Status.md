@@ -12,6 +12,6 @@ Perde 3m de movimento e não pode realizar ações de corrida
 ## Fratura (Braço)
 Perde a capacidade de realizar ações como: Pancada, Fintar e Mirar
 ## Fratura Exposta (Perna)
-Seu movimento é cravado em 1,5m
+Seu movimento é cravado em 1,5m e você recebe desvantagens em todos os testes que utilizem a perna
 ## Fratura Exposta (Braço)
 # Efeitos Positivos
