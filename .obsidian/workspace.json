@@ -33,7 +33,8 @@
               "title": "Lista de Oq Fazer"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,7 +186,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "129fdb495341a08d",
+  "active": "c2ff82756767ecc3",
   "lastOpenFiles": [
     "Lista de Oq Fazer.md",
     "Efeitos Status.md",
