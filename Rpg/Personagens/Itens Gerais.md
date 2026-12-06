@@ -55,25 +55,25 @@
 - Peso 0,1
 - Dano 8d6 Perfuração
 - Taxa de Erro: 1d6
-Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 1 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso
+Jogue a granada contra o alvo (DT Arremesso: 5+2 cada  espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso
 #### Pulso-K
 - Preço 350u
 - Peso 0,1
 - Dano 12d10 EMP
 - Taxa de Erro 1d6
-Jogue a granada contra o alvo (DT Arremesso: 5+1cada 0,5 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso
+Jogue a granada contra o alvo (DT Arremesso: 5+2 cada 0,5 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso
 #### Flash-84B
 - Preço 75u
 - Peso 0,1
 - Efeito: Cegueira, Surdez 
 - Taxa de Erro 1d4
-Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 2 espaços) ao acertar o alvo tem direito a um salvaguarda de (Con) DT 15 ou recebe os efeitos
+Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 1 espaços) ao acertar o alvo tem direito a um salvaguarda de (Con) DT 15 ou recebe os efeitos
 #### ST-801
 - Preço 75u
 - Peso 0,1
 - Efeito: Cortina de Fumaça 4x4
 - Taxa de Erro 1d4
-Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 3 espaços) 
+Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 2 espaços) 
 #### Spark-Plasma
 - Preço 200u
 - Peso 0,1
