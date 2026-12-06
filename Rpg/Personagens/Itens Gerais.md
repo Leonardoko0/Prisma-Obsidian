@@ -119,12 +119,12 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Usos: 5
 - Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
 ## Saúde
-### Bandeg
-###
-###
-###
-###
-###
+### Bandagem Improvisada
+### Bandagem 
+### Bandagem
+### Torniquete
+### Torniquete
+### Torniquete
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
