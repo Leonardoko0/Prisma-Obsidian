@@ -101,8 +101,8 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Usos: 3
 - Efeito: Conserta sua armadura totalmente e anula efeitos de armadura
 ### Caixa de Ferramentas de Cuidados Letais (C.F.C.L)
-###
-###
+### Caixa Grande de Ferramentas de Cuidados Letais (C.G.F.C.L)
+### Caixa EXTRA Grande de Ferramentas de Cuidados Letais(C.XG.F.C.L)
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
