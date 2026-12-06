@@ -113,11 +113,11 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Usos: 3
 - Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
 ### Caixa EXTRA Grande de Ferramentas de Cuidados Letais(C.XG.F.C.L)
-- Preço: 200u
+- Preço: 400u
 - Peso: 1
 - Carga: 2
-- Usos: 3
-- Efeito: Conserta 1 categoria de danificado,
+- Usos: 5
+- Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
