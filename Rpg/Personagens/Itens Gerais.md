@@ -120,11 +120,41 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
 ## Saúde
 ### Bandagem Improvisada
+- Preço: 10u/Criado a Mão
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
+- Efeito: 
 ### Bandagem 
+- Preço: 
+- Peso: 
+- Carga:
+- Usos: 
+- Efeito: 
 ### Bandagem
+- Preço: 
+- Peso: 
+- Carga:
+- Usos: 
+- Efeito: 
 ### Torniquete
+- Preço: 
+- Peso: 
+- Carga:
+- Usos: 
+- Efeito: 
 ### Torniquete
+- Preço: 
+- Peso: 
+- Carga:
+- Usos: 
+- Efeito: 
 ### Torniquete
+- Preço: 
+- Peso: 
+- Carga:
+- Usos: 
+- Efeito: 
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
