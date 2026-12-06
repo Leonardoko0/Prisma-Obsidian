@@ -6,3 +6,9 @@ Vamos dês do inicio. Antes não havia nada, e então a Unidade surgiu e criou p
 O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada de Unidade, nesse artigo você vai aprender mais o menos como é o custo das mais diversas coisas do universo.
 
 # Dormitórios
+
+| Qualidade | Custo |            Exemplo            |
+| :-------: | :---: | :---------------------------: |
+| Horrível  |   0   | O chão de uma cidade qualquer |
+|   Ruim    |  10u  |                               |
+|           |       |                               |
