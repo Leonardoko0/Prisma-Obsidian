@@ -15,22 +15,27 @@
 #### Zanustina hemostática
 - Preço: 150
 - Peso: 0,1
+- Carga: 1
 - Efeito: Analgésico (Vantagem em salvaguardas contra dor), pode ignorar membros quebrados pela duração. (Dura 3 rodadas)
 #### Shot (MorfiHeroico)
-- Preço: 300
+- Preço: 250
 - Peso: 0,1
+- Carga: 1
 - Efeito: Sedativo (DT 15 Constituição) aplicar fora do combate em uma cena de descanso faz você recuperar 3 dados de vida (Cada rodada desacordado o alvo pode refazer o teste)
 #### Shot (MetaCocaína)
 - Preço: 350
 - Peso: 0,1
+- Carga: 1
 - Efeito: Estimulante: Ganhe vantagens em testes de Agilidade e Sentido, além disso ganhe +2 em Destreza manual , e Salvaguarda de reflexo (Cena)
 #### Shot INVIL
 - Preço: 300
 - Peso: 0,1
+- Carga: 1
 - Efeito: Estimulante: aumente sua velocidade de recarga fazendo que trocar de pente em um slot rápido se torne ação livre e pentes em slots normais como ação de movimento
 #### Estimulante Injetor BL1 (Neloprefina)
 - Preço: 300
 - Peso: 0,1
+- Carga: 1
 - Efeito: Nega todos os efeitos mentais e ganha 3 de Estâmina temporária 
 ### Tarja Negra
 ### Tarja Vazia
