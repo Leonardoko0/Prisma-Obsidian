@@ -4,11 +4,13 @@
 #### Comprimidos de Amoxicilina
 - Preço: 25
 - Peso: 0,1
+- Carga: 1
 - Efeito: Antibiótico amenizador de infecção (Dura 2 cenas)
 - Usos: 2
 #### Antibióticos Augmentina
 - Preço: 75
 - Peso: 0,1
+- Carga: 1
 - Efeito: Antibiótico amenizador e anulador de infecção (Dura 6 cenas) 
 #### Zanustina hemostática
 - Preço: 150
