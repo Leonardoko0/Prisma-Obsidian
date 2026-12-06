@@ -47,8 +47,7 @@
               "title": "Implantes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,12 +199,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "c2ff82756767ecc3",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Lista de Oq Fazer.md",
     "Rpg/Personagens/Implantes.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Atributos.md",
-    "Lista de Oq Fazer.md",
     "Cenas Furtivas.md",
     "Drifter.md",
     "Rpg/Personagens/Nômade.md",
