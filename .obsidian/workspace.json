@@ -39,12 +39,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ⓧInfluencia no Prisma.md",
+                "file": "Influencia no Prisma.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ⓧInfluencia no Prisma"
+              "title": "Influencia no Prisma"
             }
           },
           {
@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -214,10 +214,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "988b83eff90fad76",
+  "active": "b7f00283c08d9580",
   "lastOpenFiles": [
-    "ⓧInfluencia no Prisma.md",
     "Dinheiro.md",
+    "Influencia no Prisma.md",
     "Lista de Oq Fazer.md",
     "Efeitos Status.md",
     "Rpg/Personagens/Itens Gerais.md",
