@@ -125,19 +125,19 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Carga: 1
 - Usos: 1
 - Efeito: Toda vez que receber o dano de sangramento role 1d2, no 2 o dano é anulado
-### Bandagem 
+### Bandagem Civil
 - Preço: 25u
 - Peso: 0,1
 - Carga: 1
 - Usos: 1
 - Efeito: Termina o efeito de sangramento
-### Bandagem
+### Bandagem Médica
 - Preço: 50u
 - Peso: 0,1
 - Carga: 1
 - Usos: 1
-- Efeito: 
-### Torniquete
+- Efeito: Termina o efeito sangramento e recupera 1pv a cada 1d4 de dano de sangramento recebido
+### Torniquete Improvisado
 - Preço: 
 - Peso: 
 - Carga:
