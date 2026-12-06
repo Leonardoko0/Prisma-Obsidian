@@ -9,6 +9,8 @@ Existem dois tipos de Cenas de interlúdio com cada uma delas possuindo uma pequ
 Um descanso curto é uma parada por pouco tempo onde os jogadores vão se alimentar e cuidar de seus ferimentos.
 
 Um personagem pode gastar Dados de Vida no final de um descanso curto, até o máximo de Dados de Vida do personagem, que é igual ao nível do personagem. Para cada Dado de Vida gasto assim, o jogador joga o dado e adiciona seu modificador de Constituição à jogada. Após aplicar seu modificador de Constituição a jogada de Dado de Vida, você recupera no mínimo 0 pontos de vida. Além disso, o jogador pode realizar algumas ações
+## Descansar
+Você passa sua cena de interlúdio descansando e recupera vida igual uma quantidade de vida
 # Descanso Longo
 Um descanso longo é uma parada onde os jogadores vão passar um bom tempo dormindo, comendo e descansando.
 
