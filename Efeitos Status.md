@@ -7,7 +7,7 @@ Causa 1d4 de dano de sangramento direto na vida por rodada/Por cena fora de um c
 Causa 1d6 de dano de sangramento direto na vida por rodada/Por cena fora de um combate.
 Enquanto Sangramento Arterial estiver aplicado, Sangramento também é aplicado.
 (Ou seja, você vai tomar 1d6+1d4 e o sangramento só finaliza quando o sangramento arterial finalizar)
-##
-##
+## Fratura Superficial
+## 
 ##
 # Efeitos Positivos
