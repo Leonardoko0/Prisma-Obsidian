@@ -155,8 +155,14 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Carga: 1
 - Usos: 1
 - Efeito: Ação Instantânea, evita Sangramento Arterial pelo resto da sessão
-###
-###
+### Tala Improvisada
+ Preço: 100u
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
+- Efeito:
+### Tala Médica
+### Tala Tática
 
 ## Munições
 
