@@ -10,3 +10,4 @@ Um descanso curto é uma parada por pouco tempo onde os jogadores vão se alimen
 
 Um personagem pode gastar Dados de Vida no final de um descanso curto, até o máximo de Dados de Vida do personagem, que é igual ao nível do personagem. Para cada Dado de Vida gasto assim, o jogador joga o dado e adiciona seu modificador de Constituição à jogada. Após aplicar seu modificador de Constituição a jogada de Dado de Vida, você recupera no mínimo 0 pontos de vida. Além disso, o jogador pode realizar algumas ações
 # Descanso Longo
+Um descanso 
