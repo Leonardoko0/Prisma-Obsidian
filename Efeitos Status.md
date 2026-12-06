@@ -9,9 +9,10 @@ Enquanto Sangramento Arterial estiver aplicado, Sangramento também é aplicado.
 (Ou seja, você vai tomar 1d6+1d4 e o sangramento só finaliza quando o sangramento arterial finalizar)
 ## Fratura (Perna)
 Perde 3m de movimento e não pode realizar ações de corrida
+Receber esse efeito uma segunda vez causa Fratura Exposta (Perna)
 ## Fratura (Braço)
 Perde a capacidade de realizar ações como: Pancada, Fintar e Mirar
 ## Fratura Exposta (Perna)
-Seu movimento é cravado em 1,5m e você recebe desvantagens em todos os testes que utilizem a perna
+Seu movimento é cravado em 1,5m e recebe desvantagens em todos os testes que utilizem a perna. Causa sangramento até ser recuperado
 ## Fratura Exposta (Braço)
 # Efeitos Positivos
