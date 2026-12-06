@@ -138,21 +138,21 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Usos: 1
 - Efeito: Termina o efeito sangramento e recupera 1pv a cada 1d4 de dano de sangramento recebido
 ### Torniquete Improvisado
-- Preço: 
-- Peso: 
-- Carga:
-- Usos: 
-- Efeito: 
+- Preço: 10u/Criado a Mão
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
+- Efeito: Demora 2 rodada/Cenas para ter efeito
 ### Torniquete
-- Preço: 
-- Peso: 
-- Carga:
-- Usos: 
-- Efeito: 
+- Preço: 50u
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
+- Efeito: Demora 1 rodada para fazer efeito
 ### Torniquete
-- Preço: 
-- Peso: 
-- Carga:
+- Preço: 100u
+- Peso: 0,1
+- Carga: 
 - Usos: 
 - Efeito: 
 ## Munições
