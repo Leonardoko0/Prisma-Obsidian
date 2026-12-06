@@ -124,18 +124,18 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Peso: 0,1
 - Carga: 1
 - Usos: 1
-- Efeito: 
+- Efeito: Toda vez que receber o dano de sangramento role 1d2, no 2 o dano é anulado
 ### Bandagem 
-- Preço: 
-- Peso: 
-- Carga:
-- Usos: 
-- Efeito: 
+- Preço: 25u
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
+- Efeito: Termina o efeito de sangramento
 ### Bandagem
-- Preço: 
-- Peso: 
-- Carga:
-- Usos: 
+- Preço: 50u
+- Peso: 0,1
+- Carga: 1
+- Usos: 1
 - Efeito: 
 ### Torniquete
 - Preço: 
