@@ -36,8 +36,12 @@ Estâmina não regenera mais
 ## Edens Corruptae (5)
 "**Morte**"
 ## Lento
-##
-##
+Perde metade do Movimento
+## Fraco
+Recebe -2 em testes físicos
+Receber esse efeito uma segunda vez fica 
+## Debilitado
+-
 ##
 ##
 # Efeitos Positivos
