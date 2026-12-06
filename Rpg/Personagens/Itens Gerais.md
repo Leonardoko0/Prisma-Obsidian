@@ -194,4 +194,5 @@ Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 #### Pacote Grande (18)
 - Preço 375u
 - Peso 1,5
--
+- Carga: 1
+### Pente 
