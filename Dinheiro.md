@@ -18,9 +18,11 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 # Comida
 |               Exemplo               |  Custo  |                 Luxo                  |
 | :---------------------------------: | :-----: | :-----------------------------------: |
+|                Água                 | 5u/500u |        Vária muito com o local        |
 |   Um espetinho e comidas de feira   |   5u    |     Um luxo comum de uma ferinha      |
 |          Bebidas Enlatadas          |   5u    |    Um luxo de alguém nada saúdavel    |
 | Um prato/Marmita em um restaurante  |   20u   |     Um luxo que nem todos possuem     |
 |    Cervejas artesanais e Drinks     |   50u   |  Uma noite de bebedeira confortável   |
 | Pratos mais diversos e de qualidade |  100u   | Alimenta uma equipe com comes e bebes |
-|                Água                 | 5u/500u |                                       |
+|             Doces Caros             |  100u   |  Bolos e Brigadeiros para uma festa   |
+|               Pratos                |         |                                       |
