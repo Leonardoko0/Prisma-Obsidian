@@ -3,4 +3,4 @@ Dinheiro é o suco de todo o capitalismo e também é a coisa que move diversos 
 
 Vamos dês do inicio. Antes não havia nada, e então a Unidade surgiu e criou planetas capitalistas e criaturas que pudessem usufruir do dinheiro, essas criaturas destruíram a natureza e buscaram incessantemente pelo Commodities espalhados por todo o universo. e assim cada criatura, como seus pais, devem ser capitalistas e usufruir da grande moeda Unidade
 
-O dinheiro no Prisma é a moeda si
+O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada de Unidade, nesse artigo você vai aprender 
