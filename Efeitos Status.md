@@ -21,9 +21,10 @@ Todos os seus ataques corporais causam metade do dano e seus ataques a distancia
 "A podridão do Erebus corrompe e devora toda alma forte"
 Não desenvolve nem um sintoma
 ## Edens Corruptae (2)
-O personagem começa a ficar mais pálido e suas veias marcam a pele
-
+O personagem começa a ficar mais pálido e suas veias marcam a pele, ele se sente mais fraco
+Perde 1,5m de movimento
 ## Edens Corruptae (3)
+O personagem se sente enjoado e vomita ocasinalmente, além disso
 ## Edens Corruptae (4)
 ## Edens Corruptae (5)
 # Efeitos Positivos
