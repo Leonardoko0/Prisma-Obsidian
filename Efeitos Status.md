@@ -19,41 +19,41 @@ Seu movimento é cravado em 1,5m e recebe desvantagens em todos os testes que ut
 ### Fratura Exposta (Braço)
 Todos os seus ataques corporais causam metade do dano e seus ataques a distancia recebem desvantagem ao atacar. Não pode realizar ações de Aparar
 ## Físicos
-## Edens Corruptae (1)
-"A podridão do Erebus corrompe e devora toda alma forte"
-Não desenvolve nem um sintoma
-## Edens Corruptae (2)
-O personagem começa a ficar mais pálido e suas veias marcam a pele, ele se sente mais fraco
-Perde 1,5m de movimento
-## Edens Corruptae (3)
-O personagem se sente enjoado e vomita ocasionalmente, além disso a pele parece se tornar mais fina e frágil e seus olhos ficam irritados
--2 Em todos os testes
-Ataques inimigos causam +3 de dano direto na vida
-## Edens Corruptae (4)
-O personagem se sente tonto e sua noção de espaço e equilíbrio são distorcidos. Focos de sangramento saem da pele e face, e junto disso a percepção de cores é perdida
-Vida atual e total é dividida pela metade
-Fica Lento
--5 em todos os testes
-Estâmina não regenera mais
-## Edens Corruptae (5)
-"**Morte**"
-## Mentais
-## Lento
+### Lento
 Perde metade do Movimento
-## Fraco
+### Fraco
 Recebe -2 em testes físicos
 Receber esse efeito uma segunda vez, fica Debilitado 
-## Debilitado
+### Debilitado
 Rebe -5 em testes físicos
+## Mentais
 ## Frustrado
 Recebe -2 em testes mentais
 Receber esse efeito uma segunda vez, fica Esmorecido 
 ## Esmorecido
 Rebe -5 em testes Mentais
 ## Defesa
-## Vulnerável
+### Vulnerável
 Recebe -2 na DT
-## Desprevenido
+### Desprevenido
 Recebe -5 na DT e não pode realizar reações 
 ## Corrupção
+### Edens Corruptae (1)
+"A podridão do Erebus corrompe e devora toda alma forte"
+Não desenvolve nem um sintoma
+### Edens Corruptae (2)
+O personagem começa a ficar mais pálido e suas veias marcam a pele, ele se sente mais fraco
+Perde 1,5m de movimento
+### Edens Corruptae (3)
+O personagem se sente enjoado e vomita ocasionalmente, além disso a pele parece se tornar mais fina e frágil e seus olhos ficam irritados
+-2 Em todos os testes
+Ataques inimigos causam +3 de dano direto na vida
+### Edens Corruptae (4)
+O personagem se sente tonto e sua noção de espaço e equilíbrio são distorcidos. Focos de sangramento saem da pele e face, e junto disso a percepção de cores é perdida
+Vida atual e total é dividida pela metade
+Fica Lento
+-5 em todos os testes
+Estâmina não regenera mais
+### Edens Corruptae (5)
+"**Morte**"
 # Efeitos Positivos
