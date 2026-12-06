@@ -1,1 +1,1 @@
-#Regras [[ⓧPerseguição]]
+#Regras [[ⓧPerseguição]] [[Cenas]]
