@@ -118,6 +118,13 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Carga: 2
 - Usos: 5
 - Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
+## Saúde
+###
+###
+###
+###
+###
+
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
