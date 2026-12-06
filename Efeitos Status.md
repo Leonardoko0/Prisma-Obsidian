@@ -42,6 +42,7 @@ Recebe -2 em testes físicos
 Receber esse efeito uma segunda vez, fica Debilitado 
 ## Debilitado
 Rebe -5 em testes físicos
-##
+## Vulnerável
+Recebe -2 na DT
 ##
 # Efeitos Positivos
