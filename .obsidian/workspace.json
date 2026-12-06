@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -214,15 +214,15 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "a8950cdfc08f45fe",
+  "active": "1207a7c1ef7c1f3f",
   "lastOpenFiles": [
+    "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Regras/Cena de Interlúdio.md",
     "Lista de Oq Fazer.md",
     "ⓧCartas de Fuga.md",
     "Dinheiro.md",
     "Influencia no Prisma.md",
     "Efeitos Status.md",
-    "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Regras/Estâmina.md",

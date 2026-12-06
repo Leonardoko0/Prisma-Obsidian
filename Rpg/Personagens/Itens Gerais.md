@@ -135,7 +135,7 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 0,5 espaços) ao acertar o
 - Peso: 5
 - Carga: 3
 - Usos 1
-- Efeito: Permite acampar em algum local, Possui comida e água para toda a equipe 
+- Efeito: Permite acampar em algum local, possui comida e água para toda a equipe descansar.
 ## Saúde
 ### Bandagem Improvisada
 - Preço: 10u/Criado a Mão
