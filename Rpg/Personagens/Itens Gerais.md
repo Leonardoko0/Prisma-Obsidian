@@ -81,13 +81,13 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Peso: 1
 - Carga: 1
 - Usos: 1
-- Efeito: Conserta 50% da sua armadura e anula efeitos de armadura
+- Efeito: Conserta 50% da sua armadura
 ### ENEMY plate (Full Damage)
 - Preço: 350u
 - Peso: 1,5
 - Carga: 2
 - Usos: 1
-- Efeito: Conserta sua armadura totalmente
+- Efeito: Conserta sua armadura totalmente e anula efeitos de armadura
 ### ENEMY plate (BP Pack)
 - Preço: 500u
 - Peso: 2
@@ -99,7 +99,10 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Peso: 3,5
 - Carga: 3
 - Usos: 3
-- Efeito: Conserta sua armadura totalmente
+- Efeito: Conserta sua armadura totalmente e anula efeitos de armadura
+### Caixa de Ferramentas de Cuidados Letais (C.F.C.L)
+###
+###
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
