@@ -50,7 +50,10 @@ O dano da sua arma corpo a corpo é cortado pela metade. Todos os efeitos Anteri
 Ao atirar role 1d20, no 1 sua arma trava e não atira
 Ao ser danificado uma segunda vez causa Ferrolho Sobreaquecido
 ### Ferrolho Sobreaquecido
+-2 em testes de acerto e taxa de trava aumenta em 1 (1 e 2).
+Ao ser danificado uma segunda vez causa Ferrolho Derretido
 ### Ferrolho Derretido
+-5 em teste de acerto 
 ### Armadura Esburacada
 ### Armadura de Vidro
 ## Corrupção
