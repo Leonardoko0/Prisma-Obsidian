@@ -28,5 +28,6 @@ O personagem se sente enjoado e vomita ocasionalmente, além disso a pele parece
 -2 Em todos os testes
 Ataques inimigos causam +3 de dano direto na vida
 ## Edens Corruptae (4)
+O personagem se sente tonto e sua noção de espaço e equilíbrio 
 ## Edens Corruptae (5)
 # Efeitos Positivos
