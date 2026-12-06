@@ -131,7 +131,11 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 0,5 espaços) ao acertar o
 - Usos: 5
 - Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
 ### Mantimentos para Missão
-
+- Preço: 100u
+- Peso: 5
+- Carga: 3
+- Usos 1
+- Efeito: Permite acampar em algum local, Possui comida e água para toda a equipe 
 ## Saúde
 ### Bandagem Improvisada
 - Preço: 10u/Criado a Mão
