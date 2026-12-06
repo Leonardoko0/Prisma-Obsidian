@@ -55,8 +55,9 @@ Ao ser danificado uma segunda vez causa Ferrolho Derretido
 ### Ferrolho Derretido
 -5 em teste de acerto e a taxa de trava aumenta em 3 (1, 2, 3, 4 e 5)
 ### Armadura Esburacada
-Absorção 
+Absorção só absorve 75% do comum
 ### Armadura de Vidro
+Absorção só absorve 50% do comum
 ## Corrupção
 ### Edens Corruptae (1)
 "A podridão do Erebus corrompe e devora toda alma forte"
