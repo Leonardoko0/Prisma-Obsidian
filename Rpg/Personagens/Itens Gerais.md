@@ -101,6 +101,11 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Usos: 3
 - Efeito: Conserta sua armadura totalmente e anula efeitos de armadura
 ### Caixa de Ferramentas de Cuidados Letais (C.F.C.L)
+- Preço: 100u
+- Peso: 0,5
+- Carga: 1
+- Usos: 1
+- Efeito: Conserta 1 categoria de dani
 ### Caixa Grande de Ferramentas de Cuidados Letais (C.G.F.C.L)
 ### Caixa EXTRA Grande de Ferramentas de Cuidados Letais(C.XG.F.C.L)
 ## Munições
