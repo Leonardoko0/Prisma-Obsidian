@@ -199,28 +199,34 @@ Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 Seu peso e carga vária dependendo da quantidade de balas armazenadas e o tipo da bala
 
 
-| Pequenas | Preço | Peso | Carga |
-| :------: | :---: | :--: | :---: |
-|   1-8    |       |      |       |
-|   9-18   |       |      |       |
-|  18-30   |       |      |       |
-|  30-60   |       |      |       |
-|  60-100  |       |      |       |
-|  Médias  | Preço | Peso | Carga |
-|   1-8    |       |      |       |
-|   9-18   |       |      |       |
-|  18-30   |       |      |       |
-|  30-60   |       |      |       |
-|  60-100  |       |      |       |
-| Pequenas | Preço | Peso | Carga |
-|   1-8    |       |      |       |
-|   9-18   |       |      |       |
-|  18-30   |       |      |       |
-|  30-60   |       |      |       |
-|  60-100  |       |      |       |
-| Pequenas | Preço | Peso | Carga |
-|   1-8    |       |      |       |
-|   9-18   |       |      |       |
-|  18-30   |       |      |       |
-|  30-60   |       |      |       |
-|  60-100  |       |      |       |
+| Pequenas  | Preço |  Peso   | Carga |
+| :-------: | :---: | :-----: | :---: |
+|    1-8    |  50u  | 0,1/N/A |   1   |
+|   9-18    |  75u  |   0,5   |   1   |
+|   18-30   | 150u  |    1    |   1   |
+|   30-60   | 300u  |    2    |       |
+|  60-100   | 600u  |    4    |       |
+|  Médias   | Preço |  Peso   | Carga |
+|    1-8    |       |         |       |
+|   9-18    |       |         |       |
+|   18-30   |       |         |       |
+|   30-60   |       |         |       |
+|  60-100   |       |         |       |
+|  Grandes  | Preço |  Peso   | Carga |
+|    1-8    |       |         |       |
+|   9-18    |       |         |       |
+|   18-30   |       |         |       |
+|   30-60   |       |         |       |
+|  60-100   |       |         |       |
+| Cartuchos | Preço |  Peso   | Carga |
+|    1-8    |       |         |       |
+|   9-18    |       |         |       |
+|   18-30   |       |         |       |
+|   30-60   |       |         |       |
+|  60-100   |       |         |       |
+|  Longas   | Preço |  Peso   | Carga |
+|    1-8    |       |         |       |
+|   9-18    |       |         |       |
+|   18-30   |       |         |       |
+|   30-60   |       |         |       |
+|  60-100   |       |         |       |
