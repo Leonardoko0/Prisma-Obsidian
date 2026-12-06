@@ -174,6 +174,7 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Usos: 1
 - Efeito: Finaliza efeito de Fratura e Fratura Exposta
 
+## Vida
 ## Munições
 
 |    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
