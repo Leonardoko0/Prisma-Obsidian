@@ -197,3 +197,30 @@ Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 - Carga: 1
 ### Pente de Munição
 Seu peso e carga vária dependendo da quantidade de balas armazenadas e o tipo da bala
+
+
+| Pequenas | Preço | Peso | Carga |
+| :------: | :---: | :--: | :---: |
+|   1-8    |       |      |       |
+|   9-18   |       |      |       |
+|  18-30   |       |      |       |
+|  30-60   |       |      |       |
+|  60-100  |       |      |       |
+|  Médias  | Preço | Peso | Carga |
+|   1-8    |       |      |       |
+|   9-18   |       |      |       |
+|  18-30   |       |      |       |
+|  30-60   |       |      |       |
+|  60-100  |       |      |       |
+| Pequenas | Preço | Peso | Carga |
+|   1-8    |       |      |       |
+|   9-18   |       |      |       |
+|  18-30   |       |      |       |
+|  30-60   |       |      |       |
+|  60-100  |       |      |       |
+| Pequenas | Preço | Peso | Carga |
+|   1-8    |       |      |       |
+|   9-18   |       |      |       |
+|  18-30   |       |      |       |
+|  30-60   |       |      |       |
+|  60-100  |       |      |       |
