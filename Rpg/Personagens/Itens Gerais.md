@@ -79,7 +79,7 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 3 espaços)
 - Peso 0,1
 - Dano 8d8 Plasma
 - Taxa de Erro 1d8
-Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 1 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso 
+Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 0,5 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso 
 ### Caóticas
 ### Armagedom 
 ## Kits
