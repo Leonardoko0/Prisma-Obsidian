@@ -198,7 +198,6 @@ Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 ### Pente de Munição
 Seu peso e carga vária dependendo da quantidade de balas armazenadas e o tipo da bala
 
-
 | Pequenas  | Preço |  Peso   | Carga |
 | :-------: | :---: | :-----: | :---: |
 |    1-8    |  50u  | 0,1/N/A |   1   |
@@ -225,8 +224,8 @@ Seu peso e carga vária dependendo da quantidade de balas armazenadas e o tipo d
 |   18-24   | 1200u |    3    |   2   |
 |   24-48   | 1800u |    5    |   3   |
 |  Longas   | Preço |  Peso   | Carga |
-|    1-8    |       |         |       |
-|   9-18    |       |         |       |
-|   18-30   |       |         |       |
-|   30-60   |       |         |       |
-|  60-100   |       |         |       |
+|    1-6    | 300u  |   0,5   |   1   |
+|   6-12    | 500u  |    1    |   1   |
+|   12-18   | 800u  |    2    |   2   |
+|   18-24   | 1200u |    3    |   2   |
+|   24-48   | 1800u |    5    |   3   |

@@ -1,6 +1,7 @@
 #Regras [[Rpg/Regras/Combate]]
 Efeitos Status são efeitos positivos ou negativos que o seu personagem pode pegar das mais diversas formas. Muitos deles não acabam com tempo e precisam de um item especifico para isso
 # Efeitos Negativos
+## Corporais
 ## Sangramento
 Causa 1d4 de dano de sangramento direto na vida por rodada/Por cena fora de um combate
 ## Sangramento Arterial
@@ -17,6 +18,7 @@ Receber esse efeito uma segunda vez causa Fratura Exposta (Braço)
 Seu movimento é cravado em 1,5m e recebe desvantagens em todos os testes que utilizem a perna. Causa sangramento até ser recuperado
 ## Fratura Exposta (Braço)
 Todos os seus ataques corporais causam metade do dano e seus ataques a distancia recebem desvantagem ao atacar. Não pode realizar ações de Aparar
+##
 ## Edens Corruptae (1)
 "A podridão do Erebus corrompe e devora toda alma forte"
 Não desenvolve nem um sintoma
