@@ -195,4 +195,5 @@ Apesar de ter esse preço, tipos diferentes de cargas tem preços diferentes
 - Preço 375u
 - Peso 1,5
 - Carga: 1
-### Pente 
+### Pente de Munição
+Seu peso e carga vária dependendo da quantidade de balas armazenadas e o tipo da bala
