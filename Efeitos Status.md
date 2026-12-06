@@ -8,7 +8,9 @@ Causa 1d6 de dano de sangramento direto na vida por rodada/Por cena fora de um c
 Enquanto Sangramento Arterial estiver aplicado, Sangramento também é aplicado.
 (Ou seja, você vai tomar 1d6+1d4 e o sangramento só finaliza quando o sangramento arterial finalizar)
 ## Fratura (Perna)
-## Fratura (Braço)
-## Fratura Exposta
+Perde 3m de movimento e não pode realizar ações de corrida
 
+## Fratura (Braço)
+## Fratura Exposta (Perna)
+## Fratura Exposta (Braço)
 # Efeitos Positivos
