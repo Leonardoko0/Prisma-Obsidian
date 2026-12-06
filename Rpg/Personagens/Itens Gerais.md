@@ -55,13 +55,13 @@
 - Peso 0,1
 - Dano 8d6 Perfuração
 - Taxa de Erro: 1d6
-Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 1 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com a DT do seu arremesso 
+Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 1 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso
 #### Pulso-K
 - Preço 350u
 - Peso 0,1
 - Dano 12d10 EMP
 - Taxa de Erro 1d6
-Jogue a granada contra o alvo (DT Arremesso: 5+1cada 0,5 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com a DT do seu arremesso
+Jogue a granada contra o alvo (DT Arremesso: 5+1cada 0,5 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso
 #### Flash-84B
 - Preço 75u
 - Peso 0,1
@@ -79,7 +79,7 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 3 espaços)
 - Peso 0,1
 - Dano 8d8 Plasma
 - Taxa de Erro 1d8
-Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o result do seu arremesso 
+Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 1 espaços) ao acertar o alvo tem direito a um salvaguarda de (Agi) com o resultado do seu arremesso 
 ### Caóticas
 ### Armagedom 
 ## Kits
