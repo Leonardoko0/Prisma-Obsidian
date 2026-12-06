@@ -44,5 +44,6 @@ Receber esse efeito uma segunda vez, fica Debilitado
 Rebe -5 em testes físicos
 ## Vulnerável
 Recebe -2 na DT
-##
+## Desprevenido
+Recebe -5 na DT e não pode realizar reações 
 # Efeitos Positivos
