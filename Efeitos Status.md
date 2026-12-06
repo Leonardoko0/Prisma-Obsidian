@@ -42,9 +42,10 @@ Recebe -5 na DT e não pode realizar reações
 Sua arma corpo a corpo deixa de adicionar sua força ou agilidade no ataque
 Ao ser danificado uma segunda vez causa Lâmina Rachada
 ### Lâmina Rachada
-Sua arma corpo a corpo causa -2 de dano
-Ao ser danificado uma segunda vez causa Lâmina quebrada
+Sua arma corpo a corpo causa -2 de dano e -2 a cada tier superior do comum. Todos os efeitos Anteriores
+Ao ser danificado uma segunda vez causa Lâmina Quebrada
 ### Lâmina Quebrada
+O dano da sua arma corpo a corpo é cortado pela metade. Todos os efeitos Anteriores
 ### Ferrolho Empoeirado
 ### Ferrolho Sobreaquecido
 ### Ferrolho Derretido
