@@ -5,7 +5,8 @@ Efeitos Status são efeitos positivos ou negativos que o seu personagem pode peg
 Causa 1d4 de dano de sangramento direto na vida por rodada/Por cena fora de um combate
 ## Sangramento Arterial
 Causa 1d6 de dano de sangramento direto na vida por rodada/Por cena fora de um combate.
-Enquanto Sangramento Arterial estiver ativo, Sangramento também 
+Enquanto Sangramento Arterial estiver aplicado, Sangramento também é aplicado.
+(Ou seja, você vai tomar 1d6+1d4 e o sangramento só finaliza quando o sangramento arterial finalizar)
 ##
 ##
 ##
