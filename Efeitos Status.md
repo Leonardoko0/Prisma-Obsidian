@@ -53,8 +53,9 @@ Ao ser danificado uma segunda vez causa Ferrolho Sobreaquecido
 -2 em testes de acerto e taxa de trava aumenta em 1 (1 e 2).
 Ao ser danificado uma segunda vez causa Ferrolho Derretido
 ### Ferrolho Derretido
--5 em teste de acerto 
+-5 em teste de acerto e a taxa de trava aumenta em 3 (1, 2, 3, 4 e 5)
 ### Armadura Esburacada
+Absorção 
 ### Armadura de Vidro
 ## Corrupção
 ### Edens Corruptae (1)
