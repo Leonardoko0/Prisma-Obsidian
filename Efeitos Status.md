@@ -2,23 +2,23 @@
 Efeitos Status são efeitos positivos ou negativos que o seu personagem pode pegar das mais diversas formas. Muitos deles não acabam com tempo e precisam de um item especifico para isso
 # Efeitos Negativos
 ## Corporais
-## Sangramento
+### Sangramento
 Causa 1d4 de dano de sangramento direto na vida por rodada/Por cena fora de um combate
-## Sangramento Arterial
+### Sangramento Arterial
 Causa 1d6 de dano de sangramento direto na vida por rodada/Por cena fora de um combate.
 Enquanto Sangramento Arterial estiver aplicado, Sangramento também é aplicado.
 (Ou seja, você vai tomar 1d6+1d4 e o sangramento só finaliza quando o sangramento arterial finalizar)
-## Fratura (Perna)
+### Fratura (Perna)
 Perde 3m de movimento e não pode realizar ações de corrida e Investida
 Receber esse efeito uma segunda vez causa Fratura Exposta (Perna)
-## Fratura (Braço)
+### Fratura (Braço)
 Perde a capacidade de realizar ações como: Pancada, Fintar e Mirar
 Receber esse efeito uma segunda vez causa Fratura Exposta (Braço)
-## Fratura Exposta (Perna)
+### Fratura Exposta (Perna)
 Seu movimento é cravado em 1,5m e recebe desvantagens em todos os testes que utilizem a perna. Causa sangramento até ser recuperado
-## Fratura Exposta (Braço)
+### Fratura Exposta (Braço)
 Todos os seus ataques corporais causam metade do dano e seus ataques a distancia recebem desvantagem ao atacar. Não pode realizar ações de Aparar
-##
+## Físicos
 ## Edens Corruptae (1)
 "A podridão do Erebus corrompe e devora toda alma forte"
 Não desenvolve nem um sintoma
@@ -37,6 +37,7 @@ Fica Lento
 Estâmina não regenera mais
 ## Edens Corruptae (5)
 "**Morte**"
+## Mentais
 ## Lento
 Perde metade do Movimento
 ## Fraco
@@ -49,8 +50,10 @@ Recebe -2 em testes mentais
 Receber esse efeito uma segunda vez, fica Esmorecido 
 ## Esmorecido
 Rebe -5 em testes Mentais
+## Defesa
 ## Vulnerável
 Recebe -2 na DT
 ## Desprevenido
 Recebe -5 na DT e não pode realizar reações 
+## Corrupção
 # Efeitos Positivos
