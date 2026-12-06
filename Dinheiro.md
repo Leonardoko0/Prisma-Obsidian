@@ -22,7 +22,7 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 |   Um espetinho e comidas de feira   |   5u    |      Um luxo comum de uma ferinha      |
 |          Bebidas Enlatadas          |   5u    |    Um luxo de alguém nada saúdavel     |
 | Um prato/Marmita em um restaurante  |   20u   |     Um luxo que nem todos possuem      |
-|    Cervejas artesanais e Drinks     |   50u   |   Uma noite de bebedeira confortável   |
+|    Cervejas artesanais e Drinks     | 10/50u  |   Uma noite de bebedeira confortável   |
 | Pratos mais diversos e de qualidade |  100u   | Alimenta uma equipe com comes e bebes  |
 |             Doces Caros             |  100u   |   Bolos e Brigadeiros para uma festa   |
 |      Pratos de alta qualidade       |  250u   | Alimenta muito uma equipe com dinheiro |
@@ -36,4 +36,5 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 |          Roupas comuns           |    50u    |          Quem ganha algum dinheiro usa          |
 | Roupas diferenciadas e temáticas | 100u/500u | Vária na imensa quantidade de coisas aleatórias |
 |           Roupas boas            |   200u    |         Roupas "bonitas" e confortáveis         |
-|                                  |           |                                                 |
+|       Roupas de casamento        |   1000u   |      Roupas que você vai usar poucas vezes      |
+|          Roupas de luxo          |  1000u+   |         "A alta sociedade e seus luxos"         |
