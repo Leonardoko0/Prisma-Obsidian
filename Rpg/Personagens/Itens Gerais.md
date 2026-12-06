@@ -130,6 +130,8 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1 cada 0,5 espaços) ao acertar o
 - Carga: 2
 - Usos: 5
 - Efeito: Conserta 1 categoria de danificado, permite fazer isso fora de uma ação de descanso
+### Mantimentos para Missão
+
 ## Saúde
 ### Bandagem Improvisada
 - Preço: 10u/Criado a Mão
