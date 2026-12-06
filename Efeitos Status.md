@@ -19,8 +19,10 @@ Seu movimento é cravado em 1,5m e recebe desvantagens em todos os testes que ut
 Todos os seus ataques corporais causam metade do dano e seus ataques a distancia recebem desvantagem ao atacar. Não pode realizar ações de Aparar
 ## Edens Corruptae (1)
 "A podridão do Erebus corrompe e devora toda alma forte"
-
+Não desenvolve nem um sintoma
 ## Edens Corruptae (2)
+O personagem começa a ficar mais pálido e suas veias marcam a pele
+
 ## Edens Corruptae (3)
 ## Edens Corruptae (4)
 ## Edens Corruptae (5)
