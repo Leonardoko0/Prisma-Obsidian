@@ -17,4 +17,5 @@ Receber esse efeito uma segunda vez causa Fratura Exposta (Braço)
 Seu movimento é cravado em 1,5m e recebe desvantagens em todos os testes que utilizem a perna. Causa sangramento até ser recuperado
 ## Fratura Exposta (Braço)
 Todos os seus ataques corporais causam metade do dano e seus ataques a distancia recebem desvantagem ao atacar. Não pode realizar ações de Aparar
+## Consumptor Corruptio
 # Efeitos Positivos
