@@ -28,4 +28,8 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 |      Pratos de alta qualidade       |  250u   | Alimenta muito uma equipe com dinheiro |
 |          Bebidas Luxuosas           |  500u   |    Só Drinks da mais alta qualidade    |
 |           Pratos Luxuosos           |  1000u  |    Uma coisa que só se come uma vez    |
-|    Baquetes e pratos cerimoniais    | 10000u+ |                                        |
+|    Baquetes e pratos cerimoniais    | 10000u+ | Comidas de luxos para a alta sociedade |
+# Roupas
+|          Exemplo           | Custo |         Luxo         |
+| :------------------------: | :---: | :------------------: |
+| Vestes relativamente feias |  10   | todo mundo consegue  |
