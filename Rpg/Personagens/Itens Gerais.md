@@ -102,26 +102,30 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Efeito: Conserta sua armadura totalmente
 ## Munições
 
-|    -    |  SM  |  ME  |  HV  |  SH  |     LG     |     CH     |
-| :-----: | :--: | :--: | :--: | :--: | :--------: | :--------: |
-| Pequena | 100u | 125u | 200u | 150u | 150u & 1.0 | 125u & 0,5 |
-|  Média  | 150u | 250u | 350u | 250u | 250u & 2,0 | 250u & 1,0 |
-| Grande  | 200u | 325u | 500u | 350u | 350u & 3,0 | 375u & 1,5 |
+|    -    |  SM  |  ME  |  HV  |  SH  |  LG  |  CH  |
+| :-----: | :--: | :--: | :--: | :--: | :--: | :--: |
+| Pequena | 100u | 125u | 200u | 150u | 150u | 125u |
+|  Média  | 150u | 250u | 350u | 250u | 250u | 250u |
+| Grande  | 200u | 325u | 500u | 350u | 350u | 375u |
 
 ### Balas pequenas
 #### Pacote Pequeno (15)
 - Preço: 100u
 - Peso: 0,5
+- Carga: 0,5
 #### Pacote Médio (30)
 - Preço: 150u
 - Peso: 1
+- Carga: 0,5
 #### Pacote Grande (45)
 - Preço: 200u
 - Peso: 1,5
+- Carga: 1
 ### Balas Médias
 #### Pacote Pequeno (30)
 - Preço 125u
 - Peso 1
+- Carga: 0,5
 #### Pacote Médio (60)
 - Preço 250u
 - Peso 2
