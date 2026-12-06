@@ -33,8 +33,7 @@
               "title": "Lista de Oq Fazer"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,13 +185,13 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "c2ff82756767ecc3",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Lista de Oq Fazer.md",
     "Efeitos Status.md",
     "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
-    "Lista de Oq Fazer.md",
     "Rpg/Regras/Estâmina.md",
     "Rpg/Personagens/Implantes.md",
     "Rpg/Personagens/Raça.md",
