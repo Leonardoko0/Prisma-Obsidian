@@ -160,13 +160,13 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Peso: 0,1
 - Carga: 1
 - Usos: 1
-- Efeito: Finaliza Efeito de fratura em um descanso curto
+- Efeito: Finaliza efeito de Fratura em um descanso curto
 ### Tala Médica
-- Preço: 10u/Criado a Mão
+- Preço: 50u
 - Peso: 0,1
 - Carga: 1
 - Usos: 1
-- Efeito: Finaliza Efeito de fratura e Finaliza e
+- Efeito: Finaliza efeito de Fratura e finaliza Fratura Exposta em um descanso curto
 ### Tala Tática
 
 ## Munições
