@@ -42,9 +42,9 @@ Recebe -5 na DT e não pode realizar reações
 ### Lâmina Rachada
 ### Lâmina Quebrada
 ### Ferrolho Empoeirado
-###
-###
-###
+### Ferrolho Sobreaquecido
+### Ferrolho Derretido
+### Armadura Esburacada
 ###
 ## Corrupção
 ### Edens Corruptae (1)
