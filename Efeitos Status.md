@@ -27,16 +27,25 @@ Receber esse efeito uma segunda vez, fica Debilitado
 ### Debilitado
 Rebe -5 em testes físicos
 ## Mentais
-## Frustrado
+### Frustrado
 Recebe -2 em testes mentais
 Receber esse efeito uma segunda vez, fica Esmorecido 
-## Esmorecido
+### Esmorecido
 Rebe -5 em testes Mentais
 ## Defesa
 ### Vulnerável
 Recebe -2 na DT
 ### Desprevenido
 Recebe -5 na DT e não pode realizar reações 
+## Armas e Armaduras
+### Lâmina Lascada
+###
+###
+###
+###
+###
+###
+###
 ## Corrupção
 ### Edens Corruptae (1)
 "A podridão do Erebus corrompe e devora toda alma forte"
