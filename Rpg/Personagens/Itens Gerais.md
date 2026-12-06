@@ -81,7 +81,7 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Peso: 1
 - Carga: 1
 - Usos: 1
-- Efeito: Conserta 50 porcento da sua armadura
+- Efeito: Conserta 50% da sua armadura e anula efeitos de armadura
 ### ENEMY plate (Full Damage)
 - Preço: 350u
 - Peso: 1,5
