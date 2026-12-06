@@ -9,8 +9,9 @@ Enquanto Sangramento Arterial estiver aplicado, Sangramento também é aplicado.
 (Ou seja, você vai tomar 1d6+1d4 e o sangramento só finaliza quando o sangramento arterial finalizar)
 ## Fratura (Perna)
 Perde 3m de movimento e não pode realizar ações de corrida
-
 ## Fratura (Braço)
+Perde a capacidade de realizar ações como: Pancada, Fintar e Mirar
 ## Fratura Exposta (Perna)
+
 ## Fratura Exposta (Braço)
 # Efeitos Positivos
