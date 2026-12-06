@@ -26,4 +26,6 @@ O dinheiro no Prisma é a moeda Sci-fi mais genérica possível que é chamada d
 | Pratos mais diversos e de qualidade |  100u   | Alimenta uma equipe com comes e bebes  |
 |             Doces Caros             |  100u   |   Bolos e Brigadeiros para uma festa   |
 |      Pratos de alta qualidade       |  250u   | Alimenta muito uma equipe com dinheiro |
-|          Bebidas Luxuosas           |  500u   |                  Só d                  |
+|          Bebidas Luxuosas           |  500u   |    Só Drinks da mais alta qualidade    |
+|           Pratos Luxuosos           |  1000u  |    Uma coisa que só se come uma vez    |
+|    Baquetes e pratos cerimoniais    | 10000u+ |                                        |
