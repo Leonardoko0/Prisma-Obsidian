@@ -1,4 +1,4 @@
 #Regras [[Regras]]
 A Influencia do prisma é uma "Moeda" que você recebe toda vez que realiza uma missão. Existem 2 tipos de Influencia: A individual e a do grupo.
 
-A influencia individual é a moeda que o seu personagem normalmente usa pa
+A influencia individual é a moeda que o seu personagem normalmente usa para comprar coisas do prisma ou equipamento para ele. Já a influencia do grupo é uma coisa mais geral e normalmente é usada para comprar partes de nave ou coisas que todos vão gostar de ter.
