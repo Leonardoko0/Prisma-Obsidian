@@ -24,7 +24,9 @@ Não desenvolve nem um sintoma
 O personagem começa a ficar mais pálido e suas veias marcam a pele, ele se sente mais fraco
 Perde 1,5m de movimento
 ## Edens Corruptae (3)
-O personagem se sente enjoado e vomita ocasionalmente, além disso
+O personagem se sente enjoado e vomita ocasionalmente, além disso a pele parece se tornar mais fina e frágil e seus olhos ficam irritados
+-2 Em todos os testes
+Ataques inimigos causam +3 de dano direto na vida
 ## Edens Corruptae (4)
 ## Edens Corruptae (5)
 # Efeitos Positivos
