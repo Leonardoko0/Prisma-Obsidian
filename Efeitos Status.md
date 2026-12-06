@@ -30,9 +30,14 @@ Ataques inimigos causam +3 de dano direto na vida
 ## Edens Corruptae (4)
 O personagem se sente tonto e sua noção de espaço e equilíbrio são distorcidos. Focos de sangramento saem da pele e face, e junto disso a percepção de cores é perdida
 Vida atual e total é dividida pela metade
-Movimento cortado pela metade
+Fica Lento
 -5 em todos os testes
 Estâmina não regenera mais
 ## Edens Corruptae (5)
 "**Morte**"
+## Lento
+##
+##
+##
+##
 # Efeitos Positivos
