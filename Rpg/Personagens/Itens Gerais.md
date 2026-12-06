@@ -90,7 +90,7 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 - Preço: 500u
 - Peso: 2
 - Usos: 3
-- Efeito: Concerta 50 porcento da sua armadura
+- Efeito: Concerta 50% da sua armadura
 ### ENEMY plate (FD Pack)
 - Preço: 800u
 - Peso: 3,5
