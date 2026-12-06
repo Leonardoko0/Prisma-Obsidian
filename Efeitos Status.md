@@ -47,6 +47,8 @@ Ao ser danificado uma segunda vez causa Lâmina Quebrada
 ### Lâmina Quebrada
 O dano da sua arma corpo a corpo é cortado pela metade. Todos os efeitos Anteriores
 ### Ferrolho Empoeirado
+Ao atirar role 1d20, no 1 sua arma trava e não atira
+Ao ser danificado uma segunda vez causa Ferrolho Sobreaquecido
 ### Ferrolho Sobreaquecido
 ### Ferrolho Derretido
 ### Armadura Esburacada
