@@ -176,12 +176,17 @@ Jogue a granada contra o alvo (DT Arremesso: 5+1cada 3 espaços) ao acertar o al
 
 ## Vida
 ### Kit Médico Amarelo 
- Preço: 50u
-- Peso: 0,1
-- Carga: 1
-- Usos: 1
-- Efeito:  Cura 2d4+ metade 
+- Preço: 250u
+- Peso: 2
+- Carga: 3
+- Usos: 2
+- Efeito: Cura 2d4 + metade de seu LV
 ### Kit Médico Vermelho
+- Preço: 450u
+- Peso: 2
+- Carga: 3
+- Usos: 2
+- Efeito: Cura 2d4 + metade de seu LV
 ### Kit Médico Prisma
 ## Munições
 
