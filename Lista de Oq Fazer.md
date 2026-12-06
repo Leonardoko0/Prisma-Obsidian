@@ -6,7 +6,7 @@
 - ~~Implantes Regra~~
 - ~~Implantes~~
 - ~~Efeitos Status~~
-- Novos Itens Gerais e Operacionais (Slints para ossos, bandagens)
+- ~~Novos Itens Gerais e Operacionais (Slints para ossos, bandagens) ~~
 - Dinheiro: Explicar relativamente o custo das coisas e explicar pontos de influencia
 - Fazer algumas novas armas (Arco e blá blá blá)
 - Terminar os Tipos de Dano
