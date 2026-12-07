@@ -18,8 +18,8 @@ Você gasta sua cena de interlúdio descansando sua mente e se recupera de efeit
 Você passa sua cena de interlúdio comendo uma comida saborosa e recupera vida igual a dois dados de vida ou metade de seus dados de vida. (O que for menor)
 ## Manutenção de Armas
 Você passa sua cena de interlúdio cuidando das suas armas e conserta um nível de danificado.
-## Revisar Caso
-Se em uma investigação, você repassa o caso em sua cabeça pensando em algum ponto que você deixou passar. Permite que o jogador tente ecaixar
+## Quadro de Investigação
+Se em uma investigação, você repassa o caso em sua cabeça pensando em algum ponto que você deixou passar. Permite que o jogador tente encaixar Elos e procurar novos
 # Descanso Longo
 Um descanso longo é uma parada onde os jogadores vão passar um bom tempo dormindo, comendo e descansando.
 
