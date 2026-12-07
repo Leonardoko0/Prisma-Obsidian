@@ -75,7 +75,8 @@
               "title": "Cenas Furtivas (Fazer Cartas)"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -227,14 +228,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "129fdb495341a08d",
+  "active": "681495240ac7be33",
   "lastOpenFiles": [
     "Rpg/Personagens/Aparatos.md",
+    "Lista de Oq Fazer.md",
     "Rpg/Personagens/Armas.md",
     "Cenas Furtivas (Fazer Cartas).md",
     "Cenas Investigativas (Fazer Cartas).md",
     "Talentos.md",
-    "Lista de Oq Fazer.md",
     "Drifter.md",
     "Rpg/Personagens/Raça.md",
     "Efeitos Status (Fazer Cartas).md",
