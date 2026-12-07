@@ -16,7 +16,8 @@ Você passa sua cena de interlúdio descansando e se recupera de efeitos negativ
 Você gasta sua cena de interlúdio descansando sua mente e se recupera de efeitos negativos mentais
 ## Comer
 Você passa sua cena de interlúdio comendo uma comida saborosa e recupera vida igual a dois dados de vida ou metade de seus dados de vida. (O que for menor)
-## 
+## Manutenção de Armas
+Você passa sua cena de interlúdio cuidando das suas armas e conserta um nível de danificado.
 # Descanso Longo
 Um descanso longo é uma parada onde os jogadores vão passar um bom tempo dormindo, comendo e descansando.
 
