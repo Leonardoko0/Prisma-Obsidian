@@ -33,8 +33,7 @@
               "title": "Lista de Oq Fazer"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,7 +185,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "c2ff82756767ecc3",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
     "Lista de Oq Fazer.md",
     "Efeitos Status (Fazer Cartas).md",
