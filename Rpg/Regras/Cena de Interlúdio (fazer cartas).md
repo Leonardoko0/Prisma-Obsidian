@@ -23,4 +23,4 @@ Se em uma investigação, você repassa o caso em sua cabeça pensando em algum 
 # Descanso Longo
 Um descanso longo é uma parada onde os jogadores vão passar um bom tempo dormindo, comendo e descansando.
 
-Um personagem que realiza um descanso longo recupera toda sua vida e metade de seus Dados de Vida totais. Além disso ele pode realizar algumas ações.
+Um personagem que realiza um descanso longo recupera toda sua vida e metade de seus Dados de Vida totais.

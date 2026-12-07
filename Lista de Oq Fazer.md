@@ -8,7 +8,7 @@
 - ~~Efeitos Status~~
 - ~~Novos Itens Gerais e Operacionais (Slints para ossos, bandagens) ~~
 - ~~Dinheiro: Explicar relativamente o custo das coisas e explicar pontos de influencia ~~
-- Sistema de interlúdio/descanso
+- Sistema de interlúdio/descanso 
 - Fazer algumas novas armas (Arco e blá blá blá)
 - Terminar os Tipos de Dano
 - Terminar o Sistema de Salas
