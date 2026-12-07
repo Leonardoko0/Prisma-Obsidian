@@ -12,7 +12,9 @@ Um personagem pode gastar Dados de Vida no final de um descanso curto, até o m�
 ## Descansar
 Você passa sua cena de interlúdio descansando e recupera vida igual a dois dados de vida ou metade de seus dados de vida. (O que for menor)
 ## Ler/Atividades Mentais
-
+Você gasta sua cena de interlúdio descansando sua mente e se recupera de efeitos negativos mentais
+## Comer
+Você passa sua cena de interlúdio descansando e recupera vida igual a dois dados de vida ou metade de seus dados de vida. (O que for menor)
 # Descanso Longo
 Um descanso longo é uma parada onde os jogadores vão passar um bom tempo dormindo, comendo e descansando.
 
