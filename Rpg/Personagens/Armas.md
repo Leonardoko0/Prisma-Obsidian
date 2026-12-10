@@ -128,14 +128,14 @@
 - Descrição:
 #### Arco
 - Preço: 250u
-- Dano: 
-- Peso: 
-- Carga: 
-- Alcance: 
-- Crítico: 
+- Dano: 1d8 Perfurante
+- Peso: 4 kg
+- Carga: 2
+- Alcance: 10m/20m
+- Crítico: 18/2x
 - Munição: (Flecha) 2
 - Balas por Ataque: 1
-- Propriedades: Silenciado
+- Propriedades: Silenciado, Duas Mãos (Segunda Flecha)
 - Descrição:
 ### Corporal
 |     Nome      | Preço |      Dano      |  Peso  | Alcance | Crítico | Propriedades            |
