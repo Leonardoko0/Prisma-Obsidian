@@ -26,5 +26,7 @@
 | :------: |
 |  Ácido   |
 |  Plasma  |
-## (VE) Veneno
-**Veneno**
+## (COR) Corporal
+|   **Veneno**    |
+| :-------------: |
+| **Sangramento** |
