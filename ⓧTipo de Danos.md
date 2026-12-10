@@ -16,4 +16,8 @@
 
 ## (RAD) Radio
 **Radiação**
-## (Δ)
+## (ΔΩ) Superior
+
+|  **Éter**  |
+| :--------: |
+| **Erebus** |
