@@ -21,3 +21,8 @@
 |  **Éter**  |
 | :--------: |
 | **Erebus** |
+## (ENE) Energético
+| Elétrico |
+| :------: |
+|  Ácido   |
+|  Plasma  |
