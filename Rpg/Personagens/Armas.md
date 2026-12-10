@@ -15,7 +15,7 @@
 |     M9P+     | 350u  |   1d6 Sônico   | 4,0 kg | 15m/27m  |  19/x2  | (Pressão) Silenciado      |
 |   Mark 629   | 500u  | 1d12 Balístico | 5,0 kg | 10m/14m  |   x2    | (Long) Pesado             |
 |  Ruger LCP   | 300u  | 1d4 Balístico  | 3,0 kg | 7 m/14 m |  18/x4  | (Small) Silenciado,Rápido |
-|     Arco     | 300u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
+|     Arco     | 250u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
 #### Enforcer M10
 - Preço: 300u
 - Dano: 1d8 Balístico
@@ -127,15 +127,15 @@
 - Propriedades: Silenciado, Rápido
 - Descrição:
 #### Arco
-- Preço: 200u
-- Dano: 1d4 Balístico
-- Peso: 1,0
-- Carga: 1
-- Alcance: 7 m/14 m
-- Crítico: 18/x4
-- Munição: (Small) 7 Balas
+- Preço: 250u
+- Dano: 
+- Peso: 
+- Carga: 
+- Alcance: 
+- Crítico: 
+- Munição: (Flecha) 2
 - Balas por Ataque: 1
-- Propriedades: Silenciado, Rápido
+- Propriedades: Silenciado
 - Descrição:
 ### Corporal
 |     Nome      | Preço |      Dano      |  Peso  | Alcance | Crítico | Propriedades            |
