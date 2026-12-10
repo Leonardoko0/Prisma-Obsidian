@@ -11,4 +11,7 @@
 | Queimadura |
 | :--------: |
 | Congelante |
-## HF)
+## (HF) Alta Frequência
+**Sônico**
+
+##
