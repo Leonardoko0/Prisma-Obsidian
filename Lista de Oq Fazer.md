@@ -10,7 +10,7 @@
 - ~~Dinheiro: Explicar relativamente o custo das coisas e explicar pontos de influencia ~~
 - ~~Sistema de interlúdio/descanso ~~
 - ~~Fazer algumas novas armas (Arco e blá blá blá)~~
-- Terminar os Tipos de Dano
+- ~~Terminar os Tipos de Dano~~
 - Terminar o Sistema de Salas
 - Fazer o sistema de melhoramento de arma
 - Sistemática de combate de Horda
