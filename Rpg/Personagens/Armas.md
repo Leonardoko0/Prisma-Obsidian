@@ -5,7 +5,7 @@
 
 |     Nome     | Preço |      Dano      |  Peso  | Alcance  | Crítico | Propriedades              |
 | :----------: | :---: | :------------: | :----: | :------: | :-----: | :------------------------ |
-|   Enforcer   | 200u  | 1d8 Balístico  | 3,5 kg |  9m/16m  |   x2    | (Small)                   |
+|   Enforcer   | 300u  | 1d8 Balístico  | 3,5 kg |  9m/16m  |   x2    | (Small)                   |
 |   Caldwell   | 250u  | 3d4 Balístico  | 4,0 kg |  6m/8m   |   x2    | (Shell) Curto Alcance     |
 | STI DVC ltd. | 200u  | 1d6 Balístico  | 3,0 kg | 10m/18m  |  19/x3  | (Light)                   |
 |  Enforcer D  | 350u  | 1d12 balístico | 4,5 kg |  7m/12m  |  19/x2  | (Medium) Supressor Luz    |
@@ -16,7 +16,6 @@
 |   Mark 629   | 400u  | 1d12 Balístico | 5,0 kg | 10m/14m  |   x2    | (Long) Pesado             |
 |  Ruger LCP   | 200u  | 1d4 Balístico  | 3,0 kg | 7 m/14 m |  18/x4  | (Small) Silenciado,Rápido |
 |     Arco     | 200u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
-
 #### Enforcer M10
 - Preço: 200u
 - Dano: 1d8 Balístico
@@ -117,6 +116,17 @@
 - Propriedades: Pesado 
 - Descrição:
 #### Ruger LCP Modded
+- Preço: 200u
+- Dano: 1d4 Balístico
+- Peso: 1,0
+- Carga: 1
+- Alcance: 7 m/14 m
+- Crítico: 18/x4
+- Munição: (Small) 7 Balas
+- Balas por Ataque: 1
+- Propriedades: Silenciado, Rápido
+- Descrição:
+#### Arco
 - Preço: 200u
 - Dano: 1d4 Balístico
 - Peso: 1,0
