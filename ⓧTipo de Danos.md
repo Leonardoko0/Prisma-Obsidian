@@ -1,7 +1,14 @@
 #Regras [[Rpg/Regras/Combate|Combate]]
-### (COM) Comum
+## (COM) Comum
 
-| Cortante    |
-| ----------- |
+|  Cortante   |
+| :---------: |
 | Contundente |
 | Perfurante  |
+|  Balístico  |
+## (ISO) Isolante
+
+| Queimadura |
+| :--------: |
+| Congelante |
+## HF)
