@@ -6,18 +6,18 @@
 |     Nome     | Preço |      Dano      |  Peso  | Alcance  | Crítico | Propriedades              |
 | :----------: | :---: | :------------: | :----: | :------: | :-----: | :------------------------ |
 |   Enforcer   | 300u  | 1d8 Balístico  | 3,5 kg |  9m/16m  |   x2    | (Small)                   |
-|   Caldwell   | 250u  | 3d4 Balístico  | 4,0 kg |  6m/8m   |   x2    | (Shell) Curto Alcance     |
-| STI DVC ltd. | 200u  | 1d6 Balístico  | 3,0 kg | 10m/18m  |  19/x3  | (Light)                   |
-|  Enforcer D  | 350u  | 1d12 balístico | 4,5 kg |  7m/12m  |  19/x2  | (Medium) Supressor Luz    |
-|   V.S.M 9    | 275u  | 2d4 Queimadura | 5,5 kg |    8m    |   x3    | (Power)                   |
-|   Skorpion   | 450u  | 2d6 Balístico  | 4,0 kg |  8m/14m  |   x2    | (Light) Automático        |
-|    MP5A3     | 650u  | 2d6 Balístico  | 6,0 kg | 12m/18m  |  19/x2  | (Small) Automático        |
-|     M9P+     | 250u  |   1d6 Sônico   | 4,0 kg | 15m/27m  |  19/x2  | (Pressão) Silenciado      |
-|   Mark 629   | 400u  | 1d12 Balístico | 5,0 kg | 10m/14m  |   x2    | (Long) Pesado             |
-|  Ruger LCP   | 200u  | 1d4 Balístico  | 3,0 kg | 7 m/14 m |  18/x4  | (Small) Silenciado,Rápido |
-|     Arco     | 200u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
+|   Caldwell   | 350u  | 3d4 Balístico  | 4,0 kg |  6m/8m   |   x2    | (Shell) Curto Alcance     |
+| STI DVC ltd. | 300u  | 1d6 Balístico  | 3,0 kg | 10m/18m  |  19/x3  | (Light)                   |
+|  Enforcer D  | 450u  | 1d12 balístico | 4,5 kg |  7m/12m  |  19/x2  | (Medium) Supressor Luz    |
+|   V.S.M 9    | 375u  | 2d4 Queimadura | 5,5 kg |    8m    |   x3    | (Power)                   |
+|   Skorpion   | 550u  | 2d6 Balístico  | 4,0 kg |  8m/14m  |   x2    | (Light) Automático        |
+|    MP5A3     | 750u  | 2d6 Balístico  | 6,0 kg | 12m/18m  |  19/x2  | (Small) Automático        |
+|     M9P+     | 350u  |   1d6 Sônico   | 4,0 kg | 15m/27m  |  19/x2  | (Pressão) Silenciado      |
+|   Mark 629   | 500u  | 1d12 Balístico | 5,0 kg | 10m/14m  |   x2    | (Long) Pesado             |
+|  Ruger LCP   | 300u  | 1d4 Balístico  | 3,0 kg | 7 m/14 m |  18/x4  | (Small) Silenciado,Rápido |
+|     Arco     | 300u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
 #### Enforcer M10
-- Preço: 200u
+- Preço: 300u
 - Dano: 1d8 Balístico
 - Peso: 1,5
 - Carga: 1
@@ -28,7 +28,7 @@
 - Propriedades: N/a
 - Descrição:
 #### Caldwell Handcannon
-- Preço: 250u
+- Preço: 350u
 - Dano: 3d4 Balístico
 - Peso: 2,0
 - Carga: 1
@@ -39,7 +39,7 @@
 - Propriedades: Curto Alcance
 - Descrição:
 #### STI DVC ltd. Custom
-- Preço: 200u
+- Preço: 300u
 - Dano: 1d6 Balístico
 - Peso: 1,0
 - Carga: 1
@@ -50,7 +50,7 @@
 - Propriedades: N/a
 - Descrição:
 #### Enforcer “Diablos”
-- Preço: 350u
+- Preço: 450u
 - Dano: 1d12 balístico
 - Peso: 2,5
 - Carga: 2
@@ -61,7 +61,7 @@
 - Propriedades: Supressor Luz (Talvez peso)
 - Descrição:
 #### V.S.M 9
-- Preço: 275u
+- Preço: 375u
 - Dano: 2d4+3 Queimadura
 - Peso: 3,5
 - Carga: 1
@@ -72,7 +72,7 @@
 - Propriedades: N/A
 - Descrição:
 #### Skorpion vz.61
-- Preço: 450u
+- Preço: 550u
 - Dano: 2d6 Balístico
 - Peso: 2,0
 - Carga: 1
@@ -94,7 +94,7 @@
 - Propriedades: Automático
 - Descrição:
 #### BlackDown M9P+
-- Preço: 250u
+- Preço: 350u
 - Dano: 1d6 Sônico
 - Peso: 2,0
 - Carga: 1
@@ -105,7 +105,7 @@
 - Propriedades: Silenciado, Sem projétil  
 - Descrição:
 #### M&A Mark 629
-- Preço: 400u
+- Preço: 500u
 - Dano: 1d12 Balístico
 - Peso: 3,0
 - Carga: 2
@@ -116,7 +116,7 @@
 - Propriedades: Pesado 
 - Descrição:
 #### Ruger LCP Modded
-- Preço: 200u
+- Preço: 300u
 - Dano: 1d4 Balístico
 - Peso: 1,0
 - Carga: 1
