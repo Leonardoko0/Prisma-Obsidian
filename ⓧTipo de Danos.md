@@ -14,4 +14,6 @@
 ## (HF) Alta Frequência
 **Sônico**
 
-##
+## (RAD) Radio
+**Radiação**
+## 
