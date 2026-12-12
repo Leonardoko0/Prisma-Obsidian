@@ -12,6 +12,7 @@
 - ~~Fazer algumas novas armas (Arco e blá blá blá)~~
 - ~~Terminar os Tipos de Dano~~
 - Terminar o Sistema de Salas
+- Fazer Mais Traits/Mexer nos Traits
 - Fazer o sistema de melhoramento de arma
 - Sistemática de combate de Horda
 - Terminar sistemática de utilizar habilidades fora de combate

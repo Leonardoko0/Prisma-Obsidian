@@ -118,7 +118,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -270,10 +270,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "7f38ab21627c7613",
+  "active": "c2ff82756767ecc3",
   "lastOpenFiles": [
-    "Lista de Oq Fazer.md",
     "Rpg/Personagens/Armas.md",
+    "Lista de Oq Fazer.md",
     "Rpg/Personagens/Aparatos.md",
     "Talentos.md",
     "Rpg/Personagens/Implantes.md",
