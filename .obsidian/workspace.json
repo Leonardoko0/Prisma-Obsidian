@@ -89,8 +89,7 @@
               "title": "Implantes"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -242,8 +241,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "f659e1878fb861e2",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Rpg/Personagens/Implantes.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Artilherista.md",
@@ -264,7 +264,6 @@
     "Influencia no Prisma.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Regras/Estâmina.md",
-    "Rpg/Personagens/Implantes.md",
     "Rpg/Personagens/Atributos.md",
     "Rpg/Personagens/Nômade.md",
     "ⓧJet Ski veloz (Mudar nome).md",
