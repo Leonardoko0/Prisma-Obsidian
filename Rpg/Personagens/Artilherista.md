@@ -66,7 +66,7 @@ Caso finalize um alvo inimigo com a Magnum, você recebe o bônus “Dead-eye”
 ## **Draw**
 Você domina a arte de sacar e atirar com agilidade. Sua mão vai à arma quase instintivamente, permitindo que dispare antes mesmo que a maioria reaja. Mesmo que o primeiro disparo falhe, sua confiança e velocidade garantem que esteja sempre pronto para tentar novamente, sem perder o ritmo do combate.
 
-**LV 3, Chain Magnum:** A Magnum pode realizar 3 ações. No seu turno, atirar custa 1 PP a menos no primeiro disparo. Entretanto, disparos consecutivos ficam cada vez mais difíceis: cada novo tiro sofre –1d20 na rolagem de ataque.
+**LV 3, Chain Magnum:** A Magnum pode realizar 3 ações. No seu turno, atirar custa 1 PP a menos no primeiro disparo. Porém, disparos consecutivos ficam cada vez mais difíceis: cada novo tiro sofre –1d20 na rolagem de ataque.
 
 **LV 9, Duelo:** Gaste 1 PP para marcar um alvo como "Rival" enquanto esse alvo não sair do seu campo de visão anule desvantagens (que não sejam especiais) do próximo disparo no alvo, em contra partida, ser atacado ou ter sua atenção tirada do alvo termina a habilidade.
 
