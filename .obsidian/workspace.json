@@ -75,8 +75,7 @@
               "title": "Raça"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,10 +227,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "999582960f173fa1",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Armas.md",
+    "Rpg/Personagens/Raça.md",
+    "Rpg/Personagens/Artilherista.md",
     "Drifter.md",
     "Lista de Oq Fazer.md",
     "Tipo de Danos.md",
@@ -241,7 +241,6 @@
     "Cenas Furtivas (Fazer Cartas).md",
     "Cenas Investigativas (Fazer Cartas).md",
     "Talentos.md",
-    "Rpg/Personagens/Raça.md",
     "Efeitos Status (Fazer Cartas).md",
     "Rpg/Regras/Cena de Interlúdio (fazer cartas).md",
     "Rpg/Personagens/Itens Gerais.md",
