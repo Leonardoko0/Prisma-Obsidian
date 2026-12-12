@@ -14,7 +14,7 @@ O Artillerista é uma classe especializada em armas de fogo. Focado em alta prec
 ## **M.A.G.N.U.M Impusca Vana
 É um revólver pesado, Extremamente preciso, Letal e com balas perfurantes.
 
-Sua arma gasta 2 PP por disparo na sua rodada, você sempre é treinado e pode escolher entre força e agilidade o dado de ataque
+Sua arma gasta 2 PP por disparo, você sempre é treinado e pode escolher entre força e agilidade o dado de ataque
 
 |     Dano      | Alcance | Crítico |              Propriedades              |
 | :-----------: | :-----: | :-----: | :------------------------------------: |
