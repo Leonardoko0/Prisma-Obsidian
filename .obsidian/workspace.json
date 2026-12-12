@@ -118,7 +118,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -270,8 +270,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6765988d7543a724",
+  "active": "7f38ab21627c7613",
   "lastOpenFiles": [
+    "Rpg/Personagens/Aparatos.md",
     "Lista de Oq Fazer.md",
     "Talentos.md",
     "Rpg/Personagens/Implantes.md",
@@ -282,7 +283,6 @@
     "Tipo de Danos.md",
     "Rpg/Regras/Armadura.md",
     "Rpg/Regras/Combate.md",
-    "Rpg/Personagens/Aparatos.md",
     "Cenas Furtivas (Fazer Cartas).md",
     "Cenas Investigativas (Fazer Cartas).md",
     "Efeitos Status (Fazer Cartas).md",
