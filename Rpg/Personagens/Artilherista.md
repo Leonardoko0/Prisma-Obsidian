@@ -20,7 +20,7 @@ Sua arma gasta 2 PP por disparo na sua rodada, você sempre é treinado e pode e
 | :-----------: | :-----: | :-----: | :------------------------------------: |
 | 3d6 Bálistico | 25M/50M |   3x    | (Carga) Pesado, Perdurante, Barulhento |
 
-Caso finalize um alvo inimigo, você recebe o bônus “Dead-eye” e após uma rodadas recebe mais um PP.
+Caso finalize um alvo inimigo com a Magnum, você recebe o bônus “Dead-eye” e após uma rodadas recebe mais um PP.
 
 ## **Árvore de Habilidade
 
