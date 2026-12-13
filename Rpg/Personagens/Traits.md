@@ -58,7 +58,7 @@ Você pode forçar um teste uma vez por sessão. Se falhar uma segunda vez, cons
 ### **Anarquista**
 "Que tudo queime para então eu voltar a sobreviver"
 
-A primeira vez que você 
+A primeira vez que você realizar um teste que quebre uma ordem direta de um NPC ou jogador na sessão. Receba 
 ### **Apressado**
 ### **Bobo** (15)
 ### **Sereno**
