@@ -152,7 +152,7 @@
 ### Quartos Únicos/ Quarto Regular
 - Preço: 0
 - Tamanho: 5x5
-São quartos personalizados onde cada jogador pode personalizar da forma que quiser. Usado pra guardar equipamento e itens pessoais. **Banheiros não inclusos**.
+São quartos personalizados onde cada jogador ou NPC pode personalizar da forma que quiser. Usado pra guardar equipamento e itens pessoais. **Banheiros não inclusos**.
 
 *Não ter um quarto significa ter descanso precário*
 ### Refeitório
