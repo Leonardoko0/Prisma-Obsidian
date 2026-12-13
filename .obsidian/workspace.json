@@ -47,8 +47,7 @@
               "title": "Sistema de Salas"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,8 +199,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "dfc2a5610c5b9e69",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Sistema de Salas.md",
     "Lista de Oq Fazer.md",
     "Rpg/Personagens/Aparatos.md",
     "Talentos.md",
@@ -227,7 +227,6 @@
     "Rpg/Personagens/Nômade.md",
     "ⓧJet Ski veloz (Mudar nome).md",
     "ⓧCarros e motos (Adicionar nome).md",
-    "ⓧBarcos (Mudar nome).md",
     "Pasted image 20261115215435.png",
     "Pasted image 20261115215434.png",
     "Pasted image 20261109183148.png",
