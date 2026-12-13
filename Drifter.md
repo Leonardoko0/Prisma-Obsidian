@@ -30,7 +30,7 @@ Gaste sua ação de movimento (Ou 2 de Estâmina) e mais 1pp para se teletranspo
 |  4*   |      +2      |       -        |    -    |       -        |   Melhoramento de Atributo   |
 |  5*   |      +3      |       -        |    -    | 6d8 Perfuração |  Treinamento(Ataque Pinça)   |
 |  6*   |      +3      |      4d8       |    -    |       -        |   Treinamento de Perícias    |
-|  7*   |      +3      |       -        |  2x/19  |       -        |   Proficiencia de Combate    |
+|  7*   |      +3      |       -        |  2x/19  |       -        |   Proficiência de Combate    |
 |  8*   |      +3      |       -        |    -    |       -        |   Melhoramento de Atributo   |
 |  9*   |      +4      |       -        |    -    |       -        |          Subclasse           |
 |  10*  |      +4      |       -        |    -    |       -        | Treinamento (Âncora inversa) |

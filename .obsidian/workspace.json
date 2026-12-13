@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -214,8 +214,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "beaf2ffd330eb52b",
+  "active": "869469e86275471d",
   "lastOpenFiles": [
+    "Drifter.md",
     "Rpg/Personagens/Armas.md",
     "Lista de Oq Fazer.md",
     "Rpg/Personagens/Traits.md",
@@ -233,7 +234,6 @@
     "Talentos.md",
     "Rpg/Personagens/Implantes.md",
     "Rpg/Personagens/Artilherista.md",
-    "Drifter.md",
     "Tipo de Danos.md",
     "Rpg/Regras/Armadura.md",
     "Rpg/Regras/Combate.md",
