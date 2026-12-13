@@ -360,8 +360,9 @@ Um elevador extremamente rápido e suave. faz que algumas pessoas que sofrem de 
 ### Banheiro Grande
 - Tamanho: 7x7
 **Nível 1:** 750u/ 1𖠂
-
+Um banheiro grande com diversos chuveiros, espelhos e artigos de cuidados próprios
 **Nível 2:** 2500u/ 3𖠂
+Agora possui á
 **Nível 3:** 6500u/ 5𖠂
 # Armas e Gadgets
 ## Armas Automáticas
