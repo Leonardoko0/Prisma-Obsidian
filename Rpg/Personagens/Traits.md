@@ -118,6 +118,7 @@ Ao falhar em testes com pessoas te olhando aumenta o próximo teste social em +2
 ### **Inquieto**
 "Parado você morre"
 
-Uma vez por combate, passar sua rodada se movimentando aumenta sua estâmina
+Uma vez por combate, passar sua rodada se movimentando aumenta sua estâmina em 1 no próximo turno
 ### **Moralista**
+"Seguir meus dilemas me mantém vivo"
 ### **Justiceiro**
