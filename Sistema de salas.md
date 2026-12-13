@@ -180,9 +180,9 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 **Nível 1:** 0u
  Sala que faz a nave funcionar, sistemas hidráulicos, distribuição de energia e etc. Também contém o Núcleo de Éter
 **Nível 2:** 7500u/ 5𖠂
- a
+ Todos os equipamentos são tocados por equipamentos modernos que dificilmente quebram
 **Nível 3:** 15000u/ 15𖠂
- a
+ Os equipamentos são todos extremamente 
 ### Segurança
 - Tamanho: 5x5
 **Nível 1:** 750u/ 1𖠂
