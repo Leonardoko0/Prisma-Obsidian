@@ -5,10 +5,10 @@
 
 |     Nome     | Preço |      Dano      |  Peso  | Alcance  | Crítico | Propriedades              |
 | :----------: | :---: | :------------: | :----: | :------: | :-----: | :------------------------ |
-|   Enforcer   | 300u  | 1d8 Balístico  | 3,5 kg |  9m/16m  |   x2    | (Small)                   |
-|   Caldwell   | 350u  | 3d4 Balístico  | 4,0 kg |  6m/8m   |   x2    | (Shell) Curto Alcance     |
-| STI DVC ltd. | 300u  | 1d6 Balístico  | 3,0 kg | 10m/18m  |  19/x3  | (Light)                   |
-|  Enforcer D  | 450u  | 1d12 balístico | 4,5 kg |  7m/12m  |  19/x2  | (Medium) Supressor Luz    |
+|   Enforcer   | 500u  | 1d8 Balístico  | 3,5 kg |  9m/16m  |   x2    | (Small)                   |
+|   Caldwell   | 550u  | 3d4 Balístico  | 4,0 kg |  6m/8m   |   x2    | (Shell) Curto Alcance     |
+| STI DVC ltd. | 500u  | 1d6 Balístico  | 3,0 kg | 10m/18m  |  19/x3  | (Light)                   |
+|  Enforcer D  | 650u  | 1d12 balístico | 4,5 kg |  7m/12m  |  19/x2  | (Medium) Supressor Luz    |
 |   V.S.M 9    | 375u  | 2d4 Queimadura | 5,5 kg |    8m    |   x3    | (Power)                   |
 |   Skorpion   | 550u  | 2d6 Balístico  | 4,0 kg |  8m/14m  |   x2    | (Light) Automático        |
 |    MP5A3     | 750u  | 2d6 Balístico  | 6,0 kg | 12m/18m  |  19/x2  | (Small) Automático        |
@@ -299,8 +299,8 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |    Fibra Fina    | Composto  | 500u  |   1    |        Abaixa a Carga da Arma em 1         |
 | Fibra de Carbono | Composto  | 350u  |   1    |   Abaixa peso em 2kg para no máximo 1kg    |
 |     Retrátil     | Composto  | 500u  |   1    |  Vantagem em testes para esconder a arma   |
-|    Cabo Argo     | Mecanismo | 400u  |   1    |                                            |
-|                  | Mecanismo |       |        |                                            |
+|    Cabo Argo     | Mecanismo | 400u  |   1    |           A arma se torna Rápida           |
+|    Cabo Leve     | Mecanismo | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
 |                  | Mecanismo |       |        |                                            |
 |                  |           |       |        |                                            |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
