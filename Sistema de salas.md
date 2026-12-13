@@ -324,6 +324,7 @@ O palco é melhorado com sistema de hologramas profissional e compartimentos sec
 **Nível 1:** 1500/ 1𖠂
 Uma sala grande onde os pets são deixados. Ela é equipada com alimentador e brinquedos diversos adaptados para as mais diversas raças. Espaço para 3 animais
 **Nível 2:** 4500u/ 3𖠂
+A sala é melhorada 
 **Nível 3:** 10500u/ 5𖠂
 ### Depósito
 - Tamanho: 11x11
