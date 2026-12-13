@@ -290,22 +290,23 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Bobina de Tesla  |   Mod    | 1250u |   2    | 2d4 Elétrico alvo mais próximo do ataque |
 | Dispenser Veneno |   Mod    | 950u  |   2    |    Ao passar da armadura de +2d4 dano    |
 
-|       Nome        |   Tipo    | Preço | Pontos |                   Efeito                   |
-| :---------------: | :-------: | :---: | :----: | :----------------------------------------: |
-|  Espaço Especial  |  Munição  | 1000u |   2    | (Especial) Permite colocar balas especiais |
-|  Pente Estendido  |  Munição  | 500u  |   1    |   Aumenta a quantidade de balas em 1,5x    |
-| Pente Estendido+  |  Munição  | 1000u |   2    |    Aumenta a quantidade de balas em 2x     |
-|  Buraco Recarga   |  Munição  | 700u  |   1    |       +2 Balas por recarregar manual       |
-|    Fibra Fina     | Composto  | 500u  |   1    |        Abaixa a Carga da Arma em 1         |
-| Fibra de Carbono  | Composto  | 350u  |   1    |   Abaixa peso em 2kg para no máximo 1kg    |
-|     Retrátil      | Composto  | 500u  |   1    |  Vantagem em testes para esconder a arma   |
-|     Cabo Argo     |   Cabo    | 400u  |   1    |           A arma se torna Rápida           |
-|     Cabo Leve     |   Cabo    | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
-| Ferrolho Atrativo | Mecanismo | 1000u |   2    |           Causa +1d6 Contundente           |
-|   Mira Corrente   | Mecanismo | 750u  |   1    |      Causa +1dDano em alvos segurados      |
-|    Mira Letal     | Mecanismo | 1000u |   2    |          Aumenta o dano em 1dado           |
-|     Baioneta      | Mecanismo | 350u  |   1    | coloca uma faca. (Permite ter +1Mecanismo) |
-|    Silenciador    |     M     |       |        |                                            |
+|       Nome        |   Tipo    | Preço | Pontos |                   Efeito                    |
+| :---------------: | :-------: | :---: | :----: | :-----------------------------------------: |
+|  Espaço Especial  |  Munição  | 1000u |   2    | (Especial) Permite colocar balas especiais  |
+|  Pente Estendido  |  Munição  | 500u  |   1    |    Aumenta a quantidade de balas em 1,5x    |
+| Pente Estendido+  |  Munição  | 1000u |   2    |     Aumenta a quantidade de balas em 2x     |
+|  Buraco Recarga   |  Munição  | 700u  |   1    |       +2 Balas por recarregar manual        |
+|    Fibra Fina     | Composto  | 500u  |   1    |         Abaixa a Carga da Arma em 1         |
+| Fibra de Carbono  | Composto  | 350u  |   1    |    Abaixa peso em 2kg para no máximo 1kg    |
+|     Retrátil      | Composto  | 500u  |   1    |   Vantagem em testes para esconder a arma   |
+|     Cabo Argo     |   Cabo    | 400u  |   1    |           A arma se torna Rápida            |
+|     Cabo Leve     |   Cabo    | 500u  |   1    |     A arma pode ser segurada com 1 mão      |
+| Ferrolho Atrativo | Mecanismo | 1000u |   2    |           Causa +1d6 Contundente            |
+|   Mira Corrente   | Mecanismo | 750u  |   1    |      Causa +1dDano em alvos segurados       |
+|    Mira Letal     | Mecanismo | 1000u |   2    |           Aumenta o dano em 1dado           |
+|     Baioneta      |    Mod    | 350u  |   1    |          Permite colocar uma faca           |
+|    Silenciador    |    Mod    | 500u  |   1    | A arma se torna silenciada.(Não Barulhento) |
+|                   |           |       |        |                                             |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
