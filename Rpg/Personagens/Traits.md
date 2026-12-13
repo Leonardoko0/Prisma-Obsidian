@@ -51,9 +51,9 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Conservado**
 ### **Constrangido**
 ### **Curioso**
-### **a**
-### **a**
-### **a**
+### **Cético**
+### **Elegante**
+### **Enganador**
 ### **a**
 ### **a**
 ### **a**
