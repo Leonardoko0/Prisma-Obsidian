@@ -304,7 +304,8 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 | Balas Incendiárias |       |        |
 | Balas Vidro Etério |       |        |
 |  Balas Explosivas  |       |        |
-|       Balas        |       |        |
+|       R.I.P        |       |        |
+|       R.A.T        |       |        |
 
 ## Munição
 ### Pequena (SM)
