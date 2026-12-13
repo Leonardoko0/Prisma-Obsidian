@@ -256,9 +256,9 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 Uma sala com diversos bonecos de treinamentos e um ringue de batalhas.
 - Permite fazer um teste de uma perícia física como se fosse treinado uma vez por missão
 **Nível 2:** 4500u/ 3𖠂
-a sala agora possui um leitor físico e permite que você se enfrente em um combate não letal
+a sala agora possui um leitor físico que permite que você se enfrente em um combate não letal
 **Nível 3:** 10500u/ 5𖠂
-Agora você pode recriar combates antigos com qualquer inimigo não Boss já enfrentado
+O leitor é aprimorado e gera memórias antigas. Agora você pode recriar combates antigos com qualquer inimigo não Boss já enfrentado
 ### Hangar e Drop Pod
 - Tamanho: 11x11
 **Nível 1:** 9000/ 1𖠂
