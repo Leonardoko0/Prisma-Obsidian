@@ -272,12 +272,13 @@ Para melhorar uma arma
 Além disso existem melhorias Dissonantes que não podem ser conseguidas por meios normais e possuem grande poder mais com um grande Draw Back.
 
 
-|     Nome      |   Tipo   | Preço | Pontos |          Efeito           |
-| :-----------: | :------: | :---: | :----: | :-----------------------: |
-| Ponta Esguia  |  Lâmina  | 250u  |   1    |    A arma se tona leve    |
-|  Ponta Curva  |  Lâmina  | 350u  |   1    | Adiciona 1d4 Sangramento  |
-| Liga Metalica | Material | 500u  |   2    | Aumenta o dano em um dado |
-|  Cabo Veloz   |   Cabo   | 250u  |   1    |  A arma se torna Rápida   |
+|      Nome       |   Tipo   | Preço | Pontos |          Efeito           |
+| :-------------: | :------: | :---: | :----: | :-----------------------: |
+|  Ponta Esguia   |  Lâmina  | 250u  |   1    |    A arma se tona Leve    |
+|   Ponta Curva   |  Lâmina  | 350u  |   1    | Adiciona 1d4 Sangramento  |
+|  Liga Metalica  | Material | 500u  |   2    | Aumenta o dano em um dado |
+|   Cabo Veloz    |   Cabo   | 250u  |   1    |  A arma se torna Rápida   |
+| Óleo Inflamavel |   Mod    | 1000u |   2    |                           |
 
 
 ## Munição
