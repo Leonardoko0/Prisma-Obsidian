@@ -15,4 +15,5 @@ Você pode escolher um único teste físico para rolar usando acrobacia.
 O teletransportador instável do prisma manda o Key para o combate 100 pés acima dos inimigos pronto para cair como um míssil canino extremamente fofinho.
 - Uma vez por missão
 - Escolha um alvo
-- Cai 
+- Faz sua ação no final da rodada
+O Key cai no inimigo mais próximo causando fratura ou na perna ou no braço e sai cor
