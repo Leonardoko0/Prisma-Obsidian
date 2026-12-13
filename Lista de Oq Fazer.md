@@ -13,7 +13,7 @@
 - ~~Terminar os Tipos de Dano~~
 - ~~Terminar o Sistema de Salas~~
 - ~~Pets~~
-- Fazer Mais Traits/Mexer nos Traits
+- ~~Fazer Mais Traits/Mexer nos Traits~~
 - Fazer o sistema de melhoramento de arma
 - Sistemática de combate de Horda
 - Terminar sistemática de utilizar habilidades fora de combate
