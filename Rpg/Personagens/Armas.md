@@ -267,14 +267,16 @@
 ## Sistemática de melhoramento 
 Armas de diferentes categorias podem ser melhoradas de diversas formas. Cada melhoria custa um certo ponto de espaço na arma e esses pontos variam de arma pra arma. Uma arma Ofensiva possui 4 pontos, uma arma Combatente possui 2 e as armas Predadoras já são totalmente modificadas a ponto de não poderem ser melhoradas.
 
+Para melhorar uma arma 
+
 Além disso existem melhorias Dissonantes que não podem ser conseguidas por meios normais e possuem grande poder mais com um grande Draw Back.
 
 
-|     Nome     |  Tipo  | Custo |       Efeito        |
-| :----------: | :----: | :---: | :-----------------: |
-| Ponta Esguia | Lâmina |   1   | A arma se tona leve |
-|              |        |       |                     |
-|              |        |       |                     |
+|     Nome     |  Tipo  | Preço | Pontos |       Efeito        |
+| :----------: | :----: | :---: | :----: | :-----------------: |
+| Ponta Esguia | Lâmina | 100u  |   1    | A arma se tona leve |
+|              |        |       |        |                     |
+|              |        |       |        |                     |
 
 
 ## Munição
