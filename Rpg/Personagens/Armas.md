@@ -306,7 +306,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |    Mira Letal     | Mecanismo | 1000u |   2    |           Aumenta o dano em 1dado           |
 |     Baioneta      |    Mod    | 350u  |   1    |          Permite colocar uma faca           |
 |    Silenciador    |    Mod    | 500u  |   1    | A arma se torna silenciada.(Não Barulhento) |
-|                   |           |       |        |                                             |
+|    Kit Tático     |    Mod    | 500u  |   1    |  Contém Lanterna e Laser(Auxilia no escuro) |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
