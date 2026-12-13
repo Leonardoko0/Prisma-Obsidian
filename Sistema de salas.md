@@ -310,11 +310,13 @@ Um calabouço escuro e sombrio com capacidade de um prisioneiros. a cela oferece
 **Nível 2:** 2500u/ 3𖠂
 O calabouço aumenta em uma cela e ganha mecanismos para alimentar os presos. Aumenta a segurança com barras de plasma
 **Nível 3:** 6500u/ 5𖠂
-As celas são feitas com um material prismático escuro e que não sofre desgaste. Aumenta a segurança e também o número de celas em 2
+As celas são feitas com um material prismático escuro e que não sofre desgaste. Aumenta a segurança e também o número de celas em 2.
 ### Palco e Teatro
 - Tamanho: 11x11
 **Nível 1:** 1500/ 1𖠂
+Um palco equipado com hologramas antigos equipado com uma linha de cadeiras de plástico estilo bar brasileiro
 **Nível 2:** 4500u/ 3𖠂
+O palco é melhorado com cortinas e holoh
 **Nível 3:** 10500u/ 5𖠂
 ### Canil
 1
