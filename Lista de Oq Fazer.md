@@ -11,7 +11,7 @@
 - ~~Sistema de interlúdio/descanso ~~
 - ~~Fazer algumas novas armas (Arco e blá blá blá)~~
 - ~~Terminar os Tipos de Dano~~
-- Terminar o Sistema de Salas
+- Terminar o Sistema de Salas~
 - Pets
 - Fazer Mais Traits/Mexer nos Traits
 - Fazer o sistema de melhoramento de arma
