@@ -303,8 +303,8 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 |  Balas Subsônica   | 750u  |      A arma se torna silenciada       | Alcance reduzido 7,5m |
 | Balas Incendiárias | 1000u |            Causa +1d6 fogo            |           -           |
 |   Dragon Breath    | 2000u | 1Ddano e transforma todo dano em fogo | Apenas(SH) alcance-3m |
-| Balas Vidro Etério | 1000u |                                       |                       |
-|  Balas Explosivas  |       |                                       |                       |
+| Balas Vidro Etério | 1000u | Permite atingir alguns Alvos Etérios  |           -           |
+|  Balas Explosivas  | 1500u |               Causa 2d8               |                       |
 |       R.I.P        |       |                                       |                       |
 |       R.A.T        |       |                                       |                       |
 

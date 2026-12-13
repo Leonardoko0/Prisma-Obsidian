@@ -22,10 +22,11 @@
 | :--------: |
 | **Erebus** |
 ## (ENE) Energético
-| Elétrico |
-| :------: |
-|  Ácido   |
-|  Plasma  |
+| Elétrico  |
+| :-------: |
+|   Ácido   |
+|  Plasma   |
+| Explosivo |
 ## (COR) Corporal
 |   **Veneno**    |
 | :-------------: |
