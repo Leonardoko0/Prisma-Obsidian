@@ -297,9 +297,12 @@ Um pequeno templo universal destinado ao descanso espiritual da tripulação. O 
 - Passar tempo aqui anula efeitos mentais básicos
 **Nível 2:** 2000/ 3𖠂
 O templo é aumentado e passa a conter uma biblioteca de textos religiosos, memoriais para agentes caídos e espaços dedicados a diferentes tradições espirituais.
-- Todos os 
+- Todos os efeitos anteriores
+- Permite pesquisar arquivos religiosos antigos de diversas religiões. +3 em religião enquanto estiver na sala
 **Nível 3:** 5000/ 5𖠂
 Transforma-se em um santuário de contemplação, equipado com tecnologia de hologramas para criar ambientes personalizados de meditação e cerimônias.
+- Permite realizar cerimonias 
+- 
 ### Prisão
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
