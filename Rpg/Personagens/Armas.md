@@ -303,7 +303,8 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 |  Balas Subsônica   |       |        |
 | Balas Incendiárias |       |        |
 | Balas Vidro Etério |       |        |
-|        Bala        |       |        |
+|  Balas Explosivas  |       |        |
+|       Balas        |       |        |
 
 ## Munição
 ### Pequena (SM)
