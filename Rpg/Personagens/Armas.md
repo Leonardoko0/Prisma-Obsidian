@@ -287,7 +287,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |        HF        | Material | 1500u |   2    |         Troca o Dano para Sônico         |
 | Fibra de Carbono | Material | 350u  |   1    | Abaixa o peso em 2kg para no máximo 1kg  |
 |   Vidro Etéreo   | Material | 5000u |   2    |   Permite atingir alguns Alvos Etérios   |
-|    Fibra Fina    | Mateial  | 500u  |   1    |              Abaixa a Carga              |
+|    Fibra Fina    | Mateial  | 500u  |   1    |       Abaixa a Carga da Arma em 1        |
 
 
 ## Munição
