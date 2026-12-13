@@ -125,3 +125,5 @@ Uma vez por combate, passar sua rodada se movimentando aumenta sua estâmina em 
 Uma vez por missão, recebe vantagem em um teste em alguma que cause indignação moral
 ### **Justiceiro**
 "Justiça é regra para sobreviver"
+
+Saca o tarô A Justiça. Rode uma moeda. Coroa: Justiça Azul. Cara: Justiça Vermelha
