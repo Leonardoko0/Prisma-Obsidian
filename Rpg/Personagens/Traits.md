@@ -74,8 +74,9 @@ Uma vez por missão permite realizar uma ação de analisar como ação de movim
 ### **Competitivo**
 "Eu devo ganhar dos outros para sobreviver"
 
-Uma vez por missão você pode receber vantagem 
+Uma vez por missão você pode receber vantagem em um teste contra teste
 ### **Conservado**
+
 ### **Constrangido**
 ### **Curioso**
 ### **Cético**
