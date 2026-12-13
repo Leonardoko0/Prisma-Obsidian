@@ -278,8 +278,6 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |    Destrutiva    |  Lâmina  | 650u  |   2    |    Em um 20 cause uma fratura no alvo    |
 | Ponta Perfurante |  Lâmina  | 500u  |   1    |    Metade do dano atravessa armadura     |
 |    Cabo Veloz    |   Cabo   | 250u  |   1    |          A arma se torna Rápida          |
-| Óleo Inflamavel  |   Mod    | 1000u |   2    |          A arma causa 1d6 Fogo           |
-| Bobina de Tesla  |   Mod    | 1250u |   2    | 2d4 Elétrico alvo mais próximo do ataque |
 |    Contrapeso    |   Cabo   | 450u  |   1    |          1dDano em alvos Caídos          |
 | Cabo Extensível  |   Cabo   | 500u  |   1    |        A arma se torna de Alcance        |
 | Lâmina Retrátril |  Lâmina  | 500u  |   1    | Vantagem em testes para esconder a arma  |
@@ -288,6 +286,9 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Fibra de Carbono | Material | 350u  |   1    | Abaixa o peso em 2kg para no máximo 1kg  |
 |   Vidro Etéreo   | Material | 5000u |   2    |   Permite atingir alguns Alvos Etérios   |
 |    Fibra Fina    | Mateial  | 500u  |   1    |       Abaixa a Carga da Arma em 1        |
+| Óleo Inflámavel  |   Mod    | 1000u |   2    |          A arma causa 1d6 Fogo           |
+| Bobina de Tesla  |   Mod    | 1250u |   2    | 2d4 Elétrico alvo mais próximo do ataque |
+| Dispenser Veneno |   Mod    | 950u  |   2    |          Ao passar da armadura           |
 
 
 ## Munição
