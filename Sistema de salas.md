@@ -334,9 +334,10 @@ A sala se torna um espaço perfeito e adaptável para cada espécie.
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
 Sala com diversos armários e locais para guardar as mais diversas coisas.
-- Permite guardar 100 espaços
+- Permite guardar 75 espaços
 **Nível 2:** 2500u/ 3𖠂
-Otimiza o espaço com um sistema comple
+Otimiza o espaço com um sistema complexo de polias e esteiras.
+- Aumenta a quantidade para 250 espaços
 **Nível 3:** 6500u/ 5𖠂
 ### Banheiros
 - Tamanho: 3x3
