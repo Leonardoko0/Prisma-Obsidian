@@ -306,7 +306,7 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 | Balas Vidro Etério | 1000u | Permite atingir alguns Alvos Etérios  |           -           |
 |  Balas Explosivas  | 1500u |          Causa 2d8 Explosivo          |  Causa 1d8 Balístico  |
 |       R.I.P        | 750u  |         Causa +1d4 Balístico          |    Apenas (SM ME)     |
-|       R.A.T        | 1000u |          Causa 2d Balístico           |                       |
+|       R.A.T        | 1000u |         Causa +2d4 Balístico          |    Apenas (ME, LG)    |
 
 ## Munição
 ### Pequena (SM)
