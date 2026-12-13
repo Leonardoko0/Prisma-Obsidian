@@ -296,13 +296,14 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |      |      |       |        |        |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas
 
-|       Nome        | Preço | Efeito |
-| :---------------: | :---: | :----: |
-| Balas Perfurantes |       |        |
-|  Balas Marinhas   |       |        |
-|  Balas Subsônica  |       |        |
-| Balas Incediárias |       |        |
-|                   |       |        |
+|        Nome        | Preço | Efeito |
+| :----------------: | :---: | :----: |
+| Balas Perfurantes  |       |        |
+|   Balas Marinhas   |       |        |
+|  Balas Subsônica   |       |        |
+| Balas Incendiárias |       |        |
+| Balas Vidro Etério |       |        |
+|        Bala        |       |        |
 
 ## Munição
 ### Pequena (SM)
