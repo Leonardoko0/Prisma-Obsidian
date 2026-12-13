@@ -122,5 +122,5 @@ Uma vez por combate, passar sua rodada se movimentando aumenta sua estâmina em 
 ### **Moralista**
 "Seguir meus dilemas me mantém vivo"
 
-Uma vez por missão, re
+Uma vez por missão, recebe vantagem em um teste em alguma que cause indignação moral
 ### **Justiceiro**
