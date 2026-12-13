@@ -362,8 +362,9 @@ Um elevador extremamente rápido e suave. faz que algumas pessoas que sofrem de 
 **Nível 1:** 750u/ 1𖠂
 Um banheiro grande com diversos chuveiros, espelhos e artigos de cuidados próprios
 **Nível 2:** 2500u/ 3𖠂
-Agora possui á
+Agora possui água quente e também conta com um sistema inteligente de paredes para privacidade aprimorada
 **Nível 3:** 6500u/ 5𖠂
+Tudo que alguém precisa depois de uma missão. Adiciona o Modo Piscina 
 # Armas e Gadgets
 ## Armas Automáticas
 ### Torretas Metralhadora Leves
