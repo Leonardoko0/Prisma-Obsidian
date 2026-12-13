@@ -299,6 +299,7 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 |       Nome        | Preço | Efeito |
 | :---------------: | :---: | :----: |
 | Balas Perfurantes |       |        |
+|       Balas       |       |        |
 
 ## Munição
 ### Pequena (SM)
