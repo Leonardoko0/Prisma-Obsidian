@@ -305,6 +305,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |   Mira Corrente   | Mecanismo | 750u  |   1    |      Causa +1dDano em alvos segurados      |
 |    Mira Letal     | Mecanismo | 1000u |   2    |          Aumenta o dano em 1dado           |
 |     Baioneta      | Mecanismo | 350u  |   1    | coloca uma faca. (Permite ter +1Mecanismo) |
+|    Silenciador    |     M     |       |        |                                            |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
