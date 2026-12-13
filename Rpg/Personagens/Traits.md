@@ -57,7 +57,7 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Engraçado**
 ### **Estiloso**
 ### **Fofo**
-### **diota**
-### **a**
-### **a**
+### **Idiota**
+### **Inquieto**
+### **Moralista**
 ### **a**
