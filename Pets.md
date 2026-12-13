@@ -19,5 +19,6 @@ O teletransportador instável do prisma manda o Key para o combate 100 pés acim
 O Key cai no inimigo causando fratura ou na perna ou no braço e sai correndo para o inimigo mais próximo do seu alvo realizando um segundo ataque e aplicando o mesmo efeito nele.
 ## RB (Robô Butter)
 ![[Robô Mantega.png|324]]
-###
+### Mãos de Espatola
+Observas o RB ficar meia hora tentando segurar um objeto qualquer te enche de 
 ###
