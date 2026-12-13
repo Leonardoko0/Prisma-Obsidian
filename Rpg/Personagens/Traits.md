@@ -84,6 +84,9 @@ Uma vez por sessão, pode receber vantagem em um teste relacionado a uma prátic
 
 Uma vez por missão escolha receber desvantagem em um testes de Diplomacia ou Enganação diante de grupos, mas recebe vantagem na próxima vez que individualmente.
 ### **Curioso**
+"Saber onde a linha terminar amarra a sobrevivência"
+
+Uma vez por missão, ao falhar em um teste de investigação
 ### **Cético**
 ### **Elegante**
 ### **Enganador**
