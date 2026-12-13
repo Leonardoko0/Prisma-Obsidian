@@ -172,9 +172,9 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 **Nível 1:** 0u
  Sala onde tudo acontece. O controle da nave é feito por essa sala, Temperatura, localização, Núcleo da IA, velocidade e principalmente **Tem uma cafeteira inclusa**
 **Nível 2:** 7500u/ 5𖠂
- A sala se torna 
+ A sala se torna mais avançada e permite melhorar a nave para o próximo nível
 **Nível 3:** 15000u/ 15𖠂
- a
+ A sala se torna uma sala de comando digna de ser de "Star Trek". Permite melhorar a nave para o nível máximo
 ### Sala de Máquinas
 - Tamanho: 7x7
 **Nível 1:** 0u
