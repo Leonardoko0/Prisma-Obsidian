@@ -294,18 +294,18 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Nome | Tipo | Preço | Pontos | Efeito |
 | :--: | :--: | :---: | :----: | :----: |
 |      |      |       |        |        |
-Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas
+Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20
 
-|        Nome        | Preço | Efeito |
-| :----------------: | :---: | :----: |
-| Balas Perfurantes  |       |        |
-|   Balas Marinhas   |       |        |
-|  Balas Subsônica   |       |        |
-| Balas Incendiárias |       |        |
-| Balas Vidro Etério |       |        |
-|  Balas Explosivas  |       |        |
-|       R.I.P        |       |        |
-|       R.A.T        |       |        |
+|        Nome        | Preço |              Efeito               |
+| :----------------: | :---: | :-------------------------------: |
+| Balas Perfurantes  | 500u  | Metade do dano atravessa armadura |
+|   Balas Marinhas   | 500u  |                                   |
+|  Balas Subsônica   |       |                                   |
+| Balas Incendiárias |       |                                   |
+| Balas Vidro Etério |       |                                   |
+|  Balas Explosivas  |       |                                   |
+|       R.I.P        |       |                                   |
+|       R.A.T        |       |                                   |
 
 ## Munição
 ### Pequena (SM)
