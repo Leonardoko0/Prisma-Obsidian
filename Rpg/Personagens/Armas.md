@@ -281,8 +281,8 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Ponta Perfurante |  Lâmina  | 500u  |   1    |    Metade do dano atravessa armadura     |
 | Bobina de Tesla  |   Mod    | 1250u |   2    | 2d4 Elétrico alvo mais próximo do ataque |
 |    Contrapeso    |   Cabo   | 450u  |   1    |          1dDano em alvos Caídos          |
-| Cabo Extensivel  |   Cabo   | 500u  |   1    |        A arma se torna de Alcance        |
-|    Destrutiva    |  Lâmina  | 650u  |   2    |                                          |
+| Cabo Extensível  |   Cabo   | 500u  |   1    |        A arma se torna de Alcance        |
+|    Destrutiva    |  Lâmina  | 650u  |   2    |        Em um 20 cause uma fratura        |
 
 
 ## Munição
