@@ -70,8 +70,11 @@ Uma vez por missão você pode usar seus dons de ser bobo para falhar em um test
 ### **Sereno**
 "Mente limpa vida saudável"
 
-Uma vez por mis
+Uma vez por missão permite realizar uma ação de analisar como ação de movimento
 ### **Competitivo**
+"Eu devo ganhar dos outros para sobreviver"
+
+Uma vez por missão você pode receber vantagem 
 ### **Conservado**
 ### **Constrangido**
 ### **Curioso**
