@@ -251,9 +251,8 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 **"LET THE ROBOTS HIT THE FLOOR"**
 ## Outros
 ### Sala de Treinamento
-- Preço:
 - Tamanho: 11x11
-**Nível 1:**
+**Nível 1:** 1500/ 1𖠂
 **Nível 2:**
 **Nível 3:**
 ### Hangar e Drop Pod
@@ -364,7 +363,7 @@ Um banheiro grande com diversos chuveiros, espelhos e artigos de cuidados própr
 **Nível 2:** 2500u/ 3𖠂
 Agora possui água quente e também conta com um sistema inteligente de paredes para privacidade aprimorada
 **Nível 3:** 6500u/ 5𖠂
-Tudo que alguém precisa depois de uma missão. Adiciona o Modo Piscina 
+Tudo que alguém precisa depois de uma missão. Adiciona o Modo Piscina Térmica
 # Armas e Gadgets
 ## Armas Automáticas
 ### Torretas Metralhadora Leves
