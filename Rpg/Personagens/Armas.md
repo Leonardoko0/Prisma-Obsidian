@@ -300,6 +300,8 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 | :---------------: | :---: | :----: |
 | Balas Perfurantes |       |        |
 |  Balas Marinhas   |       |        |
+|  Balas Subsônica  |       |        |
+| Balas Incediárias |       |        |
 |                   |       |        |
 
 ## Munição
