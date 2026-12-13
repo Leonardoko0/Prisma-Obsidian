@@ -291,6 +291,11 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Dispenser Veneno |   Mod    | 950u  |   2    |    Ao passar da armadura de +2d4 dano    |
 
 
+| Nome | Tipo | Preço | Pontos | Efeito |
+| :--: | :--: | :---: | :----: | :----: |
+|      |      |       |        |        |
+Munições não se encaixam em melhorias 
+
 ## Munição
 ### Pequena (SM)
 Munições Pequenas são munições leves e versáteis, projetadas para diversos tipos de situações. Embora tenham poder de impacto limitado, ainda podem ser utilizadas em diversos tipos de armas como pistolas, revólveres, submetralhadoras e alguns fuzis de assalto.
