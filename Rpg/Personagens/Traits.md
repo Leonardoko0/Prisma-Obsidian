@@ -80,7 +80,9 @@ Uma vez por missão você pode receber vantagem em um teste contra teste
 
 Uma vez por sessão, pode receber vantagem em um teste relacionado a uma prática, ferramenta ou conhecimento tradicional que seu personagem domina.
 ### **Constrangido**
-""
+"Muitos olhares não ajudam a sobreviver"
+
+Recebe desvantagem em testes de Diplomacia e Enganação diante de grupos, mas recebe vantagem nesses mesmos testes quando conversa individualmente.
 ### **Curioso**
 ### **Cético**
 ### **Elegante**
