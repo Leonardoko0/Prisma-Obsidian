@@ -9,13 +9,13 @@
 |   Caldwell   | 550u  | 3d4 Balístico  | 4,0 kg |  6m/8m   |   x2    | (Shell) Curto Alcance     |
 | STI DVC ltd. | 500u  | 1d6 Balístico  | 3,0 kg | 10m/18m  |  19/x3  | (Light)                   |
 |  Enforcer D  | 650u  | 1d12 balístico | 4,5 kg |  7m/12m  |  19/x2  | (Medium) Supressor Luz    |
-|   V.S.M 9    | 375u  | 2d4 Queimadura | 5,5 kg |    8m    |   x3    | (Power)                   |
-|   Skorpion   | 550u  | 2d6 Balístico  | 4,0 kg |  8m/14m  |   x2    | (Light) Automático        |
-|    MP5A3     | 750u  | 2d6 Balístico  | 6,0 kg | 12m/18m  |  19/x2  | (Small) Automático        |
-|     M9P+     | 350u  |   1d6 Sônico   | 4,0 kg | 15m/27m  |  19/x2  | (Pressão) Silenciado      |
-|   Mark 629   | 500u  | 1d12 Balístico | 5,0 kg | 10m/14m  |   x2    | (Long) Pesado             |
-|  Ruger LCP   | 300u  | 1d4 Balístico  | 3,0 kg | 7 m/14 m |  18/x4  | (Small) Silenciado,Rápido |
-|     Arco     | 250u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
+|   V.S.M 9    | 575u  | 2d4 Queimadura | 5,5 kg |    8m    |   x3    | (Power)                   |
+|   Skorpion   | 750u  | 2d6 Balístico  | 4,0 kg |  8m/14m  |   x2    | (Light) Automático        |
+|    MP5A3     | 950u  | 2d6 Balístico  | 6,0 kg | 12m/18m  |  19/x2  | (Small) Automático        |
+|     M9P+     | 550u  |   1d6 Sônico   | 4,0 kg | 15m/27m  |  19/x2  | (Pressão) Silenciado      |
+|   Mark 629   | 700u  | 1d12 Balístico | 5,0 kg | 10m/14m  |   x2    | (Long) Pesado             |
+|  Ruger LCP   | 500u  | 1d4 Balístico  | 3,0 kg | 7 m/14 m |  18/x4  | (Small) Silenciado,Rápido |
+|     Arco     | 450u  | 1d8 Perfurante | 4,0 kg | 10m/20m  |  18/x2  | (Flechas) Silenciado      |
 #### Enforcer M10
 - Preço: 300u
 - Dano: 1d8 Balístico
@@ -140,17 +140,17 @@
 ### Corporal
 |     Nome      | Preço |      Dano      |  Peso  | Alcance | Crítico | Propriedades            |
 | :-----------: | :---: | :------------: | :----: | :-----: | :-----: | :---------------------- |
-|     Faca      |  50u  |  1d4 Cortante  | 0,5 kg |  6m/9m  |  18/x3  | Leve, Arremesso         |
-| Lâmina Média  | 125u  |  1d6 Cortante  | 1,0 kg |  1,5m   |  19/x2  | Acuidade, Rápida        |
-|     Lança     | 125u  | 1d8 Perfurante | 2,0 kg |  3,0m   |   x2    | Acuidade, Alcance       |
-| Espada Longa  | 200u  |  1d8 Cortante  | 1,5 kg |  1,5m   |  19/x2  | Versátil (10), Acuidade |
-|  Espada Leve  | 150u  |  1d6 Cortante  | 1,5 kg |  1,5m   |  18/x2  | Leve                    |
-|  Machadinha   |  75u  |  1d6 Cortante  | 1,0 kg | 4,5m/7m |   x3    | Arremesso, Leve         |
-|    Machado    | 250u  | 1d12 Cortante  | 3,5 kg |  1,5 m  |   x2    | Pesado, Duas Mãos       |
-|    Marreta    | 275u  |  2d6 Contusão  | 5,0 kg |  1,5 m  |   x2    | Pesado, Duas Mãos       |
-|     Maça      | 200u  |  1d8 Contusão  | 3,0 kg |  1,5 m  |   x2    | Pesada, Versátil (10)   |
-|    Chicote    | 150u  |  1d6 Contusão  | 1,0 kg |  4,5 m  |   x2    | Acuidade, Alcance+      |
-| Bastão/Cajado | 100u  |  1d6 Contusão  | 2,0 kg |  1,5 m  |   x2    | Versátil(8) Acuidade    |
+|     Faca      | 250u  |  1d4 Cortante  | 0,5 kg |  6m/9m  |  18/x3  | Leve, Arremesso         |
+| Lâmina Média  | 325u  |  1d6 Cortante  | 1,0 kg |  1,5m   |  19/x2  | Acuidade, Rápida        |
+|     Lança     | 325u  | 1d8 Perfurante | 2,0 kg |  3,0m   |   x2    | Acuidade, Alcance       |
+| Espada Longa  | 400u  |  1d8 Cortante  | 1,5 kg |  1,5m   |  19/x2  | Versátil (10), Acuidade |
+|  Espada Leve  | 350u  |  1d6 Cortante  | 1,5 kg |  1,5m   |  18/x2  | Leve                    |
+|  Machadinha   | 275u  |  1d6 Cortante  | 1,0 kg | 4,5m/7m |   x3    | Arremesso, Leve         |
+|    Machado    | 450u  | 1d12 Cortante  | 3,5 kg |  1,5 m  |   x2    | Pesado, Duas Mãos       |
+|    Marreta    | 475u  |  2d6 Contusão  | 5,0 kg |  1,5 m  |   x2    | Pesado, Duas Mãos       |
+|     Maça      | 400u  |  1d8 Contusão  | 3,0 kg |  1,5 m  |   x2    | Pesada, Versátil (10)   |
+|    Chicote    | 350u  |  1d6 Contusão  | 1,0 kg |  4,5 m  |   x2    | Acuidade, Alcance+      |
+| Bastão/Cajado | 300u  |  1d6 Contusão  | 2,0 kg |  1,5 m  |   x2    | Versátil(8) Acuidade    |
 #### Faca
 - Preço: 50u 
 - Dano: 1d4 Cortante
