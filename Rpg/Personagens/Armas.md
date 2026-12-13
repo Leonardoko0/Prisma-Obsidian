@@ -294,7 +294,11 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Nome | Tipo | Preço | Pontos | Efeito |
 | :--: | :--: | :---: | :----: | :----: |
 |      |      |       |        |        |
-Munições não se encaixam em melhorias 
+Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas
+
+|       Nome        | Preço | Efeito |
+| :---------------: | :---: | :----: |
+| Balas Perfurantes |       |        |
 
 ## Munição
 ### Pequena (SM)
