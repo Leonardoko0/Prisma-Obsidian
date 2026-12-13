@@ -50,7 +50,7 @@ Ao conversar com alguém que não goste de você, pode uma vez por missão, roda
 ### **Agressivo**
 "Eu vou bater em todo mundo até sobreviver"
 
-Recebe vantagem no primeiro teste de ataque realizado contra uma criatura que tenha demonstrado hostilidade contra você.
+Recebe vantagem no primeiro teste de ataque realizado contra uma criatura que tenha demonstrado hostilidade contra você. Uma vez por missão
 ### **Ambicioso**
 "5 ou 50 é tudo meu e é assim que eu vou sobreviver"
 
@@ -58,7 +58,7 @@ Você pode forçar um teste uma vez por sessão. Se falhar uma segunda vez, cons
 ### **Anarquista**
 "Que tudo queime para então eu voltar a sobreviver"
 
-A primeira vez que você realizar um teste que quebre uma ordem direta de um NPC ou jogador na sessão. Receba 
+A primeira vez que você realizar um teste que quebre uma ordem direta de um NPC ou jogador na sessão. Receba +1d4 no seu teste
 ### **Apressado**
 ### **Bobo** (15)
 ### **Sereno**
