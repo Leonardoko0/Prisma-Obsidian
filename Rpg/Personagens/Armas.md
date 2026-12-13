@@ -283,7 +283,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Cabo Extensível  |   Cabo   | 500u  |   1    |        A arma se torna de Alcance        |
 | Fibra de Carbono | Material | 350u  |   1    | Abaixa o peso em 2kg para no máximo 1kg  |
 |    Fibra Fina    | Mateial  | 500u  |   1    |       Abaixa a Carga da Arma em 1        |
-|  Liga Metálica   | Material | 500u  |   2    |        Aumenta o dano em um dado         |
+|  Liga Metálica   | Material | 1000u |   2    |        Aumenta o dano em um dado         |
 |        HF        | Material | 1500u |   2    |         Troca o Dano para Sônico         |
 |   Vidro Etéreo   | Material | 5000u |   2    |   Permite atingir alguns Alvos Etérios   |
 | Óleo Inflámavel  |   Mod    | 1000u |   2    |          A arma causa 1d6 Fogo           |
@@ -302,7 +302,9 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |     Cabo Argo     |   Cabo    | 400u  |   1    |           A arma se torna Rápida           |
 |     Cabo Leve     |   Cabo    | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
 | Ferrolho Atrativo | Mecanismo | 1000u |   2    |           Causa +1d6 Contundente           |
-|   Mira Corrente   | Mecanismo | 750u  |   1    |           Causa +1dDano em alvos           |
+|   Mira Corrente   | Mecanismo | 750u  |   1    |      Causa +1dDano em alvos segurados      |
+|    Mira Letal     | Mecanismo | 1000u |   2    |          Aumenta o dano em 1dado           |
+|         B         |           |       |        |                                            |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
