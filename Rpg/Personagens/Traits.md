@@ -47,10 +47,10 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Apressado**
 ### **Bobo** (15)
 ### **Sereno**
-### **a**
-### **a**
-### **a**
-### **a**
+### **Competitivo**
+### **Conservado**
+### **Constrangido**
+### **Curioso**
 ### **a**
 ### **a**
 ### **a**
