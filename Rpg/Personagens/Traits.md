@@ -52,6 +52,9 @@ Ao conversar com alguém que não goste de você, pode uma vez por missão, roda
 
 Recebe vantagem no primeiro teste de ataque realizado contra uma criatura que tenha demonstrado hostilidade contra você.
 ### **Ambicioso**
+"5 ou 50 é tudo meu e é assim que eu vou sobreviver"
+
+Você pode forçar um teste uma vez por sessão. Se falhar uma segunda vez
 ### **Antipatriota**
 ### **Apressado**
 ### **Bobo** (15)
