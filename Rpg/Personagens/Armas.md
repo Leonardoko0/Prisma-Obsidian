@@ -283,7 +283,8 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |    Contrapeso    |   Cabo   | 450u  |   1    |          1dDano em alvos Caídos          |
 | Cabo Extensível  |   Cabo   | 500u  |   1    |        A arma se torna de Alcance        |
 |    Destrutiva    |  Lâmina  | 650u  |   2    |    Em um 20 cause uma fratura no alvo    |
-| Lâmina Retrátril |  Lâmina  | 500u  |   1    |          Vantagem em testes pa           |
+| Lâmina Retrátril |  Lâmina  | 500u  |   1    | Vantagem em testes para esconder a arma  |
+|        HF        | Material | 1500u |   2    |         Troca o Dano para Sônico         |
 
 
 ## Munição
