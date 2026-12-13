@@ -21,4 +21,5 @@ O Key cai no inimigo causando fratura ou na perna ou no braço e sai correndo pa
 ![[Robô Mantega.png|324]]
 ### Mãos de Espatula
 Observas o RB ficar meia hora tentando segurar um objeto qualquer te enche de determinação. Você se torna treinado em destreza manual por uma cena que decidir
-###
+### Agulha de Costura
+O teletransporte Instável do prisma manda o RB para do lado do jogador com menos PV
