@@ -304,7 +304,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Ferrolho Atrativo | Mecanismo | 1000u |   2    |           Causa +1d6 Contundente           |
 |   Mira Corrente   | Mecanismo | 750u  |   1    |      Causa +1dDano em alvos segurados      |
 |    Mira Letal     | Mecanismo | 1000u |   2    |          Aumenta o dano em 1dado           |
-|         B         |           |       |        |                                            |
+|     Baioneta      | Mecanismo | 350u  |   1    | coloca uma faca. (Permite ter +1Mecanismo) |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
