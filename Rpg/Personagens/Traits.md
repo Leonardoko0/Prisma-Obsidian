@@ -98,8 +98,11 @@ Se torna treinado em Etiqueta Social
 ### **Enganador**
 "Enganar outra vida salva minha própria"
 
-Ao realizar um teste de Enganação escolha para receber o bonus 
+Uma vez por missão. Ao realizar um teste de Enganação escolha para receber o bonus de proficiência uma segunda vez
 ### **Engraçado**
+"Todos rindo enquanto eu me salvo"
+
+Ao realizar um teste social
 ### **Estiloso**
 ### **Fofo**
 ### **Idiota**
