@@ -11,9 +11,10 @@ Quando dois pets estão em uma mesma nave um deles é escolhido para ser um Pseu
 ### Cachorro Super Sônico
 Observar o Key por tanto tempo fez você saber lidar com objetos de forma acrobática.
 Você pode escolher um único teste físico para rolar usando acrobacia.
-## Arma Prismática Secreta
+### Arma Prismática Secreta
 O teletransportador instável do prisma manda o Key para o combate 100 pés acima dos inimigos pronto para cair como um míssil canino extremamente fofinho.
 - Uma vez por missão
 - Escolha um alvo
 - Faz sua ação no final da rodada
 O Key cai no inimigo causando fratura ou na perna ou no braço e sai correndo para o inimigo mais próximo do seu alvo realizando um segundo ataque e aplicando o mesmo efeito nele.
+## RB (Robô Butter)
