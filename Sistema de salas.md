@@ -302,7 +302,7 @@ O templo é aumentado e passa a conter uma biblioteca de textos religiosos, memo
 **Nível 3:** 5000/ 5𖠂
 Transforma-se em um santuário de contemplação, equipado com tecnologia de hologramas para criar ambientes personalizados de meditação e cerimônias.
 - Permite realizar cerimonias 
-- 
+- A Biblioteca digital é expandida e auxilia qualquer pesquisa extensa. 
 ### Prisão
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
