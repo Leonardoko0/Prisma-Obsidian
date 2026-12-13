@@ -54,10 +54,10 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Cético**
 ### **Elegante**
 ### **Enganador**
-### **a**
-### **a**
-### **a**
-### **a**
+### **Engraçado**
+### **Estiloso**
+### **Fofo**
+### **diota**
 ### **a**
 ### **a**
 ### **a**
