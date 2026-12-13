@@ -333,8 +333,10 @@ A sala se torna um espaço perfeito e adaptável para cada espécie.
 ### Depósito
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
-Sala com diversos arma
+Sala com diversos armários e locais para guardar as mais diversas coisas.
+- Permite guardar 100 espaços
 **Nível 2:** 2500u/ 3𖠂
+Otimiza o espaço com um sistema comple
 **Nível 3:** 6500u/ 5𖠂
 ### Banheiros
 - Tamanho: 3x3
