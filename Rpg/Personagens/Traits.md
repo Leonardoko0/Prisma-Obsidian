@@ -62,8 +62,9 @@ A primeira vez que você realizar um teste que quebre uma ordem direta de um NPC
 ### **Apressado**
 "Se eu não correr eu não vou sobreviver"
 
-Uma vez por missão você pode declarar 
-### **Bobo** (15)
+Uma vez por missão você pode declarar que está apressado e terminar uma ação fora de combate uma ação mais rápido
+### **Bobo**
+"Se todos acharem que eu sou um bobo eu posso sob"
 ### **Sereno**
 ### **Competitivo**
 ### **Conservado**
