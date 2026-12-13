@@ -306,8 +306,9 @@ Transforma-se em um santuário de contemplação, equipado com tecnologia de hol
 ### Prisão
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
-Um calabouço escuro e sombrio 
+Um calabouço escuro e sombrio com capacidade de um prisioneiros. a cela oferece uma cama e barras de metal gelado
 **Nível 2:** 2500u/ 3𖠂
+O cala
 **Nível 3:** 6500u/ 5𖠂
 ### Palco e Teatro
 - Tamanho: 11x11
