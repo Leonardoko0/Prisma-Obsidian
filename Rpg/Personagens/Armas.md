@@ -270,9 +270,11 @@ Armas de diferentes categorias podem ser melhoradas de diversas formas. Cada mel
 Além disso existem melhorias Dissonantes que não podem ser conseguidas por meios normais e possuem grande poder mais com um grande Draw Back.
 
 
-|     |     |
-| --- | --- |
-|     |     |
+|     Nome     |  Tipo  | Custo |       Efeito        |
+| :----------: | :----: | :---: | :-----------------: |
+| Ponta Esguia | Lâmina |   1   | A arma se tona leve |
+|              |        |       |                     |
+|              |        |       |                     |
 
 
 ## Munição
