@@ -344,9 +344,11 @@ A sala é aprimorada com um reator de diminuição de objetos.
 ### Banheiros
 - Tamanho: 3x3
 **Nível 1:** 500u/ 1𖠂
-Um banheiro pequeno com um pequeno botã
+Um banheiro pequeno com um pequeno botão escondido embaixo do tapete.
 **Nível 2:** 2000u/ 3𖠂
+O banheiro se torna um pouco mais adequado para vida humana e possui um sistema de limpeza próprio
 **Nível 3:** 5000u/ 5𖠂
+Agora 
 ### Elevadores
 - Tamanho: 3x3
 **Nível 1:** 250u/ 1𖠂
