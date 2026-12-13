@@ -286,6 +286,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Lâmina Retrátril |  Lâmina  | 500u  |   1    | Vantagem em testes para esconder a arma  |
 |        HF        | Material | 1500u |   2    |         Troca o Dano para Sônico         |
 | Fibra de Carbono | Material | 350u  |   1    | Abaixa o peso em 2kg para no máximo 1kg  |
+|   Vidro Etéreo   | Material | 5000u |   2    |   Permite atingir alguns Alvos Etérios   |
 |                  |          |       |        |                                          |
 
 
