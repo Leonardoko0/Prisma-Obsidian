@@ -352,9 +352,11 @@ Agora a própria sala conta água quente para o Modo Banho. Adiciona Modo Banhei
 ### Elevadores
 - Tamanho: 3x3
 **Nível 1:** 250u/ 1𖠂
-Elevador antigo que deve ter sido retirado a força de outra nac
+Elevador antigo que deve ter sido retirado a força de outra nave.
 **Nível 2:** 500u/ 1𖠂
+Um elevador próprio e funcional aprova de quedas aleatórias
 **Nível 3:** 750u/ 1𖠂
+Um elevador extremamente rápido e suave
 ### Banheiro Grande
 - Tamanho: 7x7
 **Nível 1:** 750u/ 1𖠂
