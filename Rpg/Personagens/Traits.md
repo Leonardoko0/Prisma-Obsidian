@@ -112,7 +112,7 @@ Ao entrar em um local, pode rolar um teste de diplomacia para causar uma boa imp
 
 Uma vez por missão, escolha um primeiro ataque que vc receber de um alvo para dividir o dano pela metade.
 ### **Idiota**
-"Blá Blá Blá, de algima"
+"Blá Blá Blá, de alguma forma estou vivo"
 ### **Inquieto**
 ### **Moralista**
 ### **Justiceiro**
