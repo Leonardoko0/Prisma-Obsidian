@@ -60,6 +60,9 @@ Você pode forçar um teste uma vez por sessão. Se falhar uma segunda vez, cons
 
 A primeira vez que você realizar um teste que quebre uma ordem direta de um NPC ou jogador na sessão. Receba +1d4 no seu teste
 ### **Apressado**
+"Se eu não correr eu não vou sobreviver"
+
+Uma vez por missão você pode declarar 
 ### **Bobo** (15)
 ### **Sereno**
 ### **Competitivo**
