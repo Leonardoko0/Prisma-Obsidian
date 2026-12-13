@@ -290,11 +290,12 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Bobina de Tesla  |   Mod    | 1250u |   2    | 2d4 Elétrico alvo mais próximo do ataque |
 | Dispenser Veneno |   Mod    | 950u  |   2    |    Ao passar da armadura de +2d4 dano    |
 
-|       Nome       |  Tipo   | Preço | Pontos |                   Efeito                   |
-| :--------------: | :-----: | :---: | :----: | :----------------------------------------: |
-| Espaço Especial  | Munição | 1000u |   2    | (Especial) Permite colocar balas especiais |
-| Pente Estendido  | Munição | 500u  |   1    |    Aumenta a quantidade de bala em 1,5x    |
-| Pente Estendido+ | Munição | 1000u |   1    |     Aumenta a quantidade de balas em       |
+|         Nome         |  Tipo   | Preço | Pontos |                   Efeito                   |
+| :------------------: | :-----: | :---: | :----: | :----------------------------------------: |
+|   Espaço Especial    | Munição | 1000u |   2    | (Especial) Permite colocar balas especiais |
+|   Pente Estendido    | Munição | 500u  |   1    |   Aumenta a quantidade de balas em 1,5x    |
+|   Pente Estendido+   | Munição | 1000u |   1    |    Aumenta a quantidade de balas em 2x     |
+| Aliviador de Recarga | Munição | 700u  |   1    |       +2 Balas por recarregar manual       |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
