@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -214,11 +214,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "ead79887c24b8e1b",
+  "active": "682f178a809cb6ae",
   "lastOpenFiles": [
+    "Lista de Oq Fazer.md",
+    "Rpg/Personagens/Background.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Raça.md",
-    "Lista de Oq Fazer.md",
     "Sistema de Salas.md",
     "Pets.md",
     "Combate de Naves.md",
@@ -244,7 +245,6 @@
     "Dinheiro.md",
     "Influencia no Prisma.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
-    "Rpg/Regras/Estâmina.md",
     "Pasted image 20261115215435.png",
     "Pasted image 20261115215434.png",
     "Pasted image 20261109183148.png",

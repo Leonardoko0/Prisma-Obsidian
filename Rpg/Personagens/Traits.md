@@ -42,8 +42,9 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Performático**
 "Se todos me observarem talvez há um caminho"
 
-Uma vez por sessão você pode realizar qualquer teste usando carisma 
+Uma vez por sessão você pode realizar qualquer teste usando carisma caso esteja fazendo para impressionar alguém ou uma multidão
 ### **Amável**
+"Se todos gos"
 ### **Agressivo**
 ### **Ambicioso**
 ### **Antipatriota**
