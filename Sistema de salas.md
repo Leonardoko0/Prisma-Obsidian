@@ -321,15 +321,19 @@ O palco é melhorado com cortinas e hologramas funcionais. Agora o local despõe
 O palco é melhorado com sistema de hologramas profissional e compartimentos secretos no palco. As cadeiras são trocadas por cadeiras-camas muito confortáveis  
 ### Canil
  - Tamanho 7x7
+ - Apenas na Estação
 **Nível 1:** 1500/ 1𖠂
-Uma sala grande onde os pets são deixados. Ela é equipada com alimentador e brinquedos diversos adaptados para as mais diversas raças. Espaço para 3 animais
+Uma sala grande onde os pets são deixados. Ela é equipada com alimentador e brinquedos diversos adaptados para as mais diversas raças. Espaço para 3 animais.
 **Nível 2:** 4500u/ 3𖠂
-A sala é melhorada com braços robóticos para maior cuidado com seus pequenos ou grandes amigos. Aumenta os espaços para 7
+A sala é melhorada com braços robóticos para maior cuidado com seus pequenos ou grandes amigos. 
+- Aumenta os espaços para 7
 **Nível 3:** 10500u/ 5𖠂
-A sala se torna um espaço perfeito e adaptável para cada espécie 
+A sala se torna um espaço perfeito e adaptável para cada espécie.
+- Aumenta os espaços para 15
 ### Depósito
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
+Sala com diversos arma
 **Nível 2:** 2500u/ 3𖠂
 **Nível 3:** 6500u/ 5𖠂
 ### Banheiros
