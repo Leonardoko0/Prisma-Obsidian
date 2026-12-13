@@ -45,4 +45,19 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Ambicioso**
 ### **Antipatriota**
 ### **Apressado**
-### **Bobo**
+### **Bobo** (15)
+### **Sereno**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
+### **a**
