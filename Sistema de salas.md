@@ -172,7 +172,7 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 **Nível 1:** 0u
  Sala onde tudo acontece. O controle da nave é feito por essa sala, Temperatura, localização, Núcleo da IA, velocidade e principalmente **Tem uma cafeteira inclusa**
 **Nível 2:** 7500u/ 5𖠂
- a
+ A sala se torna 
 **Nível 3:** 15000u/ 15𖠂
  a
 ### Sala de Máquinas
