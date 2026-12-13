@@ -12,4 +12,4 @@ Quando dois pets estão em uma mesma nave um deles é escolhido para ser um Pseu
 Observar o Key por tanto tempo fez você saber lidar com objetos de forma acrobática.
 Você pode escolher um único teste físico para rolar usando acrobacia.
 ## Arma Prismática Secreta
-O teletransportador instavel
+O teletransportador instável do prisma manda o Key para o combate 100 pés acima dos inimigos
