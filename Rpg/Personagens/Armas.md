@@ -314,7 +314,7 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 | Balas Perfurantes  | 300u  |   Metade do dano atravessa armadura   |  Apenas (ME, HV LG)   |
 |   Balas Marinhas   | 300u  |  Podem ser atiradas de baixo da água  |           -           |
 |  Balas Subsônica   | 550u  |      A arma se torna silenciada       | Alcance reduzido 7,5m |
-| Balas Incendiárias | 750u  |            Causa +1d6 fogo            |           -           |
+| Balas Incendiárias | 750u  |            Causa 1d6 fogo             |           -           |
 |   Dragon Breath    | 1500u | +1Ddano, transforma todo dano em fogo | Apenas(SH) alcance-3m |
 | Balas Vidro Etério | 750u  | Permite atingir alguns Alvos Etérios  |           -           |
 |  Balas Explosivas  | 1250u |          Causa 2d8 Explosivo          | Causa -1d8 Balístico  |
