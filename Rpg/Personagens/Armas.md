@@ -265,6 +265,8 @@
 ### Corporal
 
 ## Sistemática de melhoramento 
+Armas de diferentes categorias podem ser melhoradas de diversas formas. Cada melhoria custa um se
+]
 
 Cada Arma pode ser melhorada um total de 3 vezes
 - Melhoria em Atributo: Aumenta um atributo da arma (Dano, Alcance, etc)
