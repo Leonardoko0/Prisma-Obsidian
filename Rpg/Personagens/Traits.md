@@ -121,4 +121,6 @@ Ao falhar em testes com pessoas te olhando aumenta o próximo teste social em +2
 Uma vez por combate, passar sua rodada se movimentando aumenta sua estâmina em 1 no próximo turno
 ### **Moralista**
 "Seguir meus dilemas me mantém vivo"
+
+Uma vez por missão, re
 ### **Justiceiro**
