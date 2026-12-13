@@ -182,7 +182,7 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 **Nível 2:** 7500u/ 5𖠂
  Todos os equipamentos são tocados por equipamentos modernos que dificilmente quebram
 **Nível 3:** 15000u/ 15𖠂
- Os equipamentos são todos extremamente 
+ Os equipamentos são todos extremamente precisos e futuristas. (Água quente para todos)
 ### Segurança
 - Tamanho: 5x5
 **Nível 1:** 750u/ 1𖠂
@@ -297,7 +297,7 @@ Um pequeno templo universal destinado ao descanso espiritual da tripulação. O 
 - Passar tempo aqui anula efeitos mentais básicos
 **Nível 2:** 2000/ 3𖠂
 O templo é aumentado e passa a conter uma biblioteca de textos religiosos, memoriais para agentes caídos e espaços dedicados a diferentes tradições espirituais.
-- 
+- Todos os 
 **Nível 3:** 5000/ 5𖠂
 Transforma-se em um santuário de contemplação, equipado com tecnologia de hologramas para criar ambientes personalizados de meditação e cerimônias.
 ### Prisão
