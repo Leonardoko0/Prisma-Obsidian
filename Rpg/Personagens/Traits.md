@@ -102,8 +102,11 @@ Uma vez por missão. Ao realizar um teste de Enganação escolha para receber o 
 ### **Engraçado**
 "Todos rindo enquanto eu me salvo"
 
-Ao realizar um teste social
+Ao realizar um teste social, faça uma piada, se o mestre achar engraçado o bastante para a situação passe no teste
 ### **Estiloso**
+"Com um óculos escuro eu sobrevivo"
+
+Ao entrar em 
 ### **Fofo**
 ### **Idiota**
 ### **Inquieto**
