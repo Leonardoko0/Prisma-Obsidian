@@ -291,10 +291,10 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 | Dispenser Veneno |   Mod    | 950u  |   2    |    Ao passar da armadura de +2d4 dano    |
 
 
-| Nome | Tipo | Preço | Pontos | Efeito |
-| :--: | :--: | :---: | :----: | :----: |
-|      |      |       |        |        |
-Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20
+|  Nome   | Tipo | Preço | Pontos | Efeito |
+| :-----: | :--: | :---: | :----: | :----: |
+| Munição |      |       |        |        |
+Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
 | :----------------: | :---: | :-----------------------------------: | :-------------------: |
