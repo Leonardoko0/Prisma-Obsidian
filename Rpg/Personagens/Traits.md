@@ -96,7 +96,9 @@ Sempre sabe quando alguém esta falando uma mentira absurda
 
 Se torna treinado em Etiqueta Social
 ### **Enganador**
-"Zero "
+"Enganar outra vida salva minha própria"
+
+Ao realizar um teste de Enganação escolha para receber o bonus 
 ### **Engraçado**
 ### **Estiloso**
 ### **Fofo**
