@@ -265,7 +265,7 @@
 ### Corporal
 
 ## Sistemática de melhoramento 
-Armas de diferentes categorias podem ser melhoradas de diversas formas. Cada melhoria custa um se
+Armas de diferentes categorias podem ser melhoradas de diversas formas. Cada melhoria custa um certo ponto de espaço na arma e esses pontos variam de arma pra arma. Uma arma Ofensiva categoria possui 4 pontos
 ]
 
 Cada Arma pode ser melhorada um total de 3 vezes
