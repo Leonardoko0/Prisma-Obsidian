@@ -278,7 +278,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |   Ponta Curva   |  Lâmina  | 350u  |   1    | Adiciona 1d4 Sangramento  |
 |  Liga Metalica  | Material | 500u  |   2    | Aumenta o dano em um dado |
 |   Cabo Veloz    |   Cabo   | 250u  |   1    |  A arma se torna Rápida   |
-| Óleo Inflamavel |   Mod    | 1000u |   2    |                           |
+| Óleo Inflamavel |   Mod    | 1000u |   2    |   A arma causa 1d6 Fogo   |
 
 
 ## Munição
