@@ -299,10 +299,10 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |    Fibra Fina     | Composto  | 500u  |   1    |        Abaixa a Carga da Arma em 1         |
 | Fibra de Carbono  | Composto  | 350u  |   1    |   Abaixa peso em 2kg para no máximo 1kg    |
 |     Retrátil      | Composto  | 500u  |   1    |  Vantagem em testes para esconder a arma   |
-|     Cabo Argo     | Mecanismo | 400u  |   1    |           A arma se torna Rápida           |
-|     Cabo Leve     | Mecanismo | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
-| Ferrolho Atrativo | Mecanismo | 1000u |   2    |             Causa +1d6 Inpcat              |
-|                   |           |       |        |                                            |
+|     Cabo Argo     |   Cabo    | 400u  |   1    |           A arma se torna Rápida           |
+|     Cabo Leve     |   Cabo    | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
+| Ferrolho Atrativo | Mecanismo | 1000u |   2    |           Causa +1d6 Contundente           |
+|     Ferrolho      |           |       |        |                                            |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
