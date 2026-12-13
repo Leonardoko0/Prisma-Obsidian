@@ -64,7 +64,9 @@ A primeira vez que você realizar um teste que quebre uma ordem direta de um NPC
 
 Uma vez por missão você pode declarar que está apressado e terminar uma ação fora de combate uma ação mais rápido
 ### **Bobo**
-"Se todos acharem que eu sou um bobo eu posso sob"
+"Se todos acharem que eu sou um bobo eu posso sobreviver"
+
+Uma vez por missão você pode usar seus dons de ser bobo para falhar em um teste qualquer
 ### **Sereno**
 ### **Competitivo**
 ### **Conservado**
