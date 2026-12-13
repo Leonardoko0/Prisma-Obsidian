@@ -356,10 +356,11 @@ Elevador antigo que deve ter sido retirado a força de outra nave.
 **Nível 2:** 500u/ 1𖠂
 Um elevador próprio e funcional aprova de quedas aleatórias
 **Nível 3:** 750u/ 1𖠂
-Um elevador extremamente rápido e suave
+Um elevador extremamente rápido e suave. faz que algumas pessoas que sofrem de tontura em elevador não sofram disso
 ### Banheiro Grande
 - Tamanho: 7x7
 **Nível 1:** 750u/ 1𖠂
+
 **Nível 2:** 2500u/ 3𖠂
 **Nível 3:** 6500u/ 5𖠂
 # Armas e Gadgets
