@@ -82,7 +82,7 @@ Uma vez por sessão, pode receber vantagem em um teste relacionado a uma prátic
 ### **Constrangido**
 "Muitos olhares não ajudam a sobreviver"
 
-Recebe desvantagem em testes de Diplomacia e Enganação diante de grupos, mas recebe vantagem nesses mesmos testes quando conversa individualmente.
+Uma vez por missão escolha receber desvantagem em um testes de Diplomacia ou Enganação diante de grupos, mas recebe vantagem na próxima vez que individualmente.
 ### **Curioso**
 ### **Cético**
 ### **Elegante**
