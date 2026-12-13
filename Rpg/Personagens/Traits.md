@@ -66,8 +66,11 @@ Uma vez por missão você pode declarar que está apressado e terminar uma açã
 ### **Bobo**
 "Se todos acharem que eu sou um bobo eu posso sobreviver"
 
-Uma vez por missão você pode usar seus dons de ser bobo para falhar em um teste qualquer
+Uma vez por missão você pode usar seus dons de ser bobo para falhar em um teste qualquer mas ser bem sucedido em um teste de chamar atenção
 ### **Sereno**
+"Mente limpa vida saudável"
+
+Uma vez por mis
 ### **Competitivo**
 ### **Conservado**
 ### **Constrangido**
