@@ -90,7 +90,7 @@ Uma vez por missão, ao falhar em um teste de investigação, escolha rerola-lo
 ### **Cético**
 "Verdades absolutas enganam até a sua própria morte"
 
-A primeira vez que alguém
+Sempre sabe quando alguém esta falando uma mentira absurda
 ### **Elegante**
 ### **Enganador**
 ### **Engraçado**
