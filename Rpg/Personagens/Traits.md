@@ -86,8 +86,9 @@ Uma vez por missão escolha receber desvantagem em um testes de Diplomacia ou En
 ### **Curioso**
 "Saber onde a linha terminar amarra a sobrevivência"
 
-Uma vez por missão, ao falhar em um teste de investigação
+Uma vez por missão, ao falhar em um teste de investigação, escolha rerola-lo
 ### **Cético**
+
 ### **Elegante**
 ### **Enganador**
 ### **Engraçado**
