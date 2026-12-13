@@ -339,9 +339,12 @@ Sala com diversos armários e locais para guardar as mais diversas coisas.
 Otimiza o espaço com um sistema complexo de polias e esteiras.
 - Aumenta a quantidade para 250 espaços
 **Nível 3:** 6500u/ 5𖠂
+A sala é aprimorada com um reator de diminuição de objetos.
+- Aumenta quantidade para 1000 espaços
 ### Banheiros
 - Tamanho: 3x3
 **Nível 1:** 500u/ 1𖠂
+Um banheiro pequeno com um pequeno botã
 **Nível 2:** 2000u/ 3𖠂
 **Nível 3:** 5000u/ 5𖠂
 ### Elevadores
