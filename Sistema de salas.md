@@ -346,12 +346,13 @@ A sala é aprimorada com um reator de diminuição de objetos.
 **Nível 1:** 500u/ 1𖠂
 Um banheiro pequeno com um pequeno botão escondido embaixo do tapete.
 **Nível 2:** 2000u/ 3𖠂
-O banheiro se torna um pouco mais adequado para vida humana e possui um sistema de limpeza próprio
+O banheiro se torna um pouco mais adequado para vida humana e possui um sistema de limpeza próprio. Adiciona o Modo banho
 **Nível 3:** 5000u/ 5𖠂
-Agora 
+Agora a própria sala conta água quente para o Modo Banho. Adiciona Modo Banheira
 ### Elevadores
 - Tamanho: 3x3
 **Nível 1:** 250u/ 1𖠂
+Elevador antigo que deve ter sido retirado a força de outra nac
 **Nível 2:** 500u/ 1𖠂
 **Nível 3:** 750u/ 1𖠂
 ### Banheiro Grande
