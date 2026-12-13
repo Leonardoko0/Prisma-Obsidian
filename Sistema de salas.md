@@ -310,6 +310,7 @@ Um calabouço escuro e sombrio com capacidade de um prisioneiros. a cela oferece
 **Nível 2:** 2500u/ 3𖠂
 O calabouço aumenta em uma cela e ganha mecanismos para alimentar os presos. Aumenta a segurança com barras de plasma
 **Nível 3:** 6500u/ 5𖠂
+As celas são feitas com um material prismático escuro e que não sofre  
 ### Palco e Teatro
 - Tamanho: 11x11
 **Nível 1:** 1500/ 1𖠂
