@@ -76,6 +76,7 @@ Uma vez por missão permite realizar uma ação de analisar como ação de movim
 
 Uma vez por missão você pode receber vantagem em um teste contra teste
 ### **Conservado**
+"O que funciona há séculos não precisa ser reinventado."
 
 ### **Constrangido**
 ### **Curioso**
