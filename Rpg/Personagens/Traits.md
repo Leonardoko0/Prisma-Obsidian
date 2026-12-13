@@ -54,8 +54,11 @@ Recebe vantagem no primeiro teste de ataque realizado contra uma criatura que te
 ### **Ambicioso**
 "5 ou 50 é tudo meu e é assim que eu vou sobreviver"
 
-Você pode forçar um teste uma vez por sessão. Se falhar uma segunda vez
-### **Antipatriota**
+Você pode forçar um teste uma vez por sessão. Se falhar uma segunda vez, consequências negativas vão cair do céu
+### **Anarquista**
+"Que tudo queime para então eu voltar a sobreviver"
+
+A primeira vez que você 
 ### **Apressado**
 ### **Bobo** (15)
 ### **Sereno**
