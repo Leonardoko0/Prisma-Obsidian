@@ -92,7 +92,11 @@ Uma vez por missão, ao falhar em um teste de investigação, escolha rerola-lo
 
 Sempre sabe quando alguém esta falando uma mentira absurda
 ### **Elegante**
+"A alta sociedade é mais segura para sobreviver"
+
+Se torna treinado em Etiqueta Social
 ### **Enganador**
+"Zero "
 ### **Engraçado**
 ### **Estiloso**
 ### **Fofo**
