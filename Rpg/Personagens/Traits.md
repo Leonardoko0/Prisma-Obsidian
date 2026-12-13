@@ -88,7 +88,9 @@ Uma vez por missão escolha receber desvantagem em um testes de Diplomacia ou En
 
 Uma vez por missão, ao falhar em um teste de investigação, escolha rerola-lo
 ### **Cético**
+"Verdades absolutas enganam até a sua própria morte"
 
+A primeira vez que alguém
 ### **Elegante**
 ### **Enganador**
 ### **Engraçado**
