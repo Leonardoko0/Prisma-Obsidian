@@ -43,4 +43,6 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 ### **Amável**
 ### **Agressivo**
 ### **Ambicioso**
-### antipatriota
+### **Antipatriota**
+### **Apressado**
+### **Bobo**
