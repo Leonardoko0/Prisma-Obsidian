@@ -302,7 +302,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |     Cabo Argo     |   Cabo    | 400u  |   1    |           A arma se torna Rápida           |
 |     Cabo Leve     |   Cabo    | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
 | Ferrolho Atrativo | Mecanismo | 1000u |   2    |           Causa +1d6 Contundente           |
-|     Ferrolho      |           |       |        |                                            |
+|   Mira Corrente   | Mecanismo | 750u  |   1    |           Causa +1dDano em alvos           |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
