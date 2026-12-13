@@ -75,10 +75,12 @@ Uma vez por missão permite realizar uma ação de analisar como ação de movim
 "Eu devo ganhar dos outros para sobreviver"
 
 Uma vez por missão você pode receber vantagem em um teste contra teste
-### **Conservado**
-"O que funciona há séculos não precisa ser reinventado."
+### **Tradicionalista**
+"O que funciona há séculos não precisa ser reinventado para sobreviver"
 
+Uma vez por sessão, pode receber vantagem em um teste relacionado a uma prática, ferramenta ou conhecimento tradicional que seu personagem domina.
 ### **Constrangido**
+""
 ### **Curioso**
 ### **Cético**
 ### **Elegante**
