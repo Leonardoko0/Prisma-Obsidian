@@ -320,7 +320,10 @@ O palco é melhorado com cortinas e hologramas funcionais. Agora o local despõe
 **Nível 3:** 10500u/ 5𖠂
 O palco é melhorado com sistema de hologramas profissional e compartimentos secretos no palco. As cadeiras são trocadas por cadeiras-camas muito confortáveis  
 ### Canil
-1
+ Tamanho 7x7
+**Nível 1:** 750u/ 1𖠂
+**Nível 2:** 2500u/ 3𖠂
+**Nível 3:** 6500u/ 5𖠂
 ### Depósito
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
