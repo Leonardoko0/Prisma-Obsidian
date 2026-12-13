@@ -267,13 +267,14 @@
 ## Sistemática de melhoramento 
 Armas de diferentes categorias podem ser melhoradas de diversas formas. Cada melhoria custa um certo ponto de espaço na arma e esses pontos variam de arma pra arma. Uma arma Ofensiva possui 4 pontos, uma arma Combatente possui 2 e as armas Predadoras já são totalmente modificadas a ponto de não poderem ser melhoradas.
 
-Além disso existem melhorias Dissonantes que não podem ser conse
+Além disso existem melhorias Dissonantes que não podem ser conseguidas por meios normais e possuem grande poder mais com um grande Draw Back.
 
 
-Cada Arma pode ser melhorada um total de 3 vezes
-- Melhoria em Atributo: Aumenta um atributo da arma (Dano, Alcance, etc)
-- Melhoria Característica: Dá um perk especial pra arma
-- Melhoria Final: Altera mecânicas da arma (Habilidades, Condições Especificas, Sinergia)
+|     |     |
+| --- | --- |
+|     |     |
+
+
 ## Munição
 ### Pequena (SM)
 Munições Pequenas são munições leves e versáteis, projetadas para diversos tipos de situações. Embora tenham poder de impacto limitado, ainda podem ser utilizadas em diversos tipos de armas como pistolas, revólveres, submetralhadoras e alguns fuzis de assalto.
