@@ -301,7 +301,7 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |     Retrátil      | Composto  | 500u  |   1    |  Vantagem em testes para esconder a arma   |
 |     Cabo Argo     | Mecanismo | 400u  |   1    |           A arma se torna Rápida           |
 |     Cabo Leve     | Mecanismo | 500u  |   1    |     A arma pode ser segurada com 1 mão     |
-| Ferrolho Atrativo | Mecanismo | 1000u |   2    |                                            |
+| Ferrolho Atrativo | Mecanismo | 1000u |   2    |             Causa +1d6 Inpcat              |
 |                   |           |       |        |                                            |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
@@ -313,7 +313,7 @@ Munições não se encaixam exatamente em melhorias e podem ser usadas com algum
 | Balas Incendiárias | 1000u |            Causa +1d6 fogo            |           -           |
 |   Dragon Breath    | 2000u | +1Ddano, transforma todo dano em fogo | Apenas(SH) alcance-3m |
 | Balas Vidro Etério | 1000u | Permite atingir alguns Alvos Etérios  |           -           |
-|  Balas Explosivas  | 1500u |          Causa 2d8 Explosivo          |  Causa 1d8 Balístico  |
+|  Balas Explosivas  | 1500u |          Causa 2d8 Explosivo          | Causa -1d8 Balístico  |
 |       R.I.P        | 750u  |         Causa +1d4 Balístico          |    Apenas (SM ME)     |
 |       R.A.T        | 1000u |         Causa +2d4 Balístico          |    Apenas (ME, LG)    |
 
