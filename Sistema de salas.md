@@ -253,8 +253,9 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 ### Sala de Treinamento
 - Tamanho: 11x11
 **Nível 1:** 1500/ 1𖠂
-**Nível 2:**
-**Nível 3:**
+Uma sala com diversos bonecos de treinamentos 
+**Nível 2:** 4500u/ 3𖠂
+**Nível 3:** 10500u/ 5𖠂
 ### Hangar e Drop Pod
 - Tamanho: 11x11
 **Nível 1:** 9000/ 1𖠂
