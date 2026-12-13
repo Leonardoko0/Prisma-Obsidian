@@ -115,7 +115,7 @@ Uma vez por missão, escolha um primeiro ataque que vc receber de um alvo para d
 "Blá Blá Blá, de alguma forma estou vivo"
 
 Ao falhar em testes com pessoas te olhando aumenta o próximo teste social em +2
-### **Inquieto**
+### 
 "Parado você morre"
 
 ""
