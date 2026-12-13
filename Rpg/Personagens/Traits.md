@@ -44,7 +44,9 @@ Quando sozinho recebe vantagem em furtividade, atletismo, acrobacia e em salvagu
 
 Uma vez por sessão você pode realizar qualquer teste usando carisma caso esteja fazendo para impressionar alguém ou uma multidão
 ### **Amável**
-"Se todos gos"
+"Se todos gostarem de mim eu sobrevivo"
+
+Ao conversar com alguém que não go
 ### **Agressivo**
 ### **Ambicioso**
 ### **Antipatriota**
