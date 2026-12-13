@@ -11,5 +11,5 @@ Quando dois pets estão em uma mesma nave um deles é escolhido para ser um Pseu
 ### Cachorro Super Sônico
 Observar o Key por tanto tempo fez você saber lidar com objetos de forma acrobática.
 Você pode escolher um único teste físico para rolar usando acrobacia.
-
 ## Arma Prismática Secreta
+O teletransportador instavel
