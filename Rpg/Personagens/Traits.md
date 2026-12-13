@@ -48,6 +48,9 @@ Uma vez por sessão você pode realizar qualquer teste usando carisma caso estej
 
 Ao conversar com alguém que não goste de você, pode uma vez por missão, rodar uma moeda. Cara o alvo fica inclinado a te escutar e gostar um pouco mais de você. Coroa nada muda
 ### **Agressivo**
+"Eu vou bater em todo mundo até sobreviver"
+
+O primeiro golpe em um alvo que ainda não decidiu que quer batalhar 
 ### **Ambicioso**
 ### **Antipatriota**
 ### **Apressado**
