@@ -316,8 +316,9 @@ As celas são feitas com um material prismático escuro e que não sofre desgast
 **Nível 1:** 1500/ 1𖠂
 Um palco equipado com hologramas antigos equipado com uma linha de cadeiras de plástico estilo bar brasileiro
 **Nível 2:** 4500u/ 3𖠂
-O palco é melhorado com cortinas e holoh
+O palco é melhorado com cortinas e hologramas funcionais. Agora o local despõem de diversas cadeiras avermelhadas e confortáveis para passar horas assistindo um Show
 **Nível 3:** 10500u/ 5𖠂
+O palco é melhorado com sistema de hologramas e compartimentos
 ### Canil
 1
 ### Depósito
