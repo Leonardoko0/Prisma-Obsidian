@@ -50,7 +50,7 @@ Ao conversar com alguém que não goste de você, pode uma vez por missão, roda
 ### **Agressivo**
 "Eu vou bater em todo mundo até sobreviver"
 
-O primeiro golpe em um alvo que ainda não decidiu que quer batalhar 
+
 ### **Ambicioso**
 ### **Antipatriota**
 ### **Apressado**
