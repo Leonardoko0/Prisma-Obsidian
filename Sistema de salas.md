@@ -254,8 +254,9 @@ O Refeitório é principalmente um elemento narrativo de qualidade de vida poré
 - Tamanho: 11x11
 **Nível 1:** 1500/ 1𖠂
 Uma sala com diversos bonecos de treinamentos e um ringue de batalhas.
-- Permite faze
+- Permite fazer um teste de uma perícia física como se fosse treinado uma vez por missão
 **Nível 2:** 4500u/ 3𖠂
+a sala agora possui um leitor 
 **Nível 3:** 10500u/ 5𖠂
 ### Hangar e Drop Pod
 - Tamanho: 11x11
