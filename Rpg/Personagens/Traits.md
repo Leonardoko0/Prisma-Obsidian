@@ -106,8 +106,9 @@ Ao realizar um teste social, faça uma piada, se o mestre achar engraçado o bas
 ### **Estiloso**
 "Com um óculos escuro eu sobrevivo"
 
-Ao entrar em 
+Ao entrar em um local, pode rolar um teste de diplomacia para causar uma boa impressão em todos no local.
 ### **Fofo**
+"Ownn ninguém quer me matar"
 ### **Idiota**
 ### **Inquieto**
 ### **Moralista**
