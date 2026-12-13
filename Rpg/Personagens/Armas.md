@@ -279,8 +279,8 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |    Cabo Veloz    |   Cabo   | 250u  |   1    |          A arma se torna Rápida          |
 | Óleo Inflamavel  |   Mod    | 1000u |   2    |          A arma causa 1d6 Fogo           |
 | Ponta Perfurante |  Lâmina  | 500u  |   1    |    Metade do dano atravessa armadura     |
-| Bobina de Tesla  |   Mod    | 1250  |   2    | 2d4 Elétrico alvo mais próximo do ataque |
-|    Contrapeso    |   Cabo   |       |        |                                          |
+| Bobina de Tesla  |   Mod    | 1250u |   2    | 2d4 Elétrico alvo mais próximo do ataque |
+|    Contrapeso    |   Cabo   | 450u  |   1    |          1dDano em alvos Caídos          |
 |                  |          |       |        |                                          |
 
 
