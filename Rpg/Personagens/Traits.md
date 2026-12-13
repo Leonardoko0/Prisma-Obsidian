@@ -50,7 +50,7 @@ Ao conversar com alguém que não goste de você, pode uma vez por missão, roda
 ### **Agressivo**
 "Eu vou bater em todo mundo até sobreviver"
 
-
+Recebe vantagem no primeiro teste de ataque realizado contra uma criatura que tenha demonstrado hostilidade contra você.
 ### **Ambicioso**
 ### **Antipatriota**
 ### **Apressado**
