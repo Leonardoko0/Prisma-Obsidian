@@ -26,3 +26,4 @@ O teletransporte Instável do prisma manda o RB para do lado do jogador com mais
 - Uma vez por missão
 - Jogador com menos PV
 - Faz sua ação no mesmo momento que for usado
+RB escala o alvo machucado e começa a costurar feridas abertas usando a agulha do K-rees. O alvo recupera 2dVida 
