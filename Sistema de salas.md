@@ -321,10 +321,10 @@ O palco é melhorado com cortinas e hologramas funcionais. Agora o local despõe
 O palco é melhorado com sistema de hologramas profissional e compartimentos secretos no palco. As cadeiras são trocadas por cadeiras-camas muito confortáveis  
 ### Canil
  - Tamanho 7x7
-**Nível 1:** 750u/ 1𖠂
-Uma sala grande onde os pets são deixados. Naves prec
-**Nível 2:** 2500u/ 3𖠂
-**Nível 3:** 6500u/ 5𖠂
+**Nível 1:** 1500/ 1𖠂
+Uma sala grande onde os pets são deixados. Ela é equipada com alimentador e brinquedos diversos adaptados para as mais diversas raças
+**Nível 2:** 4500u/ 3𖠂
+**Nível 3:** 10500u/ 5𖠂
 ### Depósito
 - Tamanho: 11x11
 **Nível 1:** 750u/ 1𖠂
