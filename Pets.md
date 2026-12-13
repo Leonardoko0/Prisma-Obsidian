@@ -23,3 +23,6 @@ O Key cai no inimigo causando fratura ou na perna ou no braço e sai correndo pa
 Observas o RB ficar meia hora tentando segurar um objeto qualquer te enche de determinação. Você se torna treinado em destreza manual por uma cena que decidir
 ### Agulha de Costura
 O teletransporte Instável do prisma manda o RB para do lado do jogador com mais PV e então ele sai correndo para o jogador com menos PV para costurar e fazer uso de um presente de um amigo
+- Uma vez por missão
+- Jogador com menos PV
+- Faz sua ação no mesmo momento que for usado
