@@ -296,6 +296,9 @@ Além disso existem melhorias Dissonantes que não podem ser conseguidas por mei
 |   Pente Estendido    | Munição | 500u  |   1    |   Aumenta a quantidade de balas em 1,5x    |
 |   Pente Estendido+   | Munição | 1000u |   1    |    Aumenta a quantidade de balas em 2x     |
 | Aliviador de Recarga | Munição | 700u  |   1    |       +2 Balas por recarregar manual       |
+|       Materia        |         |       |        |                                            |
+|                      |         |       |        |                                            |
+|                      |         |       |        |                                            |
 Munições não se encaixam exatamente em melhorias e podem ser usadas com algumas armas específicas e sempre são compradas de 20 em 20.
 
 |        Nome        | Preço |                Efeito                 |     Contra Efeito     |
