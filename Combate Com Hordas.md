@@ -17,4 +17,6 @@ Para essa pedra cair é preciso juntar alguns sucessos baseados em perícias que
 ### Fugir/Chegar na Saída
 Fugir de uma legião sedenta de sangue para lutar outro dia parece ser uma boa ideia em muitos casos.
 
-Para fugir de um combate é preciso juntar sucessos de p
+Para fugir de um combate é preciso juntar sucessos de perícias que façam sentido (Normalmente Atletismo ou Acrobacia dependendo da cena)
+### Matando a Horda
+Usam equipamentos, granadas ou moteri
