@@ -4,4 +4,7 @@ Combate com hordas de inimigos não é nada mais nada menos do que um combate co
 ## Combate Defensivo
 Um combate defensivo é quando os jogadores precisam defender um local ou se defender de uma horda que não para de chegar por todas as janelas e portas de um local.
 
-Um Combate assim possui alguns pré-requisitos para ser finalizado. 
+Um Combate assim possui alguns pré-requisitos para ser finalizado. Normalmente é um objetivo palpável e outro de finalizar os inimigos restantes. Alguns dos casos vão estar listado a seguir:
+
+### Inimigo Alvo
+### C
