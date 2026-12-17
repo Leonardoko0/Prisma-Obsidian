@@ -13,5 +13,8 @@ Esse mesmo fará ações fora da horda como um inimigo normal e possui algumas H
 ### Fechar Passagem
 Derrubar uma pedra gigante em um corredor que os inimigos precisam passar é uma ótima forma de acabar com esse fluxo constante de inimigos.
 
-Para essa pedra cair é preciso juntar alguns sucessos baseados em perícias que façam sentido ou que o player interprete muito bem
+Para essa pedra cair é preciso juntar alguns sucessos baseados em perícias que façam sentido ou perícias incomuns que o player interprete muito bem
 ### Fugir/Chegar na Saída
+Fugir de uma legião sedenta de sangue para lutar outro dia parece ser uma boa ideia em muitos casos.
+
+Para fugir de um combate é preciso juntar sucessos de p
