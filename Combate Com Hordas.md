@@ -23,4 +23,4 @@ Usar equipamentos, granadas ou morteiros ajudam acabar com uma horda.
 
 Hordas possuem grandes quantidades de vida que normalmente os jogadores podem ir lentamente atacando enquanto fazem os objetivos principais porém em muitos desses combates de horda armas especiais estão presentes.
 
-Um morteiro por exemplo tira um vida porcentual de 25% mas precisam de 
+Um morteiro por exemplo tira um vida porcentual de 25% mas precisam de 2 ações para atirar (Colocar a Bala e Atirar) e 3 para atirar novamente (Limpar, Colocar Bala e Atirar) 

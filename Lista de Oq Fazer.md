@@ -15,7 +15,7 @@
 - ~~Pets~~
 - ~~Fazer Mais Traits/Mexer nos Traits~~
 - ~~Fazer o sistema de melhoramento de arma ~~
-- ~~Sistemática de com~~bate de Horda
+- ~~Sistemática de combate de Horda~~
 - Terminar sistemática de utilizar habilidades fora de combate
 - Fazer Todas as Cartas (Cenas, Status, Habilidade Classe)
 - **PRISMA V1 COMPLETO**

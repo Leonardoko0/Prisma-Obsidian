@@ -47,8 +47,7 @@
               "title": "Combate Com Hordas"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,11 +199,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "0ef2337fe65aabbb",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Drifter.md",
     "Lista de Oq Fazer.md",
     "Combate Com Hordas.md",
+    "Drifter.md",
     "Rpg/ⓧMundo.md",
     "Rpg/Personagens/Armas.md",
     "Tipo de Danos.md",
