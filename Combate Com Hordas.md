@@ -21,4 +21,6 @@ Para fugir de um combate é preciso juntar sucessos de perícias que façam sent
 ### Matando a Horda
 Usar equipamentos, granadas ou morteiros ajudam acabar com uma horda.
 
-Hordas possuem grandes quantidades de vida que normalmente os jogadores pode ir lentamente
+Hordas possuem grandes quantidades de vida que normalmente os jogadores podem ir lentamente atacando enquanto fazem os objetivos principais porém em muitos desses combates de horda armas especiais estão presentes.
+
+Um morteiro por exemplo 
