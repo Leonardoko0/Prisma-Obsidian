@@ -90,8 +90,6 @@ Você concentra toda a energia e precisão em apenas um tiro, capaz de mudar o r
 
 **LV 20, OverCharge:** Você libera todo seu PP (Mínimo de 5) e fica incapaz de recupera-lo, para entrar em OverCharge, um estado instável de poder. Nesse modo, pode realizar 3 disparos teleguiados, cada um causando respectivamente +5d,+4d,+3d, além disso todo disparo é em área e aplicam o efeito de Derretimento.
 Após a sequencia de disparos, a arma fica descarregada e precisa de um dia de descanso para se recuperar. 
-
-
 ## **Coin flipper**
 “Tudo tem a capacidade de ricochetear mas uma moeda … uma moeda é feita para isso”
 Você aprendeu a transformar uma simples moeda em uma arma mortal. Para você, superfícies sólidas não são obstáculos, mas oportunidades; ângulos estranhos se tornam aliados. Quando uma moeda gira no ar, ela desenha rotas impossíveis, transformando pontos cegos em alvos claros, é como se o próprio ar apontasse onde deve cair a próxima bala.
