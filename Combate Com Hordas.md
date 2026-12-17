@@ -7,4 +7,6 @@ Um combate defensivo é quando os jogadores precisam defender um local ou se def
 Um Combate assim possui alguns pré-requisitos para ser finalizado. Normalmente é um objetivo palpável e outro de finalizar os inimigos restantes. Alguns dos casos vão estar listado a seguir:
 
 ### Inimigo Alvo
-### C
+Quando a Horda possui um líder ou um alvo com uma grande quantidade de explosivos na costa. 
+### Fechar Passagem
+### Fugir/Chegar na Saída
