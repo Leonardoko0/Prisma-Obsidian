@@ -26,11 +26,11 @@ Caso finalize um alvo inimigo com a Magnum, você recebe o bônus “Dead-eye”
 
 | Nível | Proficiência | Dead-eye |     Dano      | Alcance | Crítico |               Propriedades               |
 | :---: | :----------: | :------: | :-----------: | :-----: | :-----: | :--------------------------------------: |
-|   1   |      +2      |  +PP 1   | 3d6 Bálistico | 25m/50m |   3x    |  (Carga) Pesado, Perdurante, Barulhento  |
+|   1   |      +2      |  +PP 1   | 3d6 Bálistico | 25m/50m |   3x    |        (Carga) Pesado, Barulhento        |
 |   2   |      +2      |    -     |       -       |    -    |    -    |        Treinamento (Saque Rápido)        |
 |   3   |      +2      |    -     |       -       |    -    |    -    |                Subclasse                 |
 |   4   |      +2      |    -     |       -       |    -    |    -    |         Melhoramento de Atributo         |
-|   5   |      +3      |    -     |       -       |    -    |    -    |       Treinamento (Perfurante +1)        |
+|   5   |      +3      |    -     |       -       |    -    |    -    |               Treinamento                |
 |   6   |      +3      |    -     |      4d6      |    -    |    -    |           Treinamento Perícias           |
 |   7   |      +3      |  +PP 2   |       -       | 30m/55m |    -    |         Proficiência de combate          |
 |   8   |      +3      |    -     |       -       |    -    |  19/3x  |         Melhoramento de Atributo         |
