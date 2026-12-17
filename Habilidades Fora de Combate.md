@@ -1,2 +1,2 @@
 #Regras [[Regras]] 
-Habilidades 
+Habilidades Fora de Combate 

@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -214,8 +214,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "0af41b27a17d2f3c",
+  "active": "31a2466d33cc31f5",
   "lastOpenFiles": [
+    "Lucky 44.md",
     "Habilidades Fora de Combate.md",
     "Lista de Oq Fazer.md",
     "Combate Com Hordas.md",
@@ -226,7 +227,6 @@
     "Tipo de Danos.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Background.md",
-    "Lucky 44.md",
     "Rpg/Personagens/Raça.md",
     "Sistema de Salas.md",
     "Combate de Naves.md",
