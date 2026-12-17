@@ -19,4 +19,6 @@ Fugir de uma legião sedenta de sangue para lutar outro dia parece ser uma boa i
 
 Para fugir de um combate é preciso juntar sucessos de perícias que façam sentido (Normalmente Atletismo ou Acrobacia dependendo da cena)
 ### Matando a Horda
-Usam equipamentos, granadas ou moteri
+Usar equipamentos, granadas ou morteiros ajudam acabar com uma horda.
+
+Hordas possuem grandes quantidades de vida
