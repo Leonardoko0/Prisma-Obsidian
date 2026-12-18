@@ -71,7 +71,7 @@ A arte do "Setsu Jen Ken" (caminho da espada assassina) Que não pode ser ensina
 **Recuperação:** Gaste 1PP para não ficar desprevenido após uma investida 
 
 **LV 9, Killing Tool:** Se torne proficiente em enganação. Aprenda mais truques
-**Luta falsa:** Gaste 1PP ou 1 Carga para fintar (Carisma, Enganação) x (Salvaguarda de Sentido), você pode realizar esse movimento até um máximo de duas vezes, se você já tiver vantagem contra o alvo ganhe +2 no ataque e + Dano extra da Kira (LV 9: +6/LV 11 +8/LV16 + 10)
+**Luta falsa:** Gaste 1PP ou 1 Carga para fintar (Carisma, Enganação) x (Salvaguarda de Sentido), você pode realizar esse movimento até um máximo de duas vezes, se você já tiver vantagem contra o alvo ganhe +2 no ataque.
 **Navalha:** Gaste 2PP e 2 cargas para dar um ataque direcionado que causa +2d6 corte e caso o alvo esteja desprevenido no acerto role dano como se fosse um critico
 
 **LV 14, Memories broken:** Todas as habilidades necessárias para ser uma maquina de guerra estão quase reunidas
