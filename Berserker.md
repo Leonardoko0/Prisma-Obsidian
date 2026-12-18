@@ -126,6 +126,6 @@ Você utiliza um injetor Berserker antiquado com mais capacidades de ataques por
 Além disso, sempre que realizar um ataque contra um alvo indesejado, você pode realizar uma salvaguarda de Lucidez (DT 20). Caso seja um sucesso, você consegue resistir e não ataca o alvo.
 # Pontos Ímpeto (π)
 ## Calamity Serum:
-##
-##
-##
+## Juggernaut:
+## Química Irregular:
+## Injetor Original:
