@@ -70,7 +70,7 @@ O dano do disparo é igual do Bullet Punch
 
 **LV 9,:** Junto com a ativação da Zona você pode escolher entre algumas ordens especificas para Argos deixar preparadas
 **Contramedida Efetiva:** Pode gastar um reação para atirar em um alvo que entrou na Zona Infra
-**Direcionado:** O próximo ataque se torna um golpe direcionado sem desvantagens
+**Direcionado:** O próximo ataque se torna um golpe direcionado
 **Retardar:** Atire um disparo para o alto que cairá após alguns turnos. Pode definir em quantos turnos o próximo tiro cairá no alvo, só funciona se o alvo ainda estiver na zona. Não pode definir uma quantidade de turnos superior a alvos na iniciativa.
 Aumenta o raio da Zona Infra em 1,5 m
 
