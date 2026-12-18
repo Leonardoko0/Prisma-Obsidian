@@ -131,4 +131,4 @@ Se teletransportar para algum lugar um pouco distante enquanto todos olham para 
 Você até que consegue encontrar um uso não letal para duas lâminas extremamente Badass
  - Custo: 1π
 - Alcance: Você
-- Efeito: Você retira a M.B Type Dread e utiliza ela para escalar paredes com no máximo 30m
+- Efeito: Você retira a M.B Type Dread e utiliza ela para escalar paredes com no máximo 30m. Até que isso lembra um inseto escalando
