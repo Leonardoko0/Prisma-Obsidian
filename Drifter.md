@@ -123,5 +123,9 @@ Você puxa uma granada de fumaça e atira ela ao chão, todos se perguntam onde 
 - Alcance: Você
 - Efeito: Em uma cena furtiva atire uma bomba de fumaça para aumentar sua Sombra. Você roda um teste de Esconder com esconderijo Incrível como uma ação livre
 ## ShardJumper: Âncora inversa
-Se teletransportar para algum lugar um pouco distante enquanto todos olham para você pode gerar 
+Se teletransportar para algum lugar um pouco distante enquanto todos olham para você pode gerar uma reação bem engraçada
+- Custo: 1π
+- Alcance: 12m/8 tiles
+- Efeito: 
+
 ## Reaper:
