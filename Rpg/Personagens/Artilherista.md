@@ -106,3 +106,5 @@ Enquanto houver moedas no ar, seus ataques que as utilizam como ponto de ricoche
 
 **LV** **20**, **Gold Coin:** Suas moedas se tornam obras-primas de ricochete. Agora, elas não quebram mais ao serem atingidas e duram duas rodadas adicionais. **Moeda Pena:** agora os efeitos aleatórios são dobrados
 # Ímpeto (PÍ)
+
+## M.A.G.N.U.M Impusca Vana: Na Cabeça 
