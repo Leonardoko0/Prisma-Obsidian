@@ -89,10 +89,10 @@ LV 3 Peta: Use sangue nas suas habilidades e desbloqueie Kaifuku um LV antes do 
 **Corruptor:** Como ação completa. Gaste dois selos apontando até um inimigo visível que esteja com uma ferida aberta, o mesmo deve rolar um Salvaguarda de Moral, se falhar ele fica com medo de você, além disso ele toma 1d4+2 de dano mental a cada rodada, cada novo inicio de rodada o alvo tem direito a realizar outro salvaguarda
 
 **LV 9, Domínio Sanguíneo:** Além de controlar sangue derramado descubra como manusear sangue ainda nos corpos de seus alvos.
-**Marca:** Ataque um alvo gastando 2PP se acertar o alvo fica vulnerável a seus truques com sangue. Ações com essa habilidade gastam um selo e sua ação principal, sempre que usar essa habilidade o alvo deve realizar um salvaguarda de INT. 
-**Puxar:** Faça o alvo gastar sua ação de movimento para ir até você, isso pode desencadear ataques de oportunidade.
+**Marca:** Ataque um alvo gastando 2PP se acertar o alvo fica vulnerável a seus truques com sangue. Ações com essa habilidade gastam um selo e sua ação principal, sempre que usar essa habilidade o alvo deve realizar um salvaguarda de INT contra seu ataque. 
+**Puxar:** Faça o alvo gastar sua ação de movimento para ir até você
 **Controle:** Faça um alvo fazer ações básicas como soltar sua arma, segurar um objeto, puxar o pino de uma granada.
-**Alto Infligir:** Faça o alvo se dar um golpe em si mesmo, se o alvo passar no salvaguarda ele se inflige o dano mínimo possível.
+**Alto Infligir:** Faça o alvo se dar um golpe em si mesmo, se o alvo passar no salvaguarda ele se inflige o dano mínimo.
 
 **LV 14, Transporte Sanguíneo:** Gaste 3PP e sua ação completa para atravessar uma ferida de um alvo a 45m de distancia saindo dessa ferida. O alvo 8d8+16 de dano corte, o alvo deve fazer um teste de constituição se passar toma metade do dano e evita teletransporte
 
