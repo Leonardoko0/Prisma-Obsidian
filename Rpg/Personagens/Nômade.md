@@ -121,11 +121,12 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 
 # Pontos Ímpeto (π)
 ## Kira Blade: Corrida Vermelha
-A espada Kira mostra
+A espada Kira faz você sentir o vento e o sangue aos seus pés, é nesse momento que ninguém ouvirá seus passos.
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você pode realizar uma ação de correr durante uma cena furtiva sem gastar Sombra por tile movido.
 ## Jetstream: Conhecedor de Implantes
+"Olha só, apenas "
 - Custo: 1π
 - Alcance: Visão
 - Efeito: Você pode observar os implantes de qualquer um em uma sala e seu conhecimento geral em implantes te conta para o que eles servem
