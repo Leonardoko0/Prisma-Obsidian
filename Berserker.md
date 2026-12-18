@@ -140,4 +140,8 @@ Em um descanso utilizar drogas auxiliares pode fazer todos se sentirem mais conf
  - Custo: 1π
 - Alcance: Interlúdio
 - Efeito: Em uma cena de interlúdio, você pode usar sua habilidade uma vez para fazer todos regenerarem 2 dados de vida
-## Injetor Original: Saber Como Descontrol
+## Injetor Original: Saber Como Descontrolar
+Você já passou por isso tantas vezes que você e só você sabe como ajudar alguém quebrado.
+ - Custo: 1π
+- Alcance: Audivel
+- Efeito: Você fala com um alía d
