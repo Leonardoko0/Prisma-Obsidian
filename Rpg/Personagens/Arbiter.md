@@ -89,11 +89,11 @@ LongShot, utilizado em disparos concentrados de maior dano e impacto, tendo em c
 **LV 3, Braço de Engrenagem:** Escolha entre dois tipos de KnuckleBlaster quando chegar no LV 6 escolha entre dois braços de LongShot
 **KnuckleBlaster:** Inimigos atingidos em alcance adjacente não podem realizar Salvaguarda de Agilidade para evitar o dano.
 **PreciseBlaster:** O disparo deixa de ser em área e passa a ter alcance de 4,5 metros, podendo ultrapassar alvos na linha de tiro.
-**LongShot:** Aumente o alcance do disparo em 6 metros e adicione seu bônus de proficiência a um teste puro de Força relacionado ao disparo.
+**LongShot:** Aumente o alcance do disparo em 6 metros e adicione seu bônus de proficiência uma segunda vez ao disparo.
 **PressShot:** Perde a capacidade de disparo à longa distância. Em vez disso, você pode realizar uma rolagem para agarrar o alvo; se for bem-sucedido, dispara automaticamente a carga explosiva no alvo, sem necessidade de teste de Força adicional.
 
 Apenas dois braços podem permanecer ativos ao mesmo tempo.  
-Alternar entre eles custa 1 ponto de Estamina **ou** uma ação de movimento
+Alternar entre eles custa 1 ponto de Estamina ou uma ação de movimento
 
 **LV 9, Braço Gancho:** Escolha um dos dois modos de Gancho, que passa a estar embutido em todos os seus braços.
 Para utilizar gaste 1PP e sua ação de movimento
