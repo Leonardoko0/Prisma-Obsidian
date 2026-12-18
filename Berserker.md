@@ -134,6 +134,6 @@ Você tem um olho afiado quando o assunto é estimulantes e drogas.
 Se um aliado puder usar minhas costas para chegar em nossos objetivos, assim será.
  - Custo: 1π
 - Alcance: Auxiliar 
-- Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
+- Efeito: Ao auxiliar um aliado em um teste você pode utilizar es
 ## Química Irregular:
 ## Injetor Original:
