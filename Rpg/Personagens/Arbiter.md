@@ -102,7 +102,7 @@ Possui um alcance de 12m
 Puxo A: Faça um teste de Força (Atletismo) contra a Salvaguarda de Força do alvo. Se for bem-sucedido, você puxa o alvo até sua posição.
 Puxo B: Faça um teste de Agilidade (Acrobacia) contra a Salvaguarda de Agilidade do alvo. Se for bem-sucedido, você se puxa até a posição do alvo
 
-**LV 14, Conhecimento Multimembro:** Gaste 5 PP, sua ação Prismática **e** sua ação principal para ativar simultaneamente todos os seus braços especiais.
+**LV 14, Conhecimento Multimembro:** Gaste 5 PP, e sua ação principal para ativar simultaneamente todos os seus braços especiais.
 Além disso, sempre que você eliminar um alvo, pode usar o Gancho como ação livre.
 
 **LV 20, Sobrecarga Mecânica:** Escolha um de seus braços especiais. Ataques realizados com ele passam a ser executados duas vezes pelo custo adicional de 1 PP.
