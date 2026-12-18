@@ -135,5 +135,9 @@ Se um aliado puder usar minhas costas para chegar em nossos objetivos, assim ser
  - Custo: 1π
 - Alcance: Auxiliar 
 - Efeito: Ao auxiliar um aliado em um teste você pode utilizar essa habilidade para sofrer as consequências negativas de uma falha e fazer ele rodar com vantagem 
-## Química Irregular:
+## Química Irregular: Descanso Químico
+Em um descanso utilizar drogas auxiliares pode fazer todos se sentirem mais confortáveis com dor e sangue.
+ - Custo: 1π
+- Alcance: 9m
+- Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
 ## Injetor Original:
