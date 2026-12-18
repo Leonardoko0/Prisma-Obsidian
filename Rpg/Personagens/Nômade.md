@@ -121,6 +121,7 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 
 # Pontos Ímpeto (π)
 ## Kira Blade: Corrida Vermelha
+A espada Kira mostra
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você pode realizar uma ação de correr durante uma cena furtiva sem gastar Sombra por tile movido.
@@ -128,7 +129,10 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 - Custo: 1π
 - Alcance: Visão
 - Efeito: Você pode observar os implantes de qualquer um em uma sala e seu conhecimento geral em implantes te conta para o que eles servem
-## Sanguinaris
+## Sanguinaris: Sangue Fresco
+- Custo: 1π
+- Alcance: Corporal
+- Efeito: 
 ##
 
 
