@@ -148,5 +148,6 @@ Você corta o ar criando uma rachadura, desta rachadura um olho é criado e voc�
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você cria um olho voador que observa coisas por você. Esse olho pode se mover 12m por rodada 
-## Dementador Expansivo:
+## Dementador Expansivo: Brilho 
+Você corta o ar criando um brilho rosado e azul por uma grande dist
 
