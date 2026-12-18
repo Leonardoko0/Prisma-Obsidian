@@ -59,7 +59,7 @@ Gaste 2 PP, para atacar o alvo com a lâmina, ao atingir um dos seus 5 selos é 
 
 **LV 8, Guarda Alta:** Gaste 1PP para seu próximo ataque com a Kira ser um ataque amplo
 
-**LV 10, imparável:** Após ter 3 ou mais Selos fica imune a ataques de oportunidade. Gaste 1PP para evitar terreno difícil pela rodada
+**LV 10, imparável:** Após ter 3 ou mais Selos fica imune a tiles armadilha. Gaste 1PP para evitar terreno difícil pela rodada
 
 **LV 17, Kaze No Hebi:** Aumenta seu movimento em 1,5m a mais por cada Selo
 ## **Jetstream**
