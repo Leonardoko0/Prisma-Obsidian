@@ -104,7 +104,7 @@ Sua arma se transforma em um lançador de mísseis pesado. Seus disparos consome
 
 **LV 20, Fragmentação Absoluta:** Seus fragmentos passam a causar metade do dano total. Além disso, inimigos atingidos pelos fragmentos adjacentes espalham seus próprios fragmentos em todas as direções, causando um quarto do dano inicial.
 # Pontos Ímpeto (π)
-##
-##
-##
-##
+## TYPE-19 VULKA-MG:
+## Gravitino:
+## KaboomZooka:
+## Pedra-Lascada:

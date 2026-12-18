@@ -124,6 +124,6 @@ As mariposas criam um senso de comunidade aprimorado e se dividem em funções e
 **LV 20, A Rainha Está Morta:** Gaste sua ação padrão e 10pp -1 para cada Cera, para fazer todas suas abelhas explodirem causando dano á criaturas adjacentes a elas. O dano causado é igual a 4x V Nuvem, caso o alvo seja acertado mais de uma vez ele fica atordoado por 1 rodada.
 # Pontos Ímpeto (π)
 ## The HIVE Actuator:
-## Onthophagus Taurus Metalical
-## Casulo Sanguíneo
-## Colmeia Rainha
+## Onthophagus Taurus Metalical:
+## Casulo Sanguíneo:
+## Colmeia Rainha:
