@@ -162,7 +162,6 @@ Da usa carne um obstáculo aqueles que tentam seguir o sangue que corre em suas 
  - Custo: 1π
 - Alcance: 9m
 - Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
-
 ## Theourgia's Hand:
 
 
