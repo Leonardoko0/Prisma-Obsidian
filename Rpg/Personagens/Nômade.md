@@ -118,7 +118,6 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 **LV 20, Aiguille Sanguinaris:** Você recebe mais um grau de alcance na lâmina Kira, além disso escolha entre duas poses de combate
 **Quarte:** Nesse modo você recebe mais 3 dados do mesmo tipo da sua arma nas reações de aparar, além disso ganhe duas ações pós desarme
 **Octave:** Nesse modo você ganha mais um grau de alcance além do extra padrão, além disso não precisa utilizar "Deflexão" para utilizar lunge, recebe mais 6m de distancia de lunge e quando acertar gaste um PP para usar novamente como ação livre
-
 # Pontos Ímpeto (π)
 ## Kira Blade: Corrida Vermelha
 A espada Kira faz você sentir o vento e o sangue aos seus pés, é nesse momento que ninguém ouvirá seus passos.
