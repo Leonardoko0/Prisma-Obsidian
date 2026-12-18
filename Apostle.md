@@ -156,8 +156,8 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 ## Blood Caster
 
 # Pontos Ímpeto (π)
-## 
-## Seal of Reikala
-## Theourgia's Hand
+## Anátema:
+## Seal of Reikala:
+## Theourgia's Hand:
 
 
