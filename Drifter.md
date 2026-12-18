@@ -121,6 +121,6 @@ Voltar para um local passado pode dar muita nostalgia e abrir novas oportunidade
 Você puxa uma granada de fumaça e atira ela ao chão, todos se perguntam onde está o esquisito que jogou uma granada de fumaça em uma sala fechada.
 - Custo: 1π
 - Alcance: Você
-- Efeito: Em uma cena furtiva atire uma bomba de fumaça para aumentar sua Sombra.
+- Efeito: Em uma cena furtiva atire uma bomba de fumaça para aumentar sua Sombra. Você roda um teste de se esconder com
 ## ShardJumper:
 ## Reaper:

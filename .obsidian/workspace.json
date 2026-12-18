@@ -61,8 +61,7 @@
               "title": "Nômade"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -214,11 +213,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "c52a9d2714f446e0",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Rpg/Personagens/Nômade.md",
-    "Drifter.md",
     "Lista de Oq Fazer.md",
+    "Drifter.md",
+    "Rpg/Personagens/Nômade.md",
     "Sovereign.md",
     "Apostle.md",
     "Habilidades Fora de Combate.md",
