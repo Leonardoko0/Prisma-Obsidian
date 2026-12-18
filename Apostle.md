@@ -161,7 +161,7 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 Você alimenta uma pobre alma com seu sangue pútrido e sombrio na esperança que ela conte algo a ti
  - Custo: 1π
 - Alcance: Toque 
-- Efeito: Em uma cena de investigação que possua um cadáver, reviva o cadáver para então fazer uma pergunta que vai respondida de forma inigmática 
+- Efeito: Em uma cena de investigação que possua um cadáver, reviva o cadáver para então fazer uma pergunta que vai respondida de forma enigmática 
 ## Theourgia's Hand: Criação
 Da sua carne um obstáculo para aqueles que tentam seguir o sangue que corre em suas veias.
  - Custo: 1π
