@@ -112,6 +112,6 @@ Guerreiros que abandonaram a versatilidade do Drifter para dominar completamente
 
 **LV 20, Carnificina:** Você libera todo o seu PP (Mínimo 5) e fica incapaz de recupera-lo, para entrar em estado de Carnificina. Nesse modo você não pode mais utilizar a Âncora porém você recebe o dobro do seu movimento e nos próximos 3 turnos você ataca com a sua lâmina e todos os ataques são considerados ataques de pinça (16/2x). Quando esse modo acabar, você fica incapaz de utilizar as habilidades de Drifter até um descanso curto,. 
 # Pontos Ímpeto (π)
-##
+## M.B Type Dread
 ##
 ##
