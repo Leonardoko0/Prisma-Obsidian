@@ -126,11 +126,12 @@ A espada Kira faz você sentir o vento e o sangue aos seus pés, é nesse moment
 - Alcance: Você
 - Efeito: Você pode realizar uma ação de correr durante uma cena furtiva sem gastar Sombra por tile movido.
 ## Jetstream: Conhecedor de Implantes
-"Olha só, apenas "
+"Olha só, apenas mais um implante sujo como todos os outros nesse universo"
 - Custo: 1π
 - Alcance: Visão
 - Efeito: Você pode observar os implantes de qualquer um em uma sala e seu conhecimento geral em implantes te conta para o que eles servem
 ## Sanguinaris: Sangue Fresco
+Você sente o cheiro do seu sangue a metros de distânciae 
 - Custo: 1π
 - Alcance: Corporal
 - Efeito: 
