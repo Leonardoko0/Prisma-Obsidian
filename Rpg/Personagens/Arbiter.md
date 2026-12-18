@@ -131,8 +131,9 @@ Atirar com alguma coisa explosiva com você em cima normalmente não te joga par
 - Alcance: Corporal
 - Efeito: Você utiliza o Impulse Shot e pode se mover 6m quase instantaneamente para qualquer um dos lados 
 ## Argos: Voz da Razão
+Sussurrando na sua mente uma voz metálica e inconfundível 
 - Custo: 1π
 - Alcance: Na sua cabeça
-- Efeito: Você pode perguntar cois
+- Efeito: Você pode perguntar coisas para o Argos e ele *Vai* te responder.
 ## Mão Extra
 ## Aparelho Sônico
