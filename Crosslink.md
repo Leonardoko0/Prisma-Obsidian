@@ -176,4 +176,4 @@ Você recebe uma ação de movimento adicional por rodada, que pode ser utilizad
 ## Cross-Wire Spool C3-7:
 ## Jaeger:
 ## Weaver:
-##
+## Warland:
