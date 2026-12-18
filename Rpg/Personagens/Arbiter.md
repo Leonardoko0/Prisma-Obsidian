@@ -52,9 +52,9 @@ Gaste 2 PP para dar um disparo de alcance corporal em uma área ampla a frente(t
 
 **LV 2, Impulse Shot:** Uma vez na sua rodada, Gaste 1 PP para se mover 6 metros para qualquer direção.
 
-**LV 6, Long Shot:** Como ação completa, Gaste 3 PP  na carga explosiva causando um tipo de efeito lança mísseis, Faça um teste de ataque com proficiência de DT 15
+**LV 6, Long Shot:** Como ação completa, Gaste 3 PP para socar a carga explosiva causando um efeito lança mísseis, Faça um teste de ataque com proficiência de DT 15
 Sucesso: atire a carga por 9m
-Falha: O personagem sofre 1d6+3 de dano para cada 3 pontos que falhar no teste
+Falha: O personagem sofre 1d4+2 de dano para cada 5 pontos que falhar no teste
 
 **LV 10, Especialista em Explosões:** Quando receber dano explosivo pode gastar 1 PP para rodar um salva guarda de agilidade contra o ataque, no sucesso negue metade do dano
 
