@@ -139,7 +139,7 @@ ele voa pelo ar enlouquecendo e dilacerando aqueles que ousarem se colocar a fre
 **LV 20,** 
 # Pontos Ímpeto (π)
 ## Faca Cytherean: Olho Etério
-Você corta o ar 
+Você corta o ar criando diversos brilhos
 ## Invólucro Etério:
 ## Dementador Expansivo:
 
