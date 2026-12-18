@@ -116,7 +116,7 @@ Guerreiros que abandonaram a versatilidade do Drifter para dominar completamente
 Voltar para um local passado pode dar muita nostalgia e abrir novas oportunidades.
 - Custo: 1π
 - Alcance: Toque
-- Efeito: Em uma cena de Furtividade ou uma cena comum você pode 
+- Efeito: Em uma cena de Furtividade ou uma cena comum você pode demarcar uma área ou posição para 
 ## Stalker:
 ## ShardJumper:
 ## Reaper:
