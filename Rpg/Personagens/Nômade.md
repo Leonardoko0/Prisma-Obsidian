@@ -78,7 +78,7 @@ A arte do "Setsu Jen Ken" (caminho da espada assassina) Que não pode ser ensina
 **Dash And Bash:** Pode gastar 1PP para junto da investida tentar derrubar o alvo
 **Pulo Duplo:** Gaste uma carga para pular um segunda vez no ar com o dobro da força de um pulo comum
 
-**LV 20, Let's Dance:** 1 vez por descanso longo: Desbloqueie seu potencial máximo em combate, Você ganha 10 Cargas, e ganha uma vida temporária de 15d12/100, atacar com a Kira não consome PP
+**LV 20, Let's Dance:** 1 vez por descanso longo gaste sua ação principal: Desbloqueie seu potencial máximo em combate, Você ganha 10 Cargas, e ganha uma vida temporária de 15d12/100, atacar com a Kira não consome PP
 Você perde 10 de vida temporária a cada rodada e após sua vida extra acabar faça um Salvaguarda de Constituição DT 30 se falhar fique inconsciente  
 ## **Sanguinaris**
 Utilize o Erebus carnal em suas habilidades desenvolvendo formas de vampirismo seja utilizando o sangue de seus inimigos ou o seu próprio
