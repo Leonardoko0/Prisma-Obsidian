@@ -156,7 +156,8 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 ## Blood Caster
 
 # Pontos Ímpeto (π)
-## Anátema:
+## Anátema: Verdade Falsa
+A mentira na boca de aqueles que poderiam falar a verdade pode ser sentida no fundo da sua alma e só você pode 
 ## Seal of Reikala:
 ## Theourgia's Hand:
 
