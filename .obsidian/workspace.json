@@ -75,8 +75,7 @@
               "title": "Drifter"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,12 +227,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "2471aee0dba9e90f",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Sovereign.md",
-    "Drifter.md",
     "Lista de Oq Fazer.md",
+    "Sovereign.md",
     "Apostle.md",
+    "Drifter.md",
     "Habilidades Fora de Combate.md",
     "Lucky 44.md",
     "Rpg/Personagens/Arbiter.md",
