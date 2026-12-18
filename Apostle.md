@@ -158,7 +158,7 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 # Pontos Ímpeto (π)
 ## Anátema: Verdade Falsa
 ## Seal of Reikala: Criação
-Da usa carne um obstáculo aqueles que tentam seguir o sangue que corre em suas veias.
+Da sua carne um obstáculo aqueles que tentam seguir o sangue que corre em suas veias.
  - Custo: 1π
 - Alcance: 9m
 - Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
