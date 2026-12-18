@@ -127,4 +127,5 @@ Se teletransportar para algum lugar um pouco distante enquanto todos olham para 
 - Custo: 1π
 - Alcance: 12m/8 tiles
 - Efeito: Em uma cena de Furtividade ou uma cena comum você pode demarcar uma área ou posição em que você esteja olhando para se teletransportar.
-## Reaper:
+## Reaper: Lâmina de Escalada
+Você até que consegue 
