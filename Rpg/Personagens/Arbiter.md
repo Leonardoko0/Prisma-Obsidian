@@ -111,10 +111,9 @@ Você recebe 2 usos por ativação, o alcance é dobrado e Ganhe vantagem contra
 ## **Aparelho Sônico**
 Seu equipamento torna-se um implante sonoro de alta potência, capaz de disparar ondas destrutivas que reverberam dentro do corpo do inimigo, causando dano interno devastador.
 
-**LV 3, BUM Sônico:** Seu dano base deixa de ser explosivo e passa a ser Trovejante.
-ao utilizar Impulse Shot inimigos adjacentes a você recebem 1d6+3 dano Trovejante
-Ao desbloquear Long Shot no LV 6
-seu tiro empurra alvos 4,5 metros e os deixa Ensurdecidos.
+**LV 3, BUM Sônico:** Seu dano base deixa de ser explosivo e passa a ser Trovejante. Ao utilizar Impulse Shot inimigos adjacentes a você recebem 1d6+3 dano Trovejante
+
+Ao desbloquear Long Shot no LV 6: seu tiro empurra alvos 4,5 metros e os deixa Ensurdecidos.
 (Salvaguarda de agilidade) Anula empurrão e efeito
 
 **LV 9, E.C.O:** Seus ataques passam a reverberar mesmo quando não atingem completamente o alvo.
