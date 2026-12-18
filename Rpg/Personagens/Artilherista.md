@@ -121,4 +121,4 @@ Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma cois
 Uma moeda reluzente de tão limpa pode fazer muitas coisa. Seja essa coisa olhar para trás, usar como um espelho ou até mesmo como uma lupa para fazer fogo.
 - Custo: 1π
 - Alcance: Vária
-- Efeito: Você possui essa Moeda Prateada que permite vc realizar diversas ações com vantagens gastando 1π. Alguns exemplos são: 
+- Efeito: Você possui essa Moeda Prateada que permite vc realizar diversas ações com vantagens ou re-rolar um teste gastando 1π. Alguns exemplos são: Percepção (Usar a) 
