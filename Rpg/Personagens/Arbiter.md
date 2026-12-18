@@ -126,7 +126,10 @@ Ataques comuns com o KnuckleBlaster também aplicam Ensurdecido, (Salvaguarda de
 Impulse Shot causa ensurdecendo em inimigos adjacentes e pode desencadear E.C.O
 # Pontos Ímpeto (π)
 ## KnuckleBlaster: Impulse Shot
-Atirar com alguma coisa explosiva com você em cima normalmente não te joga para o alto mas por sorte não é assim que o 
+Atirar com alguma coisa explosiva com você em cima normalmente não te joga para o alto mas por sorte não é assim que o KnuckleBlaster funciona.
+- Custo: 1π
+- Alcance: Corporal
+- Efeito: Você utiliza o Impulse Shot e pode se mover 6m quase instantâneamente para qualquer um dos lafo
 
 ## Argos:
 ## Mão Extra
