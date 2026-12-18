@@ -135,6 +135,7 @@ Você sente o cheiro do seu próprio sangue a metros de distância e porque não
 - Custo: 1π
 - Alcance: Corporal
 - Efeito: Passe uma gota de sangue em um alvo e sinta o seu cheiro de longe. Você sabe a localização dele enquanto ele permanecer em uma distância de 30m
-## Duelista: 
+## Duelista: Batalha de Classe
+Sua luta te mostrou como se portar, andar ou simplesmente agir com a alta sociedade. Se tonr
 
 

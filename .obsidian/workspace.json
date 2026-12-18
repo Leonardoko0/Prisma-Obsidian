@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -256,10 +256,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "5ca6c613141b21bf",
+  "active": "fa9801cd15f7dcd2",
   "lastOpenFiles": [
-    "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Artilherista.md",
+    "Rpg/Personagens/Nômade.md",
     "Habilidades Fora de Combate.md",
     "Lista de Oq Fazer.md",
     "Lucky 44.md",
