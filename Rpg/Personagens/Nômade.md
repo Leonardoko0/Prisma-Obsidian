@@ -127,6 +127,8 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 ## Jetstream: Conhecedor de Implantes
 - Custo: 1π
 - Alcance: Visão
-- Efeito: Você pode observar os implantes de qualquer um em uma sla 
+- Efeito: Você pode observar os implantes de qualquer um em uma sala e seu conhecimento geral em implantes te conta para o que eles servem
+## Sanguinaris
+##
 
 
