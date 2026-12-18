@@ -134,6 +134,6 @@ Você tem um olho afiado quando o assunto é estimulantes e drogas.
 Se um aliado puder usar minhas costas para chegar em nossos objetivos, assim será.
  - Custo: 1π
 - Alcance: Auxiliar 
-- Efeito: Ao auxiliar um aliado em um teste você pode utilizar es
+- Efeito: Ao auxiliar um aliado em um teste você pode utilizar essa habilidade para sofrer as consequências negativas de uma falha e fazer ele rodar com vantagem 
 ## Química Irregular:
 ## Injetor Original:
