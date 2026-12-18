@@ -118,6 +118,6 @@ Voltar para um local passado pode dar muita nostalgia e abrir novas oportunidade
 - Alcance: Toque
 - Efeito: Em uma cena de Furtividade ou uma cena comum você pode demarcar uma área ou posição para voltar. Você não pode estar extremamente distante ou em perigo para utilizar essa habilidade
 ## Stalker: Bomba de Fumaça
-Você puxa uma granada de fu
+Você puxa uma granada de fumaça e atira ela ao chão, todos se perguntam onde está o esquisito 
 ## ShardJumper:
 ## Reaper:
