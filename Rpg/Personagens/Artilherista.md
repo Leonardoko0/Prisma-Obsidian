@@ -121,4 +121,5 @@ Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma cois
 Uma moeda reluzente de tão limpa pode fazer muitas coisa. Seja essa coisa olhar para trás, usar como um espelho ou até mesmo como uma lupa para fazer fogo.
 - Custo: 1π
 - Alcance: Vária
-- Efeito: Uma moeda reluzente de tão limpa. Pode ser utilizada como pequeno espelho, lupa, ou para improvisar algumas soluções criativas. O jogador pode sugerir outras aplicações, sujeitas à aprovação do mestre.
+- Efeito: Uma moeda reluzente de tão limpa. Pode ser utilizada como pequeno espelho, lupa, ou para improvisar algumas soluções criativas. O jogador pode sugerir outras aplicações, sujeitas à aprovação do mestre. Ao usar a moeda o jogador recebe uma vantagem naquilo que estiver fazendo
+##
