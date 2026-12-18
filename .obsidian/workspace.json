@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -256,12 +256,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "fa9801cd15f7dcd2",
+  "active": "5ca6c613141b21bf",
   "lastOpenFiles": [
+    "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Artilherista.md",
     "Habilidades Fora de Combate.md",
     "Lista de Oq Fazer.md",
-    "Rpg/Personagens/Nômade.md",
     "Lucky 44.md",
     "Crosslink.md",
     "Cenas Investigativas (Fazer Cartas).md",
