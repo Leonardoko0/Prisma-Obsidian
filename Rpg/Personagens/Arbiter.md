@@ -144,4 +144,4 @@ Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habi
 Quem diria que usar o KnuckleBlaster como uma literal caixa de som seria tão funcional
 - Custo: 1π
 - Alcance: Todos em uma área/sala 
-- Efeito: 
+- Efeito: Use KnuckleBlaster como um autofalante ou uma literal caixa de som com música.
