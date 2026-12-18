@@ -155,4 +155,8 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 | 6d12 Erebus | Corporal |  2x/19  | Acuidade, Theourgia's |
 ## Blood Caster
 
+# Pontos Ímpeto (π)
+##
+##
+
 
