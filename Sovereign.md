@@ -142,7 +142,7 @@ ele voa pelo ar enlouquecendo e dilacerando aqueles que ousarem se colocar a fre
 Você corta o ar criando diversos brilhos que seguem para pontos que talvez você não tenha visto de primeira.
 - Custo: 1π
 - Alcance: Área de Investigação
-- Efeito:
+- Efeito: Você pode rodar uma 
 ## Invólucro Etério:
 ## Dementador Expansivo:
 
