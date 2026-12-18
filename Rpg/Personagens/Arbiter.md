@@ -129,8 +129,10 @@ Impulse Shot causa ensurdecendo em inimigos adjacentes e pode desencadear E.C.O
 Atirar com alguma coisa explosiva com você em cima normalmente não te joga para o alto mas por sorte não é assim que o KnuckleBlaster funciona.
 - Custo: 1π
 - Alcance: Corporal
-- Efeito: Você utiliza o Impulse Shot e pode se mover 6m quase instantâneamente para qualquer um dos lafo
-
-## Argos:
+- Efeito: Você utiliza o Impulse Shot e pode se mover 6m quase instantaneamente para qualquer um dos lados 
+## Argos: Voz da Razão
+- Custo: 1π
+- Alcance: Na sua cabeça
+- Efeito: Você pode perguntar cois
 ## Mão Extra
 ## Aparelho Sônico
