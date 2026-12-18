@@ -141,4 +141,7 @@ Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habi
 - Alcance: Corporal
 - Efeito: Você pode realizar uma ação extra de interação ou receber vantagem em um teste de Destreza Manual
 ## Aparelho Sônico
-Quem diria que 
+Quem diria que usar o KnuckleBlaster como uma literal caixa de som seria tão funcional
+- Custo: 1π
+- Alcance: Na sua cabeça
+- Efeito: Você pode perguntar coisas para o Argos e ele *Vai* te responder.
