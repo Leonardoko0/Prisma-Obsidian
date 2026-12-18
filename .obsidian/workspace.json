@@ -62,34 +62,6 @@
             }
           },
           {
-            "id": "fa9801cd15f7dcd2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Nômade.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Nômade"
-            }
-          },
-          {
-            "id": "8665764b59ae5ef3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Arbiter.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Arbiter"
-            }
-          },
-          {
             "id": "868699386dd9b381",
             "type": "leaf",
             "state": {
@@ -103,8 +75,7 @@
               "title": "Sovereign"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,7 +227,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "8665764b59ae5ef3",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
     "Sovereign.md",
     "Rpg/Personagens/Arbiter.md",
