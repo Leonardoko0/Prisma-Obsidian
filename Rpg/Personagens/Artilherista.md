@@ -118,4 +118,4 @@ Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma cois
 - Alcance: Em uma sala
 - Efeito: Você encontra um personagem que é alinhado a conversar com seu personagem e mais ninguém. Ele pode ser usado para achar uma informação específica ou até mesmo um Elo para sua investigação.
 ## Coin Flipper: Moeda Prateada
-
+Uma moeda reluzente de tão limpa pode fazer muitas coisa. Seja essa coisa olhar para trás, usar como um espelho ou até mesmo 
