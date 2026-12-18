@@ -130,6 +130,10 @@ Você tem um olho afiado quando o assunto é estimulantes e drogas.
  - Custo: 1π
 - Alcance: Sala
 - Efeito: Você pode observar todos em uma sala e descobrir exatamente quem possui drogas ou está sobre o efeito de uma
-## Juggernaut:
+## Juggernaut: Fronteira Auxiliar
+Se um aliado puder usar minhas costas para chegar em nossos objetivos, assim será.
+ - Custo: 1π
+- Alcance: 
+- Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
 ## Química Irregular:
 ## Injetor Original:
