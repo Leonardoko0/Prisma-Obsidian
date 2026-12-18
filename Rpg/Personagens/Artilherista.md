@@ -118,7 +118,10 @@ Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma cois
 - Alcance: Em uma sala
 - Efeito: Você encontra um personagem que é alinhado a conversar com seu personagem e mais ninguém. Ele pode ser usado para achar uma informação específica ou até mesmo um Elo para sua investigação.
 ## RailVolver
-Aquecer o núcleo da sua pistola propositalmente não é recomendável mas mesmo assim é extremamente util
+Aquecer o núcleo da sua pistola propositalmente não é recomendável mas mesmo assim é extremamente util.
+- Custo: 1π
+- Alcance: Corporal
+- Efeito: Você esquenta a Magnum até um ponto que ela começa a aque
 
 ## Coin Flipper: Moeda Prateada
 Uma moeda reluzente de tão limpa pode fazer muitas coisa. Seja essa coisa olhar para trás, usar como um espelho ou até mesmo como uma lupa para fazer fogo
