@@ -157,7 +157,9 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 
 # Pontos Ímpeto (π)
 ## Anátema: Verdade Falsa
-## Seal of Reikala:
+## Seal of Reikala: Criação
+Da usa carne um obstáculo aqueles que tentam seguir o sangue que corre em suas veias.
+
 ## Theourgia's Hand:
 
 
