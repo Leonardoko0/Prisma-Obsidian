@@ -123,5 +123,6 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 ## Kira Blade: Corrida Vermelha
 - Custo: 1π
 - Alcance: Você
-- Efeito: Você pode realizar uma ação de correr durante uma cena furtiva sem gastar Sombra.
+- Efeito: Você pode realizar uma ação de correr durante uma cena furtiva sem gastar Sombra por tile movido.
+## Jetstream: Matador de Mecha
 
