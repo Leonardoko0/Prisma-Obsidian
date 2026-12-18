@@ -121,7 +121,7 @@ Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma cois
 Aquecer o núcleo da sua pistola propositalmente não é recomendável mas mesmo assim é extremamente util.
 - Custo: 1π
 - Alcance: Corporal
-- Efeito: Você esquenta a Magnum até um ponto que ela começa a esquentar, queimar e derreter. Você pode utilizar essa habilidade para derreter uma fechadura ou até esquentar um espetinho(Se).
+- Efeito: Você esquenta a Magnum até um ponto que ela começa a esquentar, queimar e derreter. Você pode utilizar essa habilidade para derreter uma fechadura ou até esquentar um espetinho.
 
 ## Coin Flipper: Moeda Prateada
 Uma moeda reluzente de tão limpa pode fazer muitas coisa. Seja essa coisa olhar para trás, usar como um espelho ou até mesmo como uma lupa para fazer fogo
