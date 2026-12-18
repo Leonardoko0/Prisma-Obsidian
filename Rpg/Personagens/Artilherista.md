@@ -113,4 +113,4 @@ Puxe um alvo e coloque a Magnum, Uma pistola gigante que parece que explodiria u
 - Alcance: Corporal
 - Efeito: Você recebe um dado extra em intimidação e deixa um alvo em pânico para responder suas perguntas
 ## Draw: Palha na Boca
-
+Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma coisa todos else
