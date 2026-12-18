@@ -109,7 +109,7 @@ Aparar com sucesso preenche um selo
 
 **LV 9, Allez:** Aprenda a defletir projeteis e utiliza-los contra seus inimigos
 **Deflexão:** Gaste 1PP e sua reação, rode como se fosse um aparar, se passar, deflita o projetil atirando-o de volta ao atacante, causando a mesma quantidade de dano do ataque
-**Lunge:** Após utilizar "Deflexão" Gaste 1PP para avançar 9m na direção do atacante e caso acerte rode um ataque contra o alvo, esse movimento não desencadeia ataque de oportunidade
+**Lunge:** Após utilizar "Deflexão" Gaste 1PP para avançar 9m na direção do atacante e caso acerte rode um ataque contra o alvo
 
 **LV 14, Touché:** Após realizar uma reação de aparar pode gastar 1PP para realizar uma ação de desarmar contra o alvo como ação livre.
 Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
