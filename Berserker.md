@@ -125,7 +125,11 @@ Você utiliza um injetor Berserker antiquado com mais capacidades de ataques por
 - Seu Movimento aumenta em 12 m.
 Além disso, sempre que realizar um ataque contra um alvo indesejado, você pode realizar uma salvaguarda de Lucidez (DT 20). Caso seja um sucesso, você consegue resistir e não ataca o alvo.
 # Pontos Ímpeto (π)
-## Calamity Serum:
+## Calamity Serum: Olho de Viciado
+Você tem um olho afiado quando o assunto é estimulantes e drogas. 
+ - Custo: 1π
+- Alcance: 9m
+- Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
 ## Juggernaut:
 ## Química Irregular:
 ## Injetor Original:
