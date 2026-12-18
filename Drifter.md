@@ -122,6 +122,6 @@ Você puxa uma granada de fumaça e atira ela ao chão, todos se perguntam onde 
 - Custo: 1π
 - Alcance: Você
 - Efeito: Em uma cena furtiva atire uma bomba de fumaça para aumentar sua Sombra. Você roda um teste de Esconder com esconderijo Incrível como uma ação livre
-## ShardJumper: Anchor RSB
-
+## ShardJumper: Âncora inversa
+Se teletransportar para algum lugar um pouco distante enquanto todos olham para você pode gerar 
 ## Reaper:
