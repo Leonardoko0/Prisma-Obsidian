@@ -134,7 +134,7 @@ A espada Kira faz você sentir o vento e o sangue aos seus pés, é nesse moment
 Você sente o cheiro do seu sangue a metros de distância e porque não utilizar disso de forma criativa
 - Custo: 1π
 - Alcance: Corporal
-- Efeito: Passe uma gota de sangue em um alvo e sinta o seu cheiro de longe. Você sabe a lo
+- Efeito: Passe uma gota de sangue em um alvo e sinta o seu cheiro de longe. Você sabe a localização dele enquanto ele permanecer em uma distância de 
 ##
 
 
