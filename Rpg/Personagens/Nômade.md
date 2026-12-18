@@ -139,6 +139,6 @@ Você sente o cheiro do seu próprio sangue a metros de distância e porque não
 Sua luta te mostrou como se portar, andar ou simplesmente agir com a alta sociedade. Se torne Treinado em Etiqueta Social.
 - Custo: 1π
 - Alcance: Em uma sala
-- Efeito: Faça uma entrada triunfal e silenciosa em uma sala. Todos coincidentemente ficam em silêncio e seus passos leves 
+- Efeito: Faça uma entrada triunfal e silenciosa em uma sala. Todos coincidentemente ficam em silêncio e seus passos leves ecoam até mesmo  
 
 
