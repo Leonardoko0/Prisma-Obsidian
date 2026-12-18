@@ -139,5 +139,6 @@ Sussurrando na sua mente uma voz metálica e inconfundível que sabe de muitas c
 Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habilidade de fazer coisas muito sutis com ela.
 - Custo: 1π
 - Alcance: Corporal
-- Efeito: 
+- Efeito: Você pode realizar uma ação extra de interação ou receber vantagem em um teste de Destreza Manual
 ## Aparelho Sônico
+Quem diria que 
