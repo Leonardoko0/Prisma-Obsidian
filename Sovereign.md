@@ -144,6 +144,9 @@ Você corta o ar criando diversos brilhos que seguem para pontos que talvez voc�
 - Alcance: Área de Investigação
 - Efeito: Você pode rodar uma teste de investigação uma segunda vez e também aumenta o seu teste em +5
 ## Invólucro Etério: Olho Etério
-Você corta o ar criando uma rachadura.
+Você corta o ar criando uma rachadura, desta rachadura um olho é criado e você começa a poder ver utilizando ele.
+- Custo: 1π
+- Alcance: Você
+- Efeito: 
 ## Dementador Expansivo:
 
