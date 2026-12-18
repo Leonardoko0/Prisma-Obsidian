@@ -120,3 +120,4 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 **Octave:** Nesse modo você ganha mais um grau de alcance além do extra padrão, além disso não precisa utilizar "Deflexão" para utilizar lunge, recebe mais 6m de distancia de lunge e quando acertar gaste um PP para usar novamente como ação livre
 
 # Pontos Ímpeto (π)
+## Kira Blade: Corrida Vermelha
