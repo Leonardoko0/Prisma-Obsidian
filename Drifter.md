@@ -128,4 +128,7 @@ Se teletransportar para algum lugar um pouco distante enquanto todos olham para 
 - Alcance: 12m/8 tiles
 - Efeito: Em uma cena de Furtividade ou uma cena comum você pode demarcar uma área ou posição em que você esteja olhando para se teletransportar.
 ## Reaper: Lâmina de Escalada
-Você até que consegue encontrar um uso não letal para duas lâminas extremamente 
+Você até que consegue encontrar um uso não letal para duas lâminas extremamente Badass
+ - Custo: 1π
+- Alcance: 12m/8 tiles
+- Efeito: Em uma cena de Furtividade ou uma cena comum você pode demarcar uma área ou posição em que você esteja olhando para se teletransportar.
