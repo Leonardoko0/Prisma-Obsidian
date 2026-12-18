@@ -135,12 +135,12 @@ Sussurrando na sua mente uma voz metálica e inconfundível que sabe de muitas c
 - Custo: 1π
 - Alcance: Na sua cabeça
 - Efeito: Você pode perguntar coisas para o Argos e ele *Vai* te responder.
-## Mão Extra
+## Mão Extra: Mãozinha
 Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habilidade de fazer coisas muito sutis com ela.
 - Custo: 1π
 - Alcance: Corporal
 - Efeito: Você pode realizar uma ação extra de interação ou receber vantagem em um teste de Destreza Manual
-## Aparelho Sônico
+## Aparelho Sônico: Som...Som...Testando
 Quem diria que usar o KnuckleBlaster como uma literal caixa de som seria tão funcional
 - Custo: 1π
 - Alcance: Todos em uma área/sala 
