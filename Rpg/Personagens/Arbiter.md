@@ -143,5 +143,5 @@ Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habi
 ## Aparelho Sônico
 Quem diria que usar o KnuckleBlaster como uma literal caixa de som seria tão funcional
 - Custo: 1π
-- Alcance: Na sua cabeça
+- Alcance: Todos em uma área/sala 
 - Efeito: Você pode perguntar coisas para o Argos e ele *Vai* te responder.
