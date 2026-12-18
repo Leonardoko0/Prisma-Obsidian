@@ -108,4 +108,4 @@ Enquanto houver moedas no ar, seus ataques que as utilizam como ponto de ricoche
 # Pontos Ímpeto (π)
 
 ## M.A.G.N.U.M Impusca Vana: Na Cabeça
-Puxe um alvo e coloque a Magnum, Uma pistola 
+Puxe um alvo e coloque a Magnum, Uma pistola gigante 
