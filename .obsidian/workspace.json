@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -256,15 +256,15 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "8665764b59ae5ef3",
+  "active": "5ca6c613141b21bf",
   "lastOpenFiles": [
-    "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Arbiter.md",
+    "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Artilherista.md",
-    "Crosslink.md",
     "Habilidades Fora de Combate.md",
-    "Lista de Oq Fazer.md",
     "Lucky 44.md",
+    "Lista de Oq Fazer.md",
+    "Crosslink.md",
     "Cenas Investigativas (Fazer Cartas).md",
     "Pasted image 20261217214220.png",
     "Apostle.md",
