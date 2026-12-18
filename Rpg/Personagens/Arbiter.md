@@ -120,7 +120,7 @@ Ao desbloquear Long Shot no LV 6: seu tiro empurra alvos 4,5 metros e os deixa E
 Gaste 1 PP para causar metade do dano trovejante original, mesmo que o ataque não tenha sido bem-sucedido.
 Ataques comuns com o KnuckleBlaster também aplicam Ensurdecido, (Salvaguarda de agilidade) Anula efeito
 
-**LV 14, Hemorragia Timpânica:** Aplicar o efeito Ensurdecido em um alvo já Ensurdecido causa 4d6 de dano extra Trovejante e +2d6 em sua rodada, após isso encerra efeito e fica imune até o final do combate a condição
+**LV 14, Hemorragia Timpânica:** Aplicar o efeito Ensurdecido em um alvo já Ensurdecido causa 4d6 de dano extra Trovejante e +2d6 na rodada do alvo, após isso encerra efeito e fica imune até o final do combate a condição
 
 **LV 20, Amplificação MetaSonora:** Ataques ficam "ecoando" no mesmo lugar por uma rodada, qualquer alvo que termine seu turno nessa posição recebe o dano do ataque novamente e fica Ensurdecido/Desencadeia E.C.O
 Impulse Shot causa ensurdecendo em inimigos adjacentes e pode desencadear E.C.O
