@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -256,10 +256,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "5ca6c613141b21bf",
+  "active": "8665764b59ae5ef3",
   "lastOpenFiles": [
-    "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Nômade.md",
+    "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
     "Habilidades Fora de Combate.md",
     "Lucky 44.md",

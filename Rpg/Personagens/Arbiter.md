@@ -125,7 +125,8 @@ Ataques comuns com o KnuckleBlaster também aplicam Ensurdecido, (Salvaguarda de
 **LV 20, Amplificação MetaSonora:** Ataques ficam "ecoando" no mesmo lugar por uma rodada, qualquer alvo que termine seu turno nessa posição recebe o dano do ataque novamente e fica Ensurdecido/Desencadeia Hemorragia Timpânica
 Impulse Shot causa ensurdecendo em inimigos adjacentes e pode desencadear E.C.O
 # Pontos Ímpeto (π)
-## KnuckleBlaster: 
+## KnuckleBlaster: Impulse Shot
+
 ## Argos:
 ## Mão Extra
 ## Aparelho Sônico
