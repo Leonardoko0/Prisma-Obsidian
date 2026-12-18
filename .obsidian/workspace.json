@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -256,8 +256,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "868699386dd9b381",
+  "active": "8665764b59ae5ef3",
   "lastOpenFiles": [
+    "Sovereign.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Artilherista.md",
