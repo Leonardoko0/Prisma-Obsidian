@@ -108,6 +108,7 @@ Enquanto houver moedas no ar, seus ataques que as utilizam como ponto de ricoche
 # Pontos Ímpeto (π)
 
 ## M.A.G.N.U.M Impusca Vana: Na Cabeça
-Puxe um alvo e coloque a Magnum, Uma pistola gigante que parece que explodiria um corpo inteiro com um tiro, contra a cabeça deste .
+Puxe um alvo e coloque a Magnum, Uma pistola gigante que parece que explodiria um corpo inteiro com um tiro, contra a cabeça deste alvo e então faça uma sugestão.
 - Custo: 1π
 - Alcance: Corporal
+- Efeito: Vo
