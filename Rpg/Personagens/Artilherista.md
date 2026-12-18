@@ -111,4 +111,5 @@ Enquanto houver moedas no ar, seus ataques que as utilizam como ponto de ricoche
 Puxe um alvo e coloque a Magnum, Uma pistola gigante que parece que explodiria um corpo inteiro com um tiro, contra a cabeça deste alvo e então faça uma sugestão.
 - Custo: 1π
 - Alcance: Corporal
-- Efeito: Vo
+- Efeito: Você recebe um dado extra em intimidação e deixa um alvo em pânico para responder suas perguntas
+
