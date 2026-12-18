@@ -76,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -228,12 +228,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "d1695ba7ffffa4de",
+  "active": "af8666df763c9a32",
   "lastOpenFiles": [
+    "Drifter.md",
     "Cenas Investigativas (Fazer Cartas).md",
     "Lista de Oq Fazer.md",
     "Sovereign.md",
-    "Drifter.md",
     "Cenas Furtivas (Fazer Cartas).md",
     "Rpg/Personagens/Nômade.md",
     "Apostle.md",
