@@ -105,6 +105,6 @@ Enquanto houver moedas no ar, seus ataques que as utilizam como ponto de ricoche
 **LV 14, Senso Tridimensional:** Gastando 2 PP e ação Prismática, escolha até 3 alvos entre duas  moedas (3 metros de distancia) dispare um tiro que vai ricochetear e atacar os alvos quebrando ambas moedas porém recebendo as vantagens de cada uma
 
 **LV** **20**, **Gold Coin:** Suas moedas se tornam obras-primas de ricochete. Agora, elas não quebram mais ao serem atingidas e duram duas rodadas adicionais. **Moeda Pena:** agora os efeitos aleatórios são dobrados
-# Ímpeto (PÍ)
+# Pontos Ímpeto (π)
 
-## M.A.G.N.U.M Impusca Vana: Na Cabeça 
+## M.A.G.N.U.M Impusca Vana: Na Cabeça
