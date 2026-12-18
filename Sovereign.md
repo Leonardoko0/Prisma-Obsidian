@@ -147,6 +147,6 @@ Você corta o ar criando diversos brilhos que seguem para pontos que talvez voc�
 Você corta o ar criando uma rachadura, desta rachadura um olho é criado e você começa a poder ver utilizando ele.
 - Custo: 1π
 - Alcance: Você
-- Efeito: 
+- Efeito: Você cria um olho voador que observa coisas por você. esse olho
 ## Dementador Expansivo:
 
