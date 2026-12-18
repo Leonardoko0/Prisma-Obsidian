@@ -107,11 +107,7 @@ Além disso, sempre que você eliminar um alvo, pode usar o Gancho como ação l
 
 **LV 20, Sobrecarga Mecânica:** Escolha um de seus braços especiais. Ataques realizados com ele passam a ser executados duas vezes pelo custo adicional de 1 PP.
 Caso o braço escolhido seja o **Braço Gancho**:
-Você recebe 2 usos por ativação.
-O alcance é dobrado.
-Ganha vantagem contra o inimigo após utilizá-lo.
-O Gancho passa a poder ser usado como ação Prismática
-
+Você recebe 2 usos por ativação, o alcance é dobrado e Ganhe vantagem contra o inimigo após utilizá-lo.
 ## **Aparelho Sônico**
 Seu equipamento torna-se um implante sonoro de alta potência, capaz de disparar ondas destrutivas que reverberam dentro do corpo do inimigo, causando dano interno devastador.
 
