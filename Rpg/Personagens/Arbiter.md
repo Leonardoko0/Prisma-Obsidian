@@ -126,7 +126,7 @@ Ataques comuns com o KnuckleBlaster também aplicam Ensurdecido, (Salvaguarda de
 Impulse Shot causa ensurdecendo em inimigos adjacentes e pode desencadear E.C.O
 # Pontos Ímpeto (π)
 ## KnuckleBlaster: Impulse Shot
-Atirar com alguma coisa explosiva com você encima 
+Atirar com alguma coisa explosiva com você em cima 
 ## Argos:
 ## Mão Extra
 ## Aparelho Sônico
