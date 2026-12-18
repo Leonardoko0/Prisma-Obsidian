@@ -61,8 +61,7 @@
               "title": "Cenas Investigativas (Fazer Cartas)"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -214,13 +213,13 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "af8666df763c9a32",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Drifter.md",
     "Cenas Investigativas (Fazer Cartas).md",
-    "Sovereign.md",
-    "Cenas Furtivas (Fazer Cartas).md",
     "Lista de Oq Fazer.md",
+    "Sovereign.md",
+    "Drifter.md",
+    "Cenas Furtivas (Fazer Cartas).md",
     "Rpg/Personagens/Nômade.md",
     "Apostle.md",
     "Habilidades Fora de Combate.md",
