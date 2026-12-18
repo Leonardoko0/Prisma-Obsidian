@@ -127,7 +127,7 @@ As mariposas criam um senso de comunidade aprimorado e se dividem em funções e
 Você já esteve por todas as selvas e nem uma floresta te assusta. Você se torna treinado em sobrevivência.
 - Custo: 1π
 - Alcance: Você
-- Efeito: Você observa as correntes de ar e seus pequenos amigos voando em direção ao local que você quer chegar. Você pode usar essa habi
+- Efeito: Você observa as correntes de ar e seus pequenos amigos voando em direção ao local que você quer chegar. Você pode usar essa habilidade para nunca ser surpreendido 
 ## Onthophagus Taurus Metalical:
 ## Casulo Sanguíneo:
 ## Colmeia Rainha:
