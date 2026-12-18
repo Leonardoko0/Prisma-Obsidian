@@ -138,6 +138,6 @@ Se um aliado puder usar minhas costas para chegar em nossos objetivos, assim ser
 ## Química Irregular: Descanso Químico
 Em um descanso utilizar drogas auxiliares pode fazer todos se sentirem mais confortáveis com dor e sangue.
  - Custo: 1π
-- Alcance: 9m
-- Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
-## Injetor Original:
+- Alcance: Interlúdio
+- Efeito: Em uma cena de interlúdio, você pode usar sua habilidade uma vez para fazer todos regenerarem 2 dados de vida
+## Injetor Original: Saber Como Descontrol
