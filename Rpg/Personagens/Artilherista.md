@@ -116,4 +116,6 @@ Puxe um alvo e coloque a Magnum, Uma pistola gigante que parece que explodiria u
 Seus olhos atentos estão acostumados a procurar gente da sua laia. Só uma coisa todos tem em comum: Uma palha amarela e inconfundível na boca
 - Custo: 1π
 - Alcance: Em uma sala
-- Efeito: Você encontra um personagem que é alinhado a conversar com seu personagem e mais ninguém. Ele pode ser usado para achar uma informação específica ou até mesmo um Elo para sua in
+- Efeito: Você encontra um personagem que é alinhado a conversar com seu personagem e mais ninguém. Ele pode ser usado para achar uma informação específica ou até mesmo um Elo para sua investigação.
+## Coin Flipper: Moeda Prateada
+
