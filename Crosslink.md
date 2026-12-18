@@ -172,3 +172,8 @@ Você recebe uma ação de movimento adicional por rodada, que pode ser utilizad
 **LV 20, Overclock:** Você aprendeu a combinar diferentes equipamentos sem comprometer o funcionamento dos seus fios. Seus dispositivos passam a operar em conjunto, permitindo criar configurações mais complexas e imprevisíveis.
 
 **Overclock**: Ao utilizar **Werfen**, você pode gastar PP adicional para acoplar outros equipamentos ao mesmo arremesso. Para cada equipamento adicional, o custo aumenta progressivamente (+1 PP para o segundo equipamento, +2 PP para o terceiro e +3 PP para o quarto). Cada equipamento acoplado aplica seu respectivo efeito ao conjunto.
+# Pontos Ímpeto (π)
+##
+##
+##
+##

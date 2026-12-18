@@ -103,3 +103,8 @@ Sua arma se transforma em um lançador de mísseis pesado. Seus disparos consome
 **LV 14, Bala Estrepes:** Ao utilizar a Minigun, você pode gastar 1 PP para espalhar fragmentos pelo chão, preenchendo todos os tiles adjacentes do alvo. Alvos que pisarem nesses tiles sofrem dano equivalente a ☀ e quebram os estrepes.
 
 **LV 20, Fragmentação Absoluta:** Seus fragmentos passam a causar metade do dano total. Além disso, inimigos atingidos pelos fragmentos adjacentes espalham seus próprios fragmentos em todas as direções, causando um quarto do dano inicial.
+# Pontos Ímpeto (π)
+##
+##
+##
+##
