@@ -67,7 +67,7 @@ A arte do "Setsu Jen Ken" (caminho da espada assassina) Que não pode ser ensina
 
 **LV 3, Murasama:** Seus selos se tornam Cargas que carregam uma toda rodada e duas no critico da Kira, além disso aprenda alguns truques
 **Saque:** gaste uma carga e 1PP, para sacar sua espada na velocidade de uma bala e ultrapassar seu tempo de reação. Ataca o alvo sem ativar sua reação
-**Passos Samurai:** Gaste uma carga para poder fazer uma investida sem ativar ataques de oportunidade
+**Passos Samurai:** Gaste uma carga para poder fazer uma investida com o dobro do movimento
 **Recuperação:** Gaste 1PP para não ficar desprevenido após uma investida 
 
 **LV 9, Killing Tool:** Se torne proficiente em enganação. Aprenda mais truques
