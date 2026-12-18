@@ -157,9 +157,10 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
 
 # Pontos Ímpeto (π)
 ## Anátema: Amostra Visual
+"Seus olhos vazios ainda dizem tanta coisa" 
  - Custo: 1π
 - Alcance: Toque
-- Efeito: Você atira vários pedaços de carne tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
+- Efeito: Em uma cena Furtiva, você pode tocar em um corpo que você tenha matado e então voc
 
 ## Seal of Reikala: Corpo Vivo
 Você alimenta uma pobre alma com seu sangue pútrido e sombrio na esperança que ela conte algo a ti
