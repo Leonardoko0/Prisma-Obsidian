@@ -136,5 +136,8 @@ Sussurrando na sua mente uma voz metálica e inconfundível que sabe de muitas c
 - Alcance: Na sua cabeça
 - Efeito: Você pode perguntar coisas para o Argos e ele *Vai* te responder.
 ## Mão Extra
-Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habilidade de fazer coisas muito sutils 
+Usar uma mão extra para limpar sua própria bunda por muito tempo te dá a habilidade de fazer coisas muito sutis com ela.
+- Custo: 1π
+- Alcance: Corporal
+- Efeito: 
 ## Aparelho Sônico
