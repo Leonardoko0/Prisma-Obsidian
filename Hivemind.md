@@ -125,7 +125,9 @@ As mariposas criam um senso de comunidade aprimorado e se dividem em funções e
 # Pontos Ímpeto (π)
 ## The HIVE Actuator: Natura
 Você já esteve por todas as selvas e nem uma floresta te assusta. Você se torna treinado em sobrevivência.
-
+- Custo: 1π
+- Alcance: Você
+- Efeito: Você observa 
 ## Onthophagus Taurus Metalical:
 ## Casulo Sanguíneo:
 ## Colmeia Rainha:
