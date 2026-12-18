@@ -138,11 +138,12 @@ ele voa pelo ar enlouquecendo e dilacerando aqueles que ousarem se colocar a fre
 
 **LV 20,** 
 # Pontos Ímpeto (π)
-## Faca Cytherean: Olho Etério
+## Faca Cytherean: Wisp
 Você corta o ar criando diversos brilhos que seguem para pontos que talvez você não tenha visto de primeira.
 - Custo: 1π
 - Alcance: Área de Investigação
-	- Efeito: Você pode rodar uma teste de investigação uma segunda vez e também aumenta o seu teste em +5
-## Invólucro Etério:
+- Efeito: Você pode rodar uma teste de investigação uma segunda vez e também aumenta o seu teste em +5
+## Invólucro Etério: Olho Etério
+Você corta o ar criando uma rachadura.
 ## Dementador Expansivo:
 
