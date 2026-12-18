@@ -124,5 +124,9 @@ Ser bem sucedido na Ação "Desarmar" te dá uma ação a mais
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você pode realizar uma ação de correr durante uma cena furtiva sem gastar Sombra por tile movido.
-## Jetstream: Matador de Mecha
+## Jetstream: Conhecedor de Implantes
+- Custo: 1π
+- Alcance: Visão
+- Efeito: Você pode observar os implantes de qualquer um em uma sla 
+
 
