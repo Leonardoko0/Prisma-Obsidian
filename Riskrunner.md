@@ -108,7 +108,7 @@ Sua arma se transforma em um lançador de mísseis pesado. Seus disparos consome
 Você as vezes que trouxe um pente extra de munição cheio para o combate.
 - Custo: 1π
 - Alcance: Cena de Interlúdio
-- Efeito: Você pode regenerar as balas de um único pente durante uma cena de  e pagar após a missão
+- Efeito: Você pode regenerar as balas de um único pente durante uma cena de interlúdio e pagar após a missão
 ## Gravitino:
 ## KaboomZooka:
 ## Pedra-Lascada:
