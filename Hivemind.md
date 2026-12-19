@@ -133,5 +133,6 @@ Se um pedacinho de metal começar a rodar muito rápido ele se torna uma arma pe
 - Custo: 1π
 - Alcance: Toque
 - Efeito: Você puxa um de seus Insetos Metálicos e começa a usa-lo como uma Drill. Você pode quebrar portas ou improvisar soluções.
-## Casulo Sanguíneo: 
+## Casulo Sanguíneo: Vestígios
+Nunca uma única gota de sangue passou despercebidas 
 ## Colmeia Rainha:
