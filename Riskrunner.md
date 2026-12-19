@@ -114,9 +114,10 @@ Atirar na ponta do seu pé para se jogar alguns metros para cima parece um pouco
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você atira para baixo e se joga 6m para cima.
-## KaboomZooka: Militar?
+## KaboomZooka: Militar Eu Acho
 Só um militar muito fodido andaria com uma baita Bazooka assim e talvez seja o que todo mundo acha.
 - Custo: 1π
 - Alcance: Audível
-- Efeito: Ao fazer um teste de enganação contra uma autoridade, rode com vantagem, se passar ele acredita que você e seus amigos são milit
-## Pedra-Lascada:
+- Efeito: Ao fazer um teste de enganação contra uma autoridade, rode com vantagem, se passar ele acredita que você e seus amigos são militares
+## Pedra-Lascada: Plano Braço Lascado
+Quando você possui
