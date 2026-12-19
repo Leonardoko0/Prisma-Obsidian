@@ -192,4 +192,4 @@ Parece até uma cara vermelho que eu vi em um certo quadrinho.
 "War..War Never Changes..." Você se torna treinado em tática.
  - Custo: 1π
 - Alcance: Cena
-- Efeito: Você pode realizar um teste de tá
+- Efeito: Você pode realizar um teste de Tática em uma situação perigosa para descobrir onde 
