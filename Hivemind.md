@@ -128,6 +128,7 @@ Você já esteve por todas as selvas e nem uma floresta te assusta. Você se tor
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você observa as correntes de ar e seus pequenos amigos voando em direção ao local que você quer chegar. Você pode usar essa habilidade para nunca ser surpreendido enquanto vai de um local a outro
-## Onthophagus Taurus Metalical: Inseto Giratória
+## Onthophagus Taurus Metalical: Inseto Giratório
+Se um pedacinho de metal começar a rodar muito rápido ele se torna uma arma perigosa, mas também pode se tornar um ferramenta bem versa
 ## Casulo Sanguíneo:
 ## Colmeia Rainha:
