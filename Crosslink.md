@@ -189,4 +189,7 @@ Parece até uma cara vermelho que eu vi em um certo quadrinho.
 - Alcance: 12m
 - Efeito: Você atira uma linha fina que te puxa até o local acertado. Você pode escolher ficar pendurado ou utilizar isso como forma de chegar a locais de difícil acesso.
 ## Warland: Tática Antiga
-"War..War Never Changes..." Você se torna treinado em tática
+"War..War Never Changes..." Você se torna treinado em tática.
+ - Custo: 1π
+- Alcance: Cena
+- Efeito: Você pode realizar um teste de tá
