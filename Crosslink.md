@@ -183,5 +183,6 @@ Uma caixinha de som tocando no meio do nada? Quem seria o idiota que faria isso.
  - Custo: 1π
 - Alcance: 9m. Cena de Furtividade
 - Efeito: Você atira uma caixinha de música 9m adiante. Você faz uma ação de Criar Distração e recupera 2d20+2xBonus de Sombra. 
-## Weaver:
+## Weaver: Homem Teia
+
 ## Warland:
