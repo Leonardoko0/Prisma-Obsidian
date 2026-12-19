@@ -178,6 +178,7 @@ Você recebe uma ação de movimento adicional por rodada, que pode ser utilizad
 - Custo: 1π
 - Alcance: 9m
 - Efeito: Você atira vários fios tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
-## Jaeger:
+## Jaeger: Jester :)
+Uma caixinha de som tocando no meio do nada? Quem seria o idiota que faria isso
 ## Weaver:
 ## Warland:
