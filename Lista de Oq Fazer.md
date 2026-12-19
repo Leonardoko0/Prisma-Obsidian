@@ -20,3 +20,4 @@
 - Fazer Todas as Cartas (Cenas, Status, Habilidade Classe)
 - **PRISMA V1 COMPLETO**
 --- 
+
