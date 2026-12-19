@@ -174,7 +174,7 @@ Você recebe uma ação de movimento adicional por rodada, que pode ser utilizad
 **Overclock**: Ao utilizar **Werfen**, você pode gastar PP adicional para acoplar outros equipamentos ao mesmo arremesso. Para cada equipamento adicional, o custo aumenta progressivamente (+1 PP para o segundo equipamento, +2 PP para o terceiro e +3 PP para o quarto). Cada equipamento acoplado aplica seu respectivo efeito ao conjunto.
 # Pontos Ímpeto (π)
 ## Cross-Wire Spool C3-7: Obstáculo 
-N
+"Ninguém consegue passar quando EU lacro alguma coisa"
 - Custo: 1π
 - Alcance: 9m
 - Efeito: Você atira vários fios tampando uma área de 3 tiles. Cada um desses tiles possuem 10 pontos de vida e podem ser acumulados em um mesmo tile para aumentar a vida até um total de 30
