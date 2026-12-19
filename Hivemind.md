@@ -137,5 +137,5 @@ Se um pedacinho de metal começar a rodar muito rápido ele se torna uma arma pe
 Nunca uma única gota de sangue passou despercebidas dos seus pequenos amigos.
 - Custo: 1π
 - Alcance: Cena Investigação
-- Efeito: Você pode usar essa habilidade para ter um presentimento 
+- Efeito: Você pode usar essa habilidade para ter um pressentimento em uma cena de investigação, se alguém estiver tentando esconder um
 ## Colmeia Rainha:
