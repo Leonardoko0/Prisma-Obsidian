@@ -139,5 +139,8 @@ Nunca uma única gota de sangue passou despercebidas dos seus pequenos amigos.
 - Alcance: Cena Investigação
 - Efeito: Você pode usar essa habilidade para ter um pressentimento em uma cena de investigação, se alguém estiver tentando esconder um corpo é melhor nem tentar.
 ## Colmeia Rainha: Envolto Protetor
-Suas mariposas te vem como uma rainha e como tal todos vã
+Suas mariposas te vem como uma rainha e como tal todos vão te proteger da melhor forma possível. 
+- Custo: 1π
+- Alcance: Você
+- Efeito: Você pode desencadear uma grande fuga de insetos ao seu arredor para 
 
