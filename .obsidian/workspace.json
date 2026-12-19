@@ -33,8 +33,7 @@
               "title": "Lista de Oq Fazer"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,8 +185,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "c2ff82756767ecc3",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Lista de Oq Fazer.md",
     "Cenas Furtivas (Fazer Cartas).md",
     "Crosslink.md",
     "Apostle.md",
@@ -195,7 +195,6 @@
     "Hivemind.md",
     "Berserker.md",
     "Drifter.md",
-    "Lista de Oq Fazer.md",
     "Pasted image 20261219115750.png",
     "Rpg/Personagens/Artilherista.md",
     "Sovereign.md",
