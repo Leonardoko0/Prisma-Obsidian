@@ -184,5 +184,8 @@ Uma caixinha de som tocando no meio do nada? Quem seria o idiota que faria isso.
 - Alcance: 9m. Cena de Furtividade
 - Efeito: Você atira uma caixinha de música 9m adiante. Você faz uma ação de Criar Distração e recupera 2d20+2xBonus de Sombra. 
 ## Weaver: Homem Teia
-
+Parece até uma cara vermelho que eu vi em um certo quadrinho.
+ - Custo: 1π
+- Alcance: 12m
+- Efeito: Você atira uma linha fina que te puxa até o local acertado. Você pode escolher ficar pendurado ou utilizar isso como forma de chegar a lo
 ## Warland:
