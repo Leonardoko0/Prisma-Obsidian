@@ -107,8 +107,8 @@ Sua arma se transforma em um lançador de mísseis pesado. Seus disparos consome
 ## TYPE-19 VULKA-MG: Munição Extra?
 Você as vezes que trouxe um pente extra de munição cheio para o combate.
 - Custo: 1π
-- Alcance: Cena Investigação
-- Efeito: Você pode usar essa habilidade para ter um pressentimento em uma cena de investigação, se alguém estiver tentando esconder um corpo é melhor nem tentar.
+- Alcance: Cena de Interlúdio
+- Efeito: Você pode regenerar as balas de um único pente durante uma cena de  e pagar após a missão
 ## Gravitino:
 ## KaboomZooka:
 ## Pedra-Lascada:
