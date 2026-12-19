@@ -123,4 +123,4 @@ Só um militar muito fodido andaria com uma baita Bazooka assim e talvez seja o 
 Quando você possui uma arma com uma capacidade tão grande de quebrar membros corporais é bom ter um plano B.
 - Custo: 1π
 - Alcance: Toque
-- Efeito: Você pode colocar um membro de volta no local
+- Efeito: Você pode colocar um membro de volta no local. Você pode improvisar Talas
