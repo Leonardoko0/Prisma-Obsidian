@@ -104,7 +104,11 @@ Sua arma se transforma em um lançador de mísseis pesado. Seus disparos consome
 
 **LV 20, Fragmentação Absoluta:** Seus fragmentos passam a causar metade do dano total. Além disso, inimigos atingidos pelos fragmentos adjacentes espalham seus próprios fragmentos em todas as direções, causando um quarto do dano inicial.
 # Pontos Ímpeto (π)
-## TYPE-19 VULKA-MG:
+## TYPE-19 VULKA-MG: Munição Extra?
+Você as vezes que trouxe um pente extra de munição cheio para o combate.
+- Custo: 1π
+- Alcance: Cena Investigação
+- Efeito: Você pode usar essa habilidade para ter um pressentimento em uma cena de investigação, se alguém estiver tentando esconder um corpo é melhor nem tentar.
 ## Gravitino:
 ## KaboomZooka:
 ## Pedra-Lascada:
