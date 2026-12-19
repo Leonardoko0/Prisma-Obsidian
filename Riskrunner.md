@@ -120,4 +120,7 @@ Só um militar muito fodido andaria com uma baita Bazooka assim e talvez seja o 
 - Alcance: Audível
 - Efeito: Ao fazer um teste de enganação contra uma autoridade, rode com vantagem, se passar ele acredita que você e seus amigos são militares
 ## Pedra-Lascada: Plano Braço Lascado
-Quando você possui
+Quando você possui uma arma com uma capacidade tão grande de quebrar membros corporais é bom ter um plano B.
+- Custo: 1π
+- Alcance: Toque
+- Efeito: Você pode colocar um membro de volta no local
