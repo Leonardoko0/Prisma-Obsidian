@@ -173,7 +173,7 @@ Você recebe uma ação de movimento adicional por rodada, que pode ser utilizad
 
 **Overclock**: Ao utilizar **Werfen**, você pode gastar PP adicional para acoplar outros equipamentos ao mesmo arremesso. Para cada equipamento adicional, o custo aumenta progressivamente (+1 PP para o segundo equipamento, +2 PP para o terceiro e +3 PP para o quarto). Cada equipamento acoplado aplica seu respectivo efeito ao conjunto.
 # Pontos Ímpeto (π)
-## Cross-Wire Spool C3-7:
+## Cross-Wire Spool C3-7: Obstáculo 
 ## Jaeger:
 ## Weaver:
 ## Warland:
