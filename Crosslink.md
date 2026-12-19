@@ -187,5 +187,5 @@ Uma caixinha de som tocando no meio do nada? Quem seria o idiota que faria isso.
 Parece até uma cara vermelho que eu vi em um certo quadrinho.
  - Custo: 1π
 - Alcance: 12m
-- Efeito: Você atira uma linha fina que te puxa até o local acertado. Você pode escolher ficar pendurado ou utilizar isso como forma de chegar a lo
+- Efeito: Você atira uma linha fina que te puxa até o local acertado. Você pode escolher ficar pendurado ou utilizar isso como forma de chegar a locais de difícil acesso.
 ## Warland:
