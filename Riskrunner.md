@@ -114,5 +114,6 @@ Atirar na ponta do seu pé para se jogar alguns metros para cima parece um pouco
 - Custo: 1π
 - Alcance: Você
 - Efeito: Você atira para baixo e se joga 6m para cima.
-## KaboomZooka:
+## KaboomZooka: Militar?
+Só um militar muito fodido andaria com uma baita Bazooka assim e talvez
 ## Pedra-Lascada:
