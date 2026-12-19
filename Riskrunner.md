@@ -109,6 +109,7 @@ Você as vezes que trouxe um pente extra de munição cheio para o combate.
 - Custo: 1π
 - Alcance: Cena de Interlúdio
 - Efeito: Você pode regenerar as balas de um único pente durante uma cena de interlúdio e pagar após a missão
-## Gravitino:
+## Gravitino: Salto
+Atirar na ponta do seu pé para se jogar alguns metros para cima 
 ## KaboomZooka:
 ## Pedra-Lascada:
