@@ -132,6 +132,6 @@ Você já esteve por todas as selvas e nem uma floresta te assusta. Você se tor
 Se um pedacinho de metal começar a rodar muito rápido ele se torna uma arma perigosa, mas também pode se tornar um ferramenta bem versátil
 - Custo: 1π
 - Alcance: Toque
-- Efeito: Você puxa um de seus Insetos Metálicos e começ
+- Efeito: Você puxa um de seus Insetos Metálicos e começa a usa-lo como uma Drill. Você pode quebrar portas ou improvisar 
 ## Casulo Sanguíneo:
 ## Colmeia Rainha:
