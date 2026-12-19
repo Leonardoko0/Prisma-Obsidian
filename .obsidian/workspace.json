@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -256,13 +256,13 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "2e28abaeb64f7ff3",
+  "active": "7a2bf6c44074ab96",
   "lastOpenFiles": [
+    "Berserker.md",
+    "Riskrunner.md",
     "Hivemind.md",
     "Pasted image 20261219115750.png",
-    "Berserker.md",
     "Crosslink.md",
-    "Riskrunner.md",
     "Lista de Oq Fazer.md",
     "Drifter.md",
     "Apostle.md",
