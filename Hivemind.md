@@ -142,5 +142,5 @@ Nunca uma única gota de sangue passou despercebidas dos seus pequenos amigos.
 Suas mariposas te vem como uma rainha e como tal todos vão te proteger da melhor forma possível. 
 - Custo: 1π
 - Alcance: Você
-- Efeito: Você pode desencadear uma grande fuga de insetos ao seu arredor para 
+- Efeito: Você pode desencadear uma grande fuga de insetos ao seu arredor para negar dano de queda. Você pode anular danos menores de 10m e diminuir pela metade danos inferiores a 50m
 
