@@ -137,5 +137,7 @@ Se um pedacinho de metal começar a rodar muito rápido ele se torna uma arma pe
 Nunca uma única gota de sangue passou despercebidas dos seus pequenos amigos.
 - Custo: 1π
 - Alcance: Cena Investigação
-- Efeito: Você pode usar essa habilidade para ter um pressentimento em uma cena de investigação, se alguém estiver tentando esconder um
-## Colmeia Rainha:
+- Efeito: Você pode usar essa habilidade para ter um pressentimento em uma cena de investigação, se alguém estiver tentando esconder um corpo é melhor nem tentar.
+## Colmeia Rainha: Envolto Protetor
+Suas mariposas te vem como uma rainha e como tal todos vã
+
