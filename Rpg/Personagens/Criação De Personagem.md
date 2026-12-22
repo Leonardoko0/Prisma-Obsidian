@@ -27,13 +27,13 @@ Sua origem física e cultural.
 Cada raça carrega características próprias, visões de mundo e influências que afetam como você interage com o ambiente.
 #### [[Background]]
 De onde você veio? O que te moldou?  
-Sua história define suas motivações, traumas e objetivos. Ela não é apenas passado é o que dá sentido às suas decisões.
+Sua história define suas motivações, traumas e objetivos. É o que dá sentido às suas decisões sejam elas boas ou ruins.
 #### [[Traits]]
 Traços que definem sua personalidade.  
 Virtudes, defeitos, medos, hábitos, são eles que tornam seu personagem humano (ou não).
 #### [[Atributos]]
 Seus atributos principais.  
-agilidade, constituição, força, intelecto, carisma e sentido, aspectos que determinam seu potencial e suas limitações.
+Agilidade, Constituição, Força, Intelecto, Carisma e Sentido, aspectos que determinam seu potencial e suas limitações.
 #### [[Classes]]
 Seu caminho.  
 A forma como você age no mundo, combate, resolve problemas e se posiciona dentro da narrativa.
