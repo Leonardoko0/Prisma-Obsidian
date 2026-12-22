@@ -75,8 +75,7 @@
               "title": "Crosslink"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,15 +227,15 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "0c6957964700b863",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
     "Lista de Oq Fazer.md",
+    "Rpg/Personagens/Criação De Personagem.md",
     "Rpg/Personagens/Raça.md",
     "Crosslink.md",
     "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Arbiter.md",
     "Berserker.md",
-    "Rpg/Personagens/Criação De Personagem.md",
     "Rpg/Personagens/Atributos.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Background.md",
