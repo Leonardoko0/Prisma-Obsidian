@@ -76,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -228,8 +228,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "be1555dc1dd25df5",
+  "active": "773529a802e6c056",
   "lastOpenFiles": [
+    "Riskrunner.md",
     "Rpg/Personagens/Raça.md",
     "Apostle.md",
     "Rpg/Personagens/Aparatos.md",
@@ -245,7 +246,6 @@
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Background.md",
     "Cenas Furtivas (Fazer Cartas).md",
-    "Riskrunner.md",
     "Hivemind.md",
     "Drifter.md",
     "Pasted image 20261219115750.png",
