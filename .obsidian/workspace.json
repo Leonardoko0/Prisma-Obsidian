@@ -89,8 +89,7 @@
               "title": "Vestimentas e Armaduras"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -242,18 +241,18 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "be1555dc1dd25df5",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Riskrunner.md",
-    "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Criação De Personagem.md",
+    "Lista de Oq Fazer.md",
+    "Rpg/Personagens/Armas.md",
     "Apostle.md",
     "Rpg/Personagens/Aparatos.md",
     "Crosslink.md",
     "Rpg/Personagens/Equipamento.md",
-    "Lista de Oq Fazer.md",
     "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Arbiter.md",
     "Berserker.md",
