@@ -47,8 +47,7 @@
               "title": "Raça"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,14 +199,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "208691fc03f85792",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Aparatos.md",
     "Rpg/Personagens/Background.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Riskrunner.md",
-    "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Criação De Personagem.md",
     "Lista de Oq Fazer.md",
     "Rpg/Personagens/Artilherista.md",
