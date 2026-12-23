@@ -52,6 +52,23 @@
               "icon": "lucide-file",
               "title": "(-)Tickspider"
             }
+          },
+          {
+            "id": "6cf064bc1e583849",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Drifter.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Drifter"
+            }
           }
         ],
         "currentTab": 2
@@ -208,8 +225,10 @@
   },
   "active": "b4c9b3c95da8d7e5",
   "lastOpenFiles": [
-    "Crosslink.md",
     "(-)Tickspider.md",
+    "Crosslink.md",
+    "Drifter.md",
+    "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Traits.md",
@@ -220,7 +239,6 @@
     "Riskrunner.md",
     "Rpg/Personagens/Criação De Personagem.md",
     "Lista de Oq Fazer.md",
-    "Rpg/Personagens/Artilherista.md",
     "Apostle.md",
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Nômade.md",
@@ -229,7 +247,6 @@
     "Rpg/Personagens/Atributos.md",
     "Cenas Furtivas (Fazer Cartas).md",
     "Hivemind.md",
-    "Drifter.md",
     "Pasted image 20261219115750.png",
     "Sovereign.md",
     "Cenas Investigativas (Fazer Cartas).md",
