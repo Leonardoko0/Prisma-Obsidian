@@ -86,9 +86,26 @@
               "icon": "lucide-file",
               "title": "Vestimentas e Armaduras"
             }
+          },
+          {
+            "id": "1f17ecc98e7227ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Personagens/Aparatos.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Aparatos"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -240,8 +257,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "ba56a91631c97898",
+  "active": "1f17ecc98e7227ee",
   "lastOpenFiles": [
+    "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Raça.md",
     "Crosslink.md",
@@ -249,7 +267,6 @@
     "(-)Tickspider.md",
     "Rpg/Personagens/Aparatos.md",
     "Rpg/Personagens/Background.md",
-    "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Riskrunner.md",
     "Rpg/Personagens/Criação De Personagem.md",
     "Lista de Oq Fazer.md",
