@@ -50,3 +50,7 @@ Perícias: Enganação e Arte
 Equipamento inicial: 100u, Uma arma corporal ofensiva
 Perícias: Atletismo e Arte
 Extra: Você pode usar a Perícia Artes com Carisma ao invés de Intelecto
+
+
+### Quebra Ondas
+
