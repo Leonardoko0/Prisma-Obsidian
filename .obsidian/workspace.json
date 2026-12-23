@@ -71,7 +71,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -223,11 +223,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "07ed72be30fa2aed",
+  "active": "b4c9b3c95da8d7e5",
   "lastOpenFiles": [
+    "Crosslink.md",
     "(-)Tickspider.md",
     "Drifter.md",
-    "Crosslink.md",
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
