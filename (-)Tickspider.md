@@ -7,3 +7,4 @@
 **Salvaguardas**: 
 
 **Armadura:** Leve 
+##### PARAGON Ticks
