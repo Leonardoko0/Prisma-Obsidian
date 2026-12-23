@@ -53,4 +53,5 @@ Extra: Você pode usar a Perícia Artes com Carisma ao invés de Intelecto
 
 
 ### Quebra Ondas
+Perícias:
 
