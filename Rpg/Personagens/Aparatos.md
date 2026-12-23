@@ -71,6 +71,7 @@ Ao usar: jogue em um espaço, todos os tiles adjacentes ficaram cobertos por ara
 ### Jack Daniel No.88
 - 1 Uso
 - Ação Padrão
+- Duração 1d3 Rodadas
 
 Quem diria que Jack Daniel poderia ser útil para um agente, essa edição especial possui 5x mais álcool que o próprio álcool
 
