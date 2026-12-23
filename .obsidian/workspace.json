@@ -76,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -228,14 +228,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "0c6957964700b863",
+  "active": "773529a802e6c056",
   "lastOpenFiles": [
+    "Rpg/Personagens/Criação De Personagem.md",
     "Rpg/Personagens/Raça.md",
     "Riskrunner.md",
     "Apostle.md",
     "Rpg/Personagens/Aparatos.md",
     "Crosslink.md",
-    "Rpg/Personagens/Criação De Personagem.md",
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Armas.md",
     "Lista de Oq Fazer.md",
