@@ -69,9 +69,26 @@
               "icon": "lucide-file",
               "title": "Armas"
             }
+          },
+          {
+            "id": "ba56a91631c97898",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Personagens/Vestimentas e Armaduras.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Vestimentas e Armaduras"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -223,11 +240,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "ed293f5dc0869692",
+  "active": "ba56a91631c97898",
   "lastOpenFiles": [
+    "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Raça.md",
     "Crosslink.md",
-    "Rpg/Personagens/Armas.md",
     "Rpg/Personagens/Itens Gerais.md",
     "(-)Tickspider.md",
     "Rpg/Personagens/Aparatos.md",
