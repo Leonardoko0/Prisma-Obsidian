@@ -41,7 +41,10 @@
               "state": {
                 "file": "Rpg/Personagens/Raça.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Raça"
@@ -63,9 +66,26 @@
               "icon": "lucide-file",
               "title": "Raça"
             }
+          },
+          {
+            "id": "07ed72be30fa2aed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Crosslink.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Crosslink"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -217,8 +237,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "ee58ba32d208c1af",
+  "active": "208691fc03f85792",
   "lastOpenFiles": [
+    "Crosslink.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Aparatos.md",
@@ -230,7 +251,6 @@
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Armas.md",
     "Apostle.md",
-    "Crosslink.md",
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Nômade.md",
     "Rpg/Personagens/Arbiter.md",
