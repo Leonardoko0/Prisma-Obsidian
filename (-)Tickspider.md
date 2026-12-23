@@ -7,4 +7,6 @@
 **Salvaguardas**: 
 
 **Armadura:** Leve 
-##### PARAGON Ticks
+## PARAGON Ticks
+### Seeker
+### Trapper
