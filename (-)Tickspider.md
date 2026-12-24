@@ -18,7 +18,7 @@
 |  2*   |      +2      |   -    |    -    |     -      | Treinamento(Gatilho Manual) |
 |  3*   |      +2      |   -    |    -    |     -      |          Subclasse          |
 |  4*   |      +2      |   -    |    -    |     -      |  Melhoramento de Atributo   |
-|  5*   |      +3      |  3d4   |    -    |    4,5m    |        Treinamento()        |
+|  5*   |      +3      |  3d4   |    -    |    4,5m    |    Treinamento(Retomada)    |
 |  6*   |      +3      |   -    |   4d6   |     -      |   Treinamento de Perícias   |
 |  7*   |      +3      |   -    |    -    |     -      |   Proficiência de Combate   |
 |  8*   |      +3      |   -    |    -    |     -      |  Melhoramento de Atributo   |
