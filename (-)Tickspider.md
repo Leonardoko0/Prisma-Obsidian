@@ -47,8 +47,8 @@
 
 **LV 5, Retomada:** 
 
-**LV 10, Explosão Dissonânte:** 
+**LV 10, Explosão Dissonante:** 
 
-**LV 14, Âncora Rápida:** 
+**LV 14,:** 
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
