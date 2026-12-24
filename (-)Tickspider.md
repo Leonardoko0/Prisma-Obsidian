@@ -45,9 +45,9 @@
 ### Habilidade Ativa
 **LV 2, Gatilho Manual:** Ao arremessar qualquer tipo de Aranha, escolha para ela apenas ativar quando você decidir
 
-**LV 5, Retomada:** Gaste a sua ação de movimento para puxar uma Aranha que esteja a uma distância no máximo 15m. Você recu
+**LV 5, Retomada:** Gaste a sua ação de movimento para puxar uma Aranha que esteja a uma distância no máximo 15m. Você recupera metade do PP gastos para colocar essa Aranha
 
-**LV 10, Explosão Dissonante:** 
+**LV 10, Explosão Dissonante:** A explosão das Aranhas Trappers  
 
 **LV 14,:** 
 
