@@ -23,7 +23,7 @@
 |  7*   |      +3      |   -    |    -    |     -      | Proficiência de Combate  |
 |  8*   |      +3      |   -    |    -    |     -      | Melhoramento de Atributo |
 |  9*   |      +4      |  4d4   |    -    |     -      |        Subclasse         |
-|  10*  |      +4      |   -    |    -    |     6m     |      Treinamento ()      |
+|  10*  |      +4      |   -    |    -    |     6m     | Treinamento (Explosão D) |
 |  11*  |      +4      |   -    |   6d6   |     -      | Treinamento de Perícias  |
 |  12*  |      +4      |   -    |    -    |     -      | Melhoramento de Atributo |
 |  13*  |      +5      |   -    |    -    |     -      | Proficiência de Combate  |
