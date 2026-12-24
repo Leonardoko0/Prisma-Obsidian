@@ -9,6 +9,8 @@
 **Armadura:** Leve 
 ## PARAGON Ticks
 **Um conjunto de pequenas Aranhas mecânicas com um núcleo dissonante explosivo instável, seu funcionamento só segue uma regra: Perseguir e Eliminar**
+
+Um inimigo pode atirar em uma das aranhas em sua rodada. Cada Aranha possui 10 pontos de vida.
 ### Seeker
 Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha inteligente que vai perseguir o alvo mais próximo ou um alvo escolhido. Ao chegar adjacentemente ao alvo a Aranha explode causando dano Explosivo. A rodada das Aranha Seekers é após a sua rodada
 ### Trapper
@@ -52,7 +54,7 @@ Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha que não se mo
 
 **LV 10, Explosão Dissonante:** Gaste 1 pp ao lançar uma Aranha Trapper para aumentar o raio de explosão em 1
 
-**LV 14, Pit Stop:** Gaste sua ação principal para puxar uma Aranha quebrada. Você repara a mesma e pode realocar ela seguindo as regras padrões 
+**LV 14, Pit Stop:** Gaste sua ação de Movimento para puxar uma Aranha quebrada. Você repara a mesma e pode realocar ela seguindo as regras padrões 
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
 ##
