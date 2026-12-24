@@ -8,8 +8,9 @@
 
 **Armadura:** Leve 
 ## PARAGON Ticks
-**Um conjunto de pequenas Aranhas mecânicas com um núcleo dissonante explosivo instável, seu funcionamento só segue uma regra: *Perseguir e Eliminar* ***
+**Um conjunto de pequenas Aranhas mecânicas com um núcleo dissonante explosivo instável, seu funcionamento só segue uma regra: Perseguir e Eliminar**
 ### Seeker
+Gaste 2pp
 ### Trapper
 ## **Árvore de Habilidade**
 
