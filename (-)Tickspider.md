@@ -57,6 +57,6 @@ Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha que não se mo
 **LV 14, Pit Stop:** Gaste sua ação de Movimento para puxar uma Aranha quebrada. Você repara a mesma e pode realocar ela seguindo as regras padrões 
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
-##
+## MindFlayer
 ##
 ##
