@@ -37,23 +37,6 @@
             }
           },
           {
-            "id": "6cf064bc1e583849",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Drifter.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Drifter"
-            }
-          },
-          {
             "id": "9a085206ae94df2b",
             "type": "leaf",
             "state": {
@@ -88,7 +71,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -244,8 +227,8 @@
   "lastOpenFiles": [
     "Crosslink.md",
     "Drifter.md",
-    "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
+    "(-)Tickspider.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Raça.md",

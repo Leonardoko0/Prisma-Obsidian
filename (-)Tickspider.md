@@ -58,5 +58,13 @@ Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha que não se mo
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
 ## MindFlayer
+
+**LV 3, Holo Copy:** 
+
+**LV 9, :**
+
+**LV 14, :**
+
+**LV 20,  :**
 ##
 ##
