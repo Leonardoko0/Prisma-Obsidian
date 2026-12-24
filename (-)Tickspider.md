@@ -69,7 +69,7 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 **LV 14, Corpo Não-Físico:** No combate você pode fazer seus hologramas mudarem de posições de formas defensivas e ofensivas.
 - Corpo Protetor: Gastando 1pp e sua reação, escolha um dos hologramas para ser puxado para sua frente. O holograma recebe todo o dano do ataque
 - Teletransporte: Gastando 1pp e uma ação qualquer, mude um holograma de posição para qualquer lugar em um alcance de 15m de você
-- Transfusão: Você pode gastar 1pp como ação livre para fazer os hologramas transferir PV entre si. Causa dano em um holograma para recuperar a mesma quantidade como cura em outro holo 
+- Transfusão: Você pode gastar 1pp como ação livre para fazer os hologramas transferir PV entre si. Causa dano em um holograma para recuperar a mesma quantidade como cura em outro holograma 
 
 **LV 20,  :**
 ##
