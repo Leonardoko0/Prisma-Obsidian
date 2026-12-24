@@ -58,8 +58,8 @@ Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha que não se mo
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
 ## MindFlayer
-A tecnologia experimental do Paragon mostrou que é possível copiar um corpo  
-**LV 3, Holo Copy:** 
+A tecnologia experimental do Paragon mostrou que é possível copiar um corpo físico como um holograma
+**LV 3, Holo Copy:** Ao fic 
 
 **LV 9, :**
 
