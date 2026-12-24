@@ -71,7 +71,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -223,12 +223,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "9a085206ae94df2b",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
-    "(-)Tickspider.md",
-    "Crosslink.md",
-    "Drifter.md",
     "Rpg/Personagens/Nômade.md",
+    "Crosslink.md",
+    "(-)Tickspider.md",
+    "Drifter.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Raça.md",
