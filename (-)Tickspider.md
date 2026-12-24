@@ -66,7 +66,7 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 
 *-Você ainda possui alguma memória?*
 
-**LV 14, Corpo Não-Físico:** 
+**LV 14, Corpo Não-Físico:** No combate você pode fazer seus hologramas mudarem de posições 
 
 **LV 20,  :**
 ##
