@@ -67,7 +67,8 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 *-Você ainda possui alguma memória?*
 
 **LV 14, Corpo Não-Físico:** No combate você pode fazer seus hologramas mudarem de posições de formas defensivas e ofensivas.
-- Corpo Protetor: Gastando 1pp e sua rea
+- Corpo Protetor: Gastando 1pp e sua reação, escolha um dos hologramas para ser puxado para sua frente. O holograma recebe todo o dano do ataque
+- Teletransporte: Gastando 1pp e sua ação de movime
 
 **LV 20,  :**
 ##
