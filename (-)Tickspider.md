@@ -28,12 +28,12 @@
 |  12*  |      +4      |   -    |    -    |     -      | Melhoramento de Atributo |
 |  13*  |      +5      |   -    |    -    |     -      | Proficiência de Combate  |
 |  14*  |      +5      |   -    |    -    |     -      |       Subclasse ()       |
-|  15*  |      +5      |  6d4   |    -    |            |       Treinamento        |
-|  16*  |      +5      |   -    |   8d    |            | Treinamento de Atributo  |
-|  17*  |      +6      |   -    |         |            | Treinamento de Perícias  |
-|  18*  |      +6      |   -    |         |            |       Treinamento        |
-|  19*  |      +6      |   -    |         |            | Melhoramento de Atributo |
-|  20*  |      +6      |  8d4   |         |            |        Subclasse         |
+|  15*  |      +5      |  6d4   |    -    |     -      |       Treinamento        |
+|  16*  |      +5      |   -    |   8d6   |     -      | Treinamento de Atributo  |
+|  17*  |      +6      |   -    |    -    |     -      | Treinamento de Perícias  |
+|  18*  |      +6      |   -    |    -    |     -      |       Treinamento        |
+|  19*  |      +6      |   -    |    -    |     -      | Melhoramento de Atributo |
+|  20*  |      +6      |  8d4   |    -    |    7,5m    |        Subclasse         |
 ### Melhoramentos
 **LV** **4/8/12/16/19** **Melhoramento de Atributo:** aumente atributos da sua escolha, distribua 2 pontos entre elas como bem intender
 
