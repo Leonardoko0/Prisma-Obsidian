@@ -60,9 +60,9 @@ Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha que não se mo
 ## MindFlayer
 A tecnologia experimental do Paragon mostrou que é possível copiar um corpo físico como um holograma
 
-**LV 3, Holo Copy:** Ao ficar adjacente a um alvo morto não Boss, gaste 3pp para arremessar uma Aranha na face do alvo. Uma cópia com 25% dos PV (Mínimo 10) e com os atributos do alvo é criado para ajudar no combate.
+**LV 3, Holo Copy:** Ao ficar adjacente a um alvo morto não Boss, gaste 3pp para arremessar uma Aranha na face do alvo. Uma cópia com 25% dos PV (Mínimo 10) e com os atributos do alvo é criado para ajudar no combate. Apenas um holograma pode ser criado por vez
 
-**LV 9, :**
+**LV 9, Corpo Não-Físico :**
 
 **LV 14, :**
 
