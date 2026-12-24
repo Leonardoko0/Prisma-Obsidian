@@ -37,23 +37,6 @@
             }
           },
           {
-            "id": "b4c9b3c95da8d7e5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "(-)Tickspider.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "(-)Tickspider"
-            }
-          },
-          {
             "id": "6cf064bc1e583849",
             "type": "leaf",
             "state": {
@@ -86,9 +69,26 @@
               "icon": "lucide-file",
               "title": "Nômade"
             }
+          },
+          {
+            "id": "6c069b378749a1ec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "(-)Tickspider.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "(-)Tickspider"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -240,12 +240,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "b4c9b3c95da8d7e5",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
-    "Crosslink.md",
-    "(-)Tickspider.md",
     "Drifter.md",
     "Rpg/Personagens/Nômade.md",
+    "(-)Tickspider.md",
+    "Crosslink.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Raça.md",
