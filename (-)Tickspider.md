@@ -75,5 +75,19 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 
 *-Isso ainda é um holograma?*
 ## Materia Energiam Praebens
+**LV 3, :** 
+
+**LV 9, :** 
+
+**LV 14, :** 
+
+**LV 20, :** 
 
 ##
+**LV 3, :** 
+
+**LV 9, :** 
+
+**LV 14, :** 
+
+**LV 20, :** 
