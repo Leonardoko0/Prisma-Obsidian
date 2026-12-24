@@ -45,10 +45,10 @@
 ### Habilidade Ativa
 **LV 2, Gatilho Manual:** Ao arremessar qualquer tipo de Aranha, escolha para ela apenas ativar quando você decidir
 
-**LV 5, Retomada:** Gaste a sua ação de movimento para puxar uma Aranha que esteja a uma distância no máximo 15m. Você recupera metade do PP gastos para colocar essa Aranha
+**LV 5, Retomada:** Gaste a sua ação de movimento para puxar uma Aranha que esteja a uma distância no máximo 15m. Você recupera metade do PP gastos para colocar essa Aranha e essa mesma Aranha é desmantelada
 
 **LV 10, Explosão Dissonante:** Gaste 1 pp ao lançar uma Aranha Trapper para aumentar o raio de explosão em 1
 
-**LV 14,:** 
+**LV 14, :** 
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
