@@ -18,11 +18,11 @@
 |  2*   |      +2      |   -    |    -    |     -      |       Treinamento        |
 |  3*   |      +2      |   -    |    -    |     -      |        Subclasse         |
 |  4*   |      +2      |   -    |    -    |     -      | Melhoramento de Atributo |
-|  5*   |      +3      |        |         |            |      Treinamento()       |
-|  6*   |      +3      |        |         |            | Treinamento de Perícias  |
-|  7*   |      +3      |        |         |            | Proficiência de Combate  |
-|  8*   |      +3      |        |         |            | Melhoramento de Atributo |
-|  9*   |      +4      |        |         |            |        Subclasse         |
+|  5*   |      +3      |  3d4   |    -    |    4,5m    |      Treinamento()       |
+|  6*   |      +3      |   -    |   4d6   |     -      | Treinamento de Perícias  |
+|  7*   |      +3      |   -    |    -    |     -      | Proficiência de Combate  |
+|  8*   |      +3      |   -    |    -    |     -      | Melhoramento de Atributo |
+|  9*   |      +4      |        |    -    |            |        Subclasse         |
 |  10*  |      +4      |        |         |            |      Treinamento ()      |
 |  11*  |      +4      |        |         |            | Treinamento de Perícias  |
 |  12*  |      +4      |        |         |            | Melhoramento de Atributo |
