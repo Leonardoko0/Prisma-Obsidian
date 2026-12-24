@@ -10,7 +10,7 @@
 ## PARAGON Ticks
 **Um conjunto de pequenas Aranhas mecânicas com um núcleo dissonante explosivo instável, seu funcionamento só segue uma regra: Perseguir e Eliminar**
 ### Seeker
-Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha inteligente que vai perseguir o alvo mais próximo ou um alvo escolhido. Ao chegar adjacentemente ao alvo a Aranha explode causando dano Explosivo
+Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha inteligente que vai perseguir o alvo mais próximo ou um alvo escolhido. Ao chegar adjacentemente ao alvo a Aranha explode causando dano Explosivo. A rodada das Aranha Seekers é após a sua rodada
 ### Trapper
 Gaste 2pp e sua Ação de movimento, Arremesse até 6m uma Aranha que não se move. Ao um inimigo passar na área de explosão (Adjacente) a Aranha explode causando dano Explosivo
 ## **Árvore de Habilidade**
