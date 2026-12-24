@@ -43,9 +43,9 @@
 
 **LV 7/13 Proficiência de Combate:** As proficiências de combate são treinamentos com tipos específicos de armas, que permitem que você utilize armas mais complicadas
 ### Habilidade Ativa
-**LV 2, Gatilho Manual:** Ao arremessar qualquer tipo de Aranha, escolha 
+**LV 2, Gatilho Manual:** Ao arremessar qualquer tipo de Aranha, escolha para ela apenas ativar quando você decidir
 
-**LV 5, Retomada:** 
+**LV 5, Retomada:** Gaste a sua ação de 
 
 **LV 10, Explosão Dissonante:** 
 
