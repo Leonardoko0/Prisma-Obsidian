@@ -71,6 +71,6 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 - Teletransporte: Gastando 1pp e uma ação qualquer, mude um holograma de posição para qualquer lugar em um alcance de 15m de você
 - Transfusão: Você pode gastar 1pp como ação livre para fazer os hologramas transferir PV entre si. Causa dano em um holograma para recuperar a mesma quantidade como cura em outro holograma 
 
-**LV 20, Holograma Perfeito:**
+**LV 20, Holograma Perfeito:** Seu holograma armazenado deixa de precisar ser gerado e perma
 ##
 ##
