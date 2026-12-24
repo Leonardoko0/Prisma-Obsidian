@@ -88,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -240,11 +240,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "9a085206ae94df2b",
+  "active": "b4c9b3c95da8d7e5",
   "lastOpenFiles": [
     "Drifter.md",
-    "Rpg/Personagens/Arbiter.md",
+    "Rpg/Personagens/Nômade.md",
     "(-)Tickspider.md",
+    "Rpg/Personagens/Arbiter.md",
     "Crosslink.md",
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Raça.md",
@@ -259,7 +260,6 @@
     "Lista de Oq Fazer.md",
     "Apostle.md",
     "Rpg/Personagens/Equipamento.md",
-    "Rpg/Personagens/Nômade.md",
     "Berserker.md",
     "Rpg/Personagens/Atributos.md",
     "Cenas Furtivas (Fazer Cartas).md",
