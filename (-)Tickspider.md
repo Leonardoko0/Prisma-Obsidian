@@ -14,7 +14,7 @@
 
 | Nível | Proficiência | Seeker | Trapper | Seeker Mov |     Características      |
 | :---: | :----------: | :----: | :-----: | :--------: | :----------------------: |
-|  1*   |      +2      |  2d4   |   2d6   |     3m     |                          |
+|  1*   |      +2      |  2d4   |   2d6   |     3m     |      PARAGON Ticks       |
 |  2*   |      +2      |   -    |    -    |     -      |       Treinamento        |
 |  3*   |      +2      |   -    |    -    |     -      |        Subclasse         |
 |  4*   |      +2      |   -    |    -    |     -      | Melhoramento de Atributo |
