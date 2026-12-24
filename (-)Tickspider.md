@@ -49,6 +49,9 @@
 
 **LV 10, Explosão Dissonante:** Gaste 1 pp ao lançar uma Aranha Trapper para aumentar o raio de explosão em 1
 
-**LV 14, Pit Stop:** Gaste sua ação principal para puxar uma Aranha quebrada. Você re 
+**LV 14, Pit Stop:** Gaste sua ação principal para puxar uma Aranha quebrada. Você repara a mesma e pode realocar ela seguindo as regras padrões 
 
 **LV 3/9/14/20 Subclasse:** São suas técnicas provenientes de um estilo, são o conjunto de habilidade que faz você ser diferente de outro Tickspider
+##
+##
+##
