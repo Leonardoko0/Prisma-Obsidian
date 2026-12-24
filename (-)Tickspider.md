@@ -8,6 +8,7 @@
 
 **Armadura:** Leve 
 ## PARAGON Ticks
+Um conjunto de pequenas Aranhas mecânicas
 ### Seeker
 ### Trapper
 ## **Árvore de Habilidade**
