@@ -74,5 +74,6 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 **LV 20, Holograma Perfeito:** Seu holograma armazenado deixa de precisar ser gerado e permanece com você a todos os momentos (Você ainda pode recolher o holograma) Seus PV são de 100% e seus atributos e habilidades iguais as originais. Você pode ter 3 Hologramas ativos por vez
 
 *-Isso ainda é um holograma?*
-##
+## Materia Energiam Praebens
+
 ##
