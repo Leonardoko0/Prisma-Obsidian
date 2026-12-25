@@ -88,9 +88,9 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Vitrum: Causa +1d6 de sangramento e aplica Sangramento
 - Fraxinus: Cria um cortina de fumaça nos tiles afetados. Alvos dentro da cortina são considerados cegos e furtivos  
 
-**LV 14, :** 
+**LV 14, Mater:** O núcleo lhe mostrou
 
-**LV 20, :** 
+**LV 20, Mundus:** 
 ##
 
 **LV 3, :** 
