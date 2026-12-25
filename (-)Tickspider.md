@@ -88,7 +88,8 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Vitrum: Causa +1d6 de sangramento e aplica Sangramento
 - Fraxinus: Cria um cortina de fumaça nos tiles afetados. Alvos dentro da cortina são considerados cegos e furtivos  
 
-**LV 14, Mater:** O núcleo lhe mostrou como é ser a mãe de tudo isso... Desbloqueie novos Elementos.
+**LV 14, Mater:** O núcleo lhe mostrou como é ser a mãe de tudo isso... Desbloqueie novos Elementos. Além disso você pode gastar 1pp para trocar a posição de duas Aranhas na fila
+- 
 
 **LV 20, Mundus:** 
 ##
