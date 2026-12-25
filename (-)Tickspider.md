@@ -82,7 +82,9 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Glacies: deixa alvos acertados com pernas congeladas.
 - Antlia: Aumenta o dano em 2d6. O dano é aumentado em 2d6 no nível 10. Aranhas com essa modificação custam 1PP extra 
 
-**LV 9, :** 
+- Perna Congelada: Seu movimento é cortado em 3m, Gaste uma Ação 
+
+**LV 9, Fructus:** 
 
 **LV 14, :** 
 
