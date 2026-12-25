@@ -69,26 +69,9 @@
               "icon": "lucide-file",
               "title": "(-)Tickspider"
             }
-          },
-          {
-            "id": "d36b57968105fbdb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tipo de Danos.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Tipo de Danos"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -240,11 +223,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "d36b57968105fbdb",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
+    "Tipo de Danos.md",
+    "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
     "Crosslink.md",
-    "(-)Tickspider.md",
     "Drifter.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
@@ -268,7 +252,6 @@
     "Sovereign.md",
     "Cenas Investigativas (Fazer Cartas).md",
     "Habilidades Fora de Combate.md",
-    "Lucky 44.md",
     "Pasted image 20261217235220.png",
     "Pasted image 20261217214220.png",
     "Robô Mantega.png",
