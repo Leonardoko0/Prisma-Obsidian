@@ -75,8 +75,9 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 
 *-Isso ainda é um holograma?*
 ## Materia Energiam Praebens
-Os componentes usados 
-**LV 3, :** 
+Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talvez se torne arte
+
+**LV 3, :**  
 
 **LV 9, :** 
 
