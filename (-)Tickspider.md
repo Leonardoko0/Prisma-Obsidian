@@ -89,6 +89,7 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Fraxinus: Cria um cortina de fumaça nos tiles afetados. Alvos dentro da cortina são considerados cegos e furtivos  
 
 **LV 14, Mater:** O núcleo lhe mostrou como é ser a mãe de tudo isso... Desbloqueie novos Elementos. Além disso você pode gastar 1pp para trocar a posição de duas Aranhas na fila
+- Potestas:
 - 
 
 **LV 20, Mundus:** 
