@@ -85,8 +85,8 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Perna Congelada: Seu movimento é cortado em 3m, Gaste uma Ação de movimento para retirar o gelo e terminar o efeito.
 
 **LV 9, Fructus:** O núcleo dissonante lhe mostrou o fruto da beleza das coisas. Desbloqueie novos Elementos.
-- Vitrum: Causa +1d6 de sagramento e aplica Sangramento
-- Fraxinus: Cria um cortina de fumaça 
+- Vitrum: Causa +1d6 de sangramento e aplica Sangramento
+- Fraxinus: Cria um cortina de fumaça nos tiles afetados. Alvos dentro da cortina são considerados cegos e furtivos  
 
 **LV 14, :** 
 
