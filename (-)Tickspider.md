@@ -79,14 +79,14 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 
 **LV 3, Elementalis:** Você não pode escolher mais escolher qual tipo de Aranha você jogará. O jogador faz alguns modelos de Aranhas com Elemento e Modo, essas Aranhas vão ter a ordem de arremesso aleatorizada. 5 modelos mínimos
 - Ignis: Causa +1d6 de fogo e todos os tiles na área começam a pegar fogo. Terminar a rodada nesses tiles causam 1d6 fogo. O dano é aumentado em 1d6 no nível 10
-- Glacies: Causa alvos acertados com pernas congeladas.
+- Glacies: Causa pernas congeladas em alvos acertados
 - Antlia: Aumenta o dano em 2d6. O dano é aumentado em 2d6 no nível 10. Aranhas com essa modificação custam 1PP extra 
 
 - Perna Congelada: Seu movimento é cortado em 3m, Gaste uma Ação de movimento para retirar o gelo e terminar o efeito.
 
 **LV 9, Fructus:** O núcleo dissonante lhe mostrou o fruto da beleza das coisas. Desbloqueie novos Elementos.
 - Vitrum: Causa +1d6 de sagramento e aplica Sangramento
-- Fraxinus: Causa 
+- Fraxinus: Cria um cortina de fumaça 
 
 **LV 14, :** 
 
