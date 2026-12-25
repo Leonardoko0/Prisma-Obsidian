@@ -77,10 +77,10 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 ## Materia Energiam Praebens
 Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talvez se torne arte
 
-**LV 3, Elementalis:** Você não pode escolher mais escolher qual tipo de Aranha você jogará. O jogador faz alguns modelos de Aranhas com Elemento e Modo, essas Aranhas vão ter a ordem de arremesso aleatorizada.
-- Ignis
-- Glacies
-- Explosio
+**LV 3, Elementalis:** Você não pode escolher mais escolher qual tipo de Aranha você jogará. O jogador faz alguns modelos de Aranhas com Elemento e Modo, essas Aranhas vão ter a ordem de arremesso aleatorizada. 5 modelos mínimos
+- Ignis: Causa +1d6 de fogo e todos os tiles 
+- Glacies:
+- Antlia:
 
 **LV 9, :** 
 
