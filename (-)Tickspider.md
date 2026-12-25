@@ -77,7 +77,7 @@ A tecnologia experimental do Paragon mostrou que é possível copiar um corpo f�
 ## Materia Energiam Praebens
 Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talvez se torne arte
 
-**LV 3, :**  
+**LV 3, Elementalis:** 
 
 **LV 9, :** 
 
