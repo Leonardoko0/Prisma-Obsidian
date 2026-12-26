@@ -88,12 +88,12 @@
             }
           },
           {
-            "id": "1e18deab289f2763",
+            "id": "ed6051f995c3ef7e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rpg/Inimigos/Reikgon.md",
+                "file": "Etérios.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -101,11 +101,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Reikgon"
+              "title": "Etérios"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -257,12 +257,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "1e18deab289f2763",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
-    "Apostle.md",
-    "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
+    "Etérios.md",
     "Crosslink.md",
+    "Apostle.md",
+    "Rpg/Inimigos/Reikgon.md",
+    "(-)Tickspider.md",
     "Rpg/Personagens/Background.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Armas.md",
@@ -284,8 +286,6 @@
     "Cenas Furtivas (Fazer Cartas).md",
     "Hivemind.md",
     "Pasted image 20261219115750.png",
-    "Sovereign.md",
-    "Cenas Investigativas (Fazer Cartas).md",
     "Pasted image 20261217235220.png",
     "Pasted image 20261217214220.png",
     "Robô Mantega.png",
