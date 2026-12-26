@@ -144,7 +144,7 @@ Ação: Morte
 Efeito: Após uma rodadas uma área de 10 tiles é coberta com uma explosão que apaga qualquer coisa com seus 40d20 de dano. Um alvo acertado pode realizar um salvaguarda de agilidade para evitar metade do dano (DT 25)
 Efeito extra: O jogador controlando o robô é expelido e é arremessado 6m para trás
 # Pontos Ímpeto (π)
-## PARAGON Ticks:
+## PARAGON Ticks: Aranhas Piscantes
 ## MindFlayer:
 ## Materia Energiam Praebens:
 ## Uso Cabeça:

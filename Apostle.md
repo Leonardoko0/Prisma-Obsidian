@@ -161,7 +161,6 @@ Você recebe vantagem ao acertar um alvo que esteja "Coberto por Sangue Preto"
  - Custo: 1π
 - Alcance: Toque
 - Efeito: Em uma cena Furtiva, você pode tocar em um corpo que você tenha matado e então você receberá um deslumbre de algum local que o mesmo já passou e junto com isso a informação de onde estão um ou mais inimigos.
-
 ## Seal of Reikala: Corpo Vivo
 Você alimenta uma pobre alma com seu sangue pútrido e sombrio na esperança que ela conte algo a ti
  - Custo: 1π
