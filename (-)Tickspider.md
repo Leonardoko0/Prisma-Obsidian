@@ -94,7 +94,7 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Proiectio: Causa -1dado de dano. A explosão se torna um ataque elétrico que ricocheteia entre inimigos. O ataque salta de um alvo para o outro que estejam em uma distância de no máximo 7,5m. O ataque não pode ricochetear para um alvo já acertado. Custa 1pp extra
 
 **LV 20, Mundus:** Os planos se estendem para fora da dissonância. Você pode escolher a ordem das Aranhas. Além disso você pode usar dois tipos supremos de Elementos.
-- Aether: Todo o dano é trocado para Éter. 3 efeitos são escolhidos aleatoriamente e entram em prática. Alguns efeitos Conjuntos criam Misturas perigosas
+- Aether: Todo o dano é trocado para Éter. 3 efeitos são escolhidos aleatoriamente e entram em prática (Carnalis não entra nesse efeito). Alguns efeitos Conjuntos criam Misturas perigosas
 - Mistura Eletróveneno: (Proiectio+Proiectio+Qualquer) O choque elétrico envenena alvos causando 2d6 veneno nas próximas 1d6 rodadas
 - Mistura
 - Carnalis:
