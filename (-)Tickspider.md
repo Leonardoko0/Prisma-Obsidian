@@ -126,5 +126,10 @@ Arma de Dardo
 - Ataque Comum
 Ação: Ação Padrão
 Alcance: 12m
-Dano: 12d6
+Dano: 12d6 explosivo
 - Movimento
+Ação: Movimento
+Distância: 15m
+Efeito: Alvos que estiverem em seu caminho recebem 6d4 explosivo
+- Batida no Chão
+- 
