@@ -141,4 +141,4 @@ Dano: 20d12 Impacto
 Efeito Adicional: Recebe 25 pontos de dano 
 - Auto Destruição
 Ação: Morte
-Efeito: Após uma rodadas uma área de 10 tiles é coberta com uma explosão que apaga qualquer coisa com seus 40d20 de dano. Um alvo acertado pode realizar um salva guarda 
+Efeito: Após uma rodadas uma área de 10 tiles é coberta com uma explosão que apaga qualquer coisa com seus 40d20 de dano. Um alvo acertado pode realizar um salvaguarda de agilidade para evitar metade do dano (DT 25)
