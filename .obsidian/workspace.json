@@ -86,9 +86,26 @@
               "icon": "lucide-file",
               "title": "Apostle"
             }
+          },
+          {
+            "id": "f89d920fa827f68f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Personagens/Background.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Background"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -240,11 +257,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6c069b378749a1ec",
+  "active": "f89d920fa827f68f",
   "lastOpenFiles": [
+    "(-)Tickspider.md",
     "Apostle.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
-    "(-)Tickspider.md",
     "Crosslink.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Regras/Armadura.md",
