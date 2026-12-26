@@ -88,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -240,12 +240,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "218f00f2908eeb05",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
+    "Apostle.md",
     "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
     "Crosslink.md",
-    "Apostle.md",
     "Rpg/Personagens/Background.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Armas.md",
