@@ -76,7 +76,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rpg/Personagens/Aparatos.md",
+                "file": "Rpg/Personagens/Raça.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -84,7 +84,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Aparatos"
+              "title": "Raça"
             }
           },
           {
@@ -276,8 +276,9 @@
   },
   "active": "8c0289f639359693",
   "lastOpenFiles": [
-    "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Criação De Personagem.md",
+    "Rpg/Personagens/Equipamento.md",
+    "Rpg/Personagens/Aparatos.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Armas.md",
     "Apostle.md",
@@ -290,7 +291,6 @@
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Traits.md",
-    "Rpg/Personagens/Aparatos.md",
     "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Background.md",
     "Riskrunner.md",
