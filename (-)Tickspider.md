@@ -118,6 +118,6 @@ Arma de Dardo
 - Alcance: 6m
 - Balas: 3
 
-**LV 14, :** 
+**LV 14, Aranha Montada:** Ao atirar 2 Aranhas (uma Seeker e uma Trapper) Coloque uma montada em cima da outra. Assim ambas vão se mover o movimento de um Seeker e explodir duas vezes 
 
 **LV 20, :** 
