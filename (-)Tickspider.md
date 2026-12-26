@@ -113,7 +113,10 @@ Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Quem
 **LV 9, Armamento embutido:** Agora as Aranhas podem vir com armas de dardos com balas venenos. "Wow"
 - Arma de Dardo: Gaste 1pp para colocar uma arma montada na próxima Aranha colocada.
 Arma de Dardo
-- Dano 2d6+ 1d6 
+- Dano 2d6+ 1d6 no final da próxima rodada
+- Acerto: 1d20+4
+- Alcance: 6m
+- Balas: 3
 
 **LV 14, :** 
 
