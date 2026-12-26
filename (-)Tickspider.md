@@ -105,7 +105,8 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Quem diria que um par de ferramentas, algumas porcas e sangue de barata para mexer em explosivos fariam armas logicamente mais efetivas 
 
 **LV 3, Perninhas aparte:** Você criou pernas mecânicas para as Aranhas de forma que não sobreaqueça o sistema.
-- Seeker Mortais: Gaste +1pp ao lançar, O Seeker vai andar 4,5m extras
+- Seeker Mortais: Gaste +1pp ao lançar, O Seeker vai andar 4,5m extras ao se mover.
+- Trapper Nervoso: Gaste +1pp ao lançar. Agora o Trapper pode se mover 1,5m por rodada
 
 **LV 9, :** 
 
