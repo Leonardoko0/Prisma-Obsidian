@@ -88,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -240,13 +240,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "218f00f2908eeb05",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
+    "Rpg/Personagens/Nômade.md",
+    "Crosslink.md",
+    "Apostle.md",
     "Rpg/Personagens/Background.md",
     "(-)Tickspider.md",
-    "Apostle.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
-    "Crosslink.md",
     "Rpg/Personagens/Armas.md",
     "Rpg/Regras/Armadura.md",
     "Rpg/Personagens/Traits.md",
@@ -255,7 +256,6 @@
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Aparatos.md",
     "Tipo de Danos.md",
-    "Rpg/Personagens/Nômade.md",
     "Drifter.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",

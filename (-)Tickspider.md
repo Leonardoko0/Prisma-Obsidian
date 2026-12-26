@@ -137,3 +137,4 @@ Efeito: Alvos que estiverem em seu caminho recebem 6d4 explosivo
 Ação: Completa
 Alcance: Adjacente
 Dano: 20d12 Impacto
+Efeito Adicional: recebe  
