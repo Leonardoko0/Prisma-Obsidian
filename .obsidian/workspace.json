@@ -86,9 +86,26 @@
               "icon": "lucide-file",
               "title": "Raça"
             }
+          },
+          {
+            "id": "218f00f2908eeb05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Apostle.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Apostle"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -240,8 +257,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "8c0289f639359693",
+  "active": "218f00f2908eeb05",
   "lastOpenFiles": [
+    "Rpg/Personagens/Raça.md",
     "(-)Tickspider.md",
     "Tipo de Danos.md",
     "Rpg/Personagens/Nômade.md",
@@ -249,7 +267,6 @@
     "Drifter.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
-    "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Aparatos.md",
