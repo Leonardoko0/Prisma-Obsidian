@@ -111,7 +111,9 @@ Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Quem
 - Pulo de Aranha: Gaste +1pp ao lançar, uma vez escolha para essa Aranha realizar um pulo de 4,5m para qualquer direção
 
 **LV 9, Armamento embutido:** Agora as Aranhas podem vir com armas de dardos com balas venenos. "Wow"
-- Arma de Dardo
+- Arma de Dardo: Gaste 1pp para colocar uma arma montada na próxima Aranha colocada.
+Arma de Dardo
+- Dano 2d6+ 1d6 
 
 **LV 14, :** 
 
