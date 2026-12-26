@@ -86,9 +86,26 @@
               "icon": "lucide-file",
               "title": "Apostle"
             }
+          },
+          {
+            "id": "5ca05eba047601db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Personagens/Vestimentas e Armaduras.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Vestimentas e Armaduras"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -240,8 +257,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6c069b378749a1ec",
+  "active": "5ca05eba047601db",
   "lastOpenFiles": [
+    "(-)Tickspider.md",
     "Crosslink.md",
     "Apostle.md",
     "Rpg/Personagens/Armas.md",
@@ -252,7 +270,6 @@
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Aparatos.md",
-    "(-)Tickspider.md",
     "Tipo de Danos.md",
     "Rpg/Personagens/Nômade.md",
     "Drifter.md",
