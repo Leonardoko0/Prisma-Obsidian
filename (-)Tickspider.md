@@ -103,7 +103,8 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Carnalis: O dano é aumentado em 4dados do mesmo tipo e pode realizar críticos. (10/2x)
 ## Uso Cabeça
 Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Quem diria que um par de ferramentas, algumas porcas e sangue de barata para mexer em explosivos fariam armas logicamente mais efetivas 
-**LV 3, :** 
+
+**LV 3, Perninhas aparte:** Você criou pernas mecânicas para as Aranhas de fo 
 
 **LV 9, :** 
 
