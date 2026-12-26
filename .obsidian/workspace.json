@@ -103,9 +103,26 @@
               "icon": "lucide-file",
               "title": "Apostle"
             }
+          },
+          {
+            "id": "18c5229725417c3d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Personagens/Armas.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Armas"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -257,8 +274,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "218f00f2908eeb05",
+  "active": "18c5229725417c3d",
   "lastOpenFiles": [
+    "Apostle.md",
     "Rpg/Personagens/Raça.md",
     "(-)Tickspider.md",
     "Tipo de Danos.md",
@@ -276,7 +294,6 @@
     "Riskrunner.md",
     "Rpg/Personagens/Criação De Personagem.md",
     "Lista de Oq Fazer.md",
-    "Apostle.md",
     "Rpg/Personagens/Equipamento.md",
     "Berserker.md",
     "Rpg/Personagens/Atributos.md",
