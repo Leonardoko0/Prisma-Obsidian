@@ -108,7 +108,7 @@ Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Quem
 - Seeker Mortais: Gaste +1pp ao lançar, O Seeker vai andar 4,5m extras ao se mover.
 - Trapper Nervoso: Gaste +1pp ao lançar. Agora o Trapper pode se mover 1,5m por rodada
 
-- Pulo
+- Pulo de Aranha: Gaste +1pp ao lançar, uma vez escolha para essa Aranha realizar um pulo de 4,5m para qualquer direção
 
 **LV 9, :** 
 
