@@ -120,4 +120,4 @@ Arma de Dardo
 
 **LV 14, Aranha Montada:** Ao atirar 2 Aranhas (uma Seeker e uma Trapper) Coloque uma montada em cima da outra. Assim ambas vão se mover o movimento de um Seeker e explodir juntas causando uma grande quantidade de dano 
 
-**LV 20, :** 
+**LV 20, Grande Robô Aranha Aniquilador Mortífero (G.R.A.A.M):**  
