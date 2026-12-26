@@ -86,9 +86,26 @@
               "icon": "lucide-file",
               "title": "Apostle"
             }
+          },
+          {
+            "id": "1e18deab289f2763",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Inimigos/Reikgon.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Reikgon"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -240,10 +257,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "218f00f2908eeb05",
+  "active": "1e18deab289f2763",
   "lastOpenFiles": [
-    "(-)Tickspider.md",
     "Apostle.md",
+    "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
     "Crosslink.md",
     "Rpg/Personagens/Background.md",
