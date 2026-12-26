@@ -86,26 +86,9 @@
               "icon": "lucide-file",
               "title": "Apostle"
             }
-          },
-          {
-            "id": "5ca05eba047601db",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Vestimentas e Armaduras.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Vestimentas e Armaduras"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -257,13 +240,13 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "5ca05eba047601db",
+  "active": "218f00f2908eeb05",
   "lastOpenFiles": [
+    "Rpg/Personagens/Vestimentas e Armaduras.md",
     "(-)Tickspider.md",
     "Crosslink.md",
     "Apostle.md",
     "Rpg/Personagens/Armas.md",
-    "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Regras/Armadura.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Criação De Personagem.md",
