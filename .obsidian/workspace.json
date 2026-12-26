@@ -104,8 +104,7 @@
               "title": "Etérios"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -257,10 +256,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6c069b378749a1ec",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
-    "Rpg/Personagens/Nômade.md",
     "(-)Tickspider.md",
+    "Rpg/Personagens/Nômade.md",
     "Apostle.md",
     "Etérios.md",
     "Crosslink.md",
