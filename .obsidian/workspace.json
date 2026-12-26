@@ -86,60 +86,9 @@
               "icon": "lucide-file",
               "title": "Apostle"
             }
-          },
-          {
-            "id": "18c5229725417c3d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Armas.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Armas"
-            }
-          },
-          {
-            "id": "b3e636b5f9756804",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Vestimentas e Armaduras.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Vestimentas e Armaduras"
-            }
-          },
-          {
-            "id": "fc43708146a2f675",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Regras/Armadura.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Armadura"
-            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -291,20 +240,21 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "fc43708146a2f675",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
-    "Rpg/Personagens/Vestimentas e Armaduras.md",
+    "Crosslink.md",
     "Apostle.md",
+    "Rpg/Personagens/Armas.md",
+    "Rpg/Personagens/Vestimentas e Armaduras.md",
+    "Rpg/Regras/Armadura.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Criação De Personagem.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Aparatos.md",
-    "Rpg/Personagens/Armas.md",
     "(-)Tickspider.md",
     "Tipo de Danos.md",
     "Rpg/Personagens/Nômade.md",
-    "Crosslink.md",
     "Drifter.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
@@ -319,7 +269,6 @@
     "Pasted image 20261219115750.png",
     "Sovereign.md",
     "Cenas Investigativas (Fazer Cartas).md",
-    "Habilidades Fora de Combate.md",
     "Pasted image 20261217235220.png",
     "Pasted image 20261217214220.png",
     "Robô Mantega.png",
