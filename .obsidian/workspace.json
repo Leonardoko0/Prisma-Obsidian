@@ -120,8 +120,26 @@
               "icon": "lucide-file",
               "title": "Vestimentas e Armaduras"
             }
+          },
+          {
+            "id": "fc43708146a2f675",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Regras/Armadura.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Armadura"
+            }
           }
-        ]
+        ],
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -273,7 +291,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "129fdb495341a08d",
+  "active": "fc43708146a2f675",
   "lastOpenFiles": [
     "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Apostle.md",
