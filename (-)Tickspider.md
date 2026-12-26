@@ -97,7 +97,7 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Aether: Todo o dano é trocado para Éter. 3 efeitos são escolhidos aleatoriamente e entram em prática (Carnalis não entra nesse efeito). Alguns efeitos Conjuntos criam Misturas perigosas
 - Mistura Eletróveneno: (Proiectio+Proiectio+Qualquer) O choque elétrico envenena alvos causando 2d6 veneno nas próximas 1d6 rodadas
 - Mistura Vidromagmático: (Vitrum+Fraxinus+Ignis) Uma área de 2 tiles ao redor da explosão é coberta com cinzas, vidro e fogo. qualquer um que termine sua rodada dentro desses tiles recebe 4d6 fogo + 2d6 Sangramento + Cego por 1d2 rodadas
-- Mistura PlasmaBoom:  ()
+- Mistura PlasmaBoom: (Potestas+Antlia+Qualquer) A explosão se torna massiva e ocupa uma área de 4 til 
 - Carnalis:
 ##
 
