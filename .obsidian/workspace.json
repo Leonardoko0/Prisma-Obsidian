@@ -71,23 +71,6 @@
             }
           },
           {
-            "id": "8c0289f639359693",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Traits.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Traits"
-            }
-          },
-          {
             "id": "218f00f2908eeb05",
             "type": "leaf",
             "state": {
@@ -274,8 +257,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "8c0289f639359693",
+  "active": "218f00f2908eeb05",
   "lastOpenFiles": [
+    "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Criação De Personagem.md",
     "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Equipamento.md",
@@ -290,7 +274,6 @@
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
     "Rpg/Personagens/Vestimentas e Armaduras.md",
-    "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Background.md",
     "Riskrunner.md",
