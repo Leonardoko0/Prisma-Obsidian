@@ -121,7 +121,7 @@ Arma de Dardo
 **LV 14, Aranha Montada:** Ao atirar 2 Aranhas (uma Seeker e uma Trapper) Coloque uma montada em cima da outra. Assim ambas vão se mover o movimento de um Seeker e explodir juntas causando uma grande quantidade de dano 
 
 **LV 20, Grande Robô Aranha Aniquilador Mortífero (G.R.A.A.M):** Você descobriu que é bem mais legal quando tem uma Aranha gigante que persegue seus inimigos do que várias Aranhas suicidas.
-Você deve gastar 10PP e passar 1 rodadas completas criando essa criatura. Quando cumprir os requisitos, você adentra a Ara
+Você deve gastar 10PP e passar 1 rodadas completas criando essa criatura. Quando cumprir os requisitos, você adentra a Aranha e começa a controlar
 
 **(G.R.A.A.M)**
 - Vida: 200
@@ -141,4 +141,4 @@ Dano: 20d12 Impacto
 Efeito Adicional: Recebe 25 pontos de dano 
 - Auto Destruição
 Ação: Morte
-Efeito: Após uma rodadas uma área de 10 tiles é coberta com uma explosão que apaga qualquer coisa com seus 40d20 de dano
+Efeito: Após uma rodadas uma área de 10 tiles é coberta com uma explosão que apaga qualquer coisa com seus 40d20 de dano. Um alvo acertado pode realizar um salva guarda 
