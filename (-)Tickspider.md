@@ -122,5 +122,9 @@ Arma de Dardo
 
 **LV 20, Grande Robô Aranha Aniquilador Mortífero (G.R.A.A.M):** Você descobriu que é bem mais legal quando tem uma Aranha gigante que persegue seus inimigos do que várias Aranhas suicidas
 
-(G.R.A.A.M)
-- Ataque Comum: Açã
+**(G.R.A.A.M)**
+- Ataque Comum
+Ação: Ação Padrão
+Alcance: 12m
+Dano: 12d6
+- Movimento
