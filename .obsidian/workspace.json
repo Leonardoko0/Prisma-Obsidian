@@ -69,9 +69,26 @@
               "icon": "lucide-file",
               "title": "(-)Tickspider"
             }
+          },
+          {
+            "id": "8c0289f639359693",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rpg/Personagens/Raça.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Raça"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -223,10 +240,10 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6c069b378749a1ec",
+  "active": "8c0289f639359693",
   "lastOpenFiles": [
-    "Tipo de Danos.md",
     "(-)Tickspider.md",
+    "Tipo de Danos.md",
     "Rpg/Personagens/Nômade.md",
     "Crosslink.md",
     "Drifter.md",
