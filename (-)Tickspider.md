@@ -101,8 +101,8 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Mistura ChoqueElemental: (Ignis+Glacies+Proiectio) Alvos acetados não podem se mexer e queimam em eletricidade e fogo recebendo 6d8 de dano meio a meio de fogo e elétrico no final de sua próxima rodada.
 
 - Carnalis: O dano é aumentado em 4dados do mesmo tipo e pode realizar críticos. (10/2x)
-##
-
+## Uso Cabeça
+Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Q
 **LV 3, :** 
 
 **LV 9, :** 
