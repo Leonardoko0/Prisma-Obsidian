@@ -121,8 +121,7 @@
               "title": "Vestimentas e Armaduras"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -274,8 +273,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "b3e636b5f9756804",
+  "active": "129fdb495341a08d",
   "lastOpenFiles": [
+    "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Apostle.md",
     "Rpg/Personagens/Traits.md",
     "Rpg/Personagens/Criação De Personagem.md",
@@ -290,7 +290,6 @@
     "Drifter.md",
     "Rpg/Personagens/Arbiter.md",
     "Rpg/Personagens/Artilherista.md",
-    "Rpg/Personagens/Vestimentas e Armaduras.md",
     "Rpg/Personagens/Itens Gerais.md",
     "Rpg/Personagens/Background.md",
     "Riskrunner.md",
