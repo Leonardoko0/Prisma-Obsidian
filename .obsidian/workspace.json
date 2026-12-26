@@ -76,7 +76,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rpg/Personagens/Raça.md",
+                "file": "Rpg/Personagens/Traits.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -84,7 +84,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Raça"
+              "title": "Traits"
             }
           },
           {
@@ -277,9 +277,9 @@
   "active": "8c0289f639359693",
   "lastOpenFiles": [
     "Rpg/Personagens/Criação De Personagem.md",
+    "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Equipamento.md",
     "Rpg/Personagens/Aparatos.md",
-    "Rpg/Personagens/Raça.md",
     "Rpg/Personagens/Armas.md",
     "Apostle.md",
     "(-)Tickspider.md",
