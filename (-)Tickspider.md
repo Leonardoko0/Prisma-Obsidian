@@ -87,13 +87,15 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 **LV 9, Fructus:** O núcleo dissonante lhe mostrou o fruto da beleza das coisas. Desbloqueie novos Elementos.
 - Vitrum: Causa +1d6 de sangramento e aplica Sangramento
 - Fraxinus: Cria um cortina de fumaça nos tiles afetados. Alvos dentro da cortina são considerados cegos e furtivos  
+- Venemus: 
 
 **LV 14, Mater:** O núcleo lhe mostrou como é ser a mãe de tudo isso... Desbloqueie novos Elementos. Além disso você pode gastar 1pp para trocar a posição de duas Aranhas na fila
 - Potestas: Muda o dano para plasma. Invés de explodir em todos os tiles adjacentes a Aranha explode para frente em uma linha de 4 tiles saindo dela
 - Proiectio: Causa -1dado de dano. A explosão se torna um ataque elétrico que ricocheteia entre inimigos. O ataque salta de um alvo para o outro que estejam em uma distância de no máximo 7,5m. O ataque não pode ricochetear para um alvo já acertado. Custa 1pp extra
 
 **LV 20, Mundus:** Os planos se estendem para fora da dissonância. Você pode escolher a ordem das Aranhas. Além disso você pode usar dois tipos supremos de Elementos.
-- Aether: Todo o dano é trocado para Éter. 3 efeitos são escolhidos aleatoriamente e entram em prática
+- Aether: Todo o dano é trocado para Éter. 3 efeitos são escolhidos aleatoriamente e entram em prática. Alguns efeitos Conjuntos criam Misturas perigosas
+- Mistura 
 - Carnalis:
 ##
 
