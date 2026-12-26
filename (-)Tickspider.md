@@ -90,7 +90,7 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 
 **LV 14, Mater:** O núcleo lhe mostrou como é ser a mãe de tudo isso... Desbloqueie novos Elementos. Além disso você pode gastar 1pp para trocar a posição de duas Aranhas na fila
 - Potestas: Muda o dano para plasma. Invés de explodir em todos os tiles adjacentes a Aranha explode para frente em uma linha de 4 tiles saindo dela
-- Proiectio: Causa -1dado de dano. 
+- Proiectio: Causa -1dado de dano. A explosão se torna um ataque elétrico que ricocheteia entre inimigos. O ataque salta de um alvo para o outro que estejam em uma distância de no máximo 
 
 **LV 20, Mundus:** 
 ##
