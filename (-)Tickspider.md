@@ -137,4 +137,7 @@ Efeito: Alvos que estiverem em seu caminho recebem 6d4 explosivo
 Ação: Completa
 Alcance: Adjacente
 Dano: 20d12 Impacto
-Efeito Adicional: recebe  
+Efeito Adicional: Recebe 25 pontos de dano 
+- Auto Destruição
+Ação: Morte
+Efeito: Após duas rodadas uma área de 10 tiles 
