@@ -108,6 +108,8 @@ Você pensou um pouco melhor do que os pesquisadores que fizeram essa arma. Quem
 - Seeker Mortais: Gaste +1pp ao lançar, O Seeker vai andar 4,5m extras ao se mover.
 - Trapper Nervoso: Gaste +1pp ao lançar. Agora o Trapper pode se mover 1,5m por rodada
 
+- Pulo
+
 **LV 9, :** 
 
 **LV 14, :** 
