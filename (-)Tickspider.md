@@ -92,7 +92,9 @@ Os componentes usados pelo Paragon podem ser modificados facilmente....Isso talv
 - Potestas: Muda o dano para plasma. Invés de explodir em todos os tiles adjacentes a Aranha explode para frente em uma linha de 4 tiles saindo dela
 - Proiectio: Causa -1dado de dano. A explosão se torna um ataque elétrico que ricocheteia entre inimigos. O ataque salta de um alvo para o outro que estejam em uma distância de no máximo 7,5m. O ataque não pode ricochetear para um alvo já acertado. Custa 1pp extra
 
-**LV 20, Mundus:** Os planos se estendem para fora da dissonância. Você pode escolher a ordem das Aranhas
+**LV 20, Mundus:** Os planos se estendem para fora da dissonância. Você pode escolher a ordem das Aranhas. Além disso você pode usar dois tipos supremos de Elementos.
+- Aether
+- 
 ##
 
 **LV 3, :** 
