@@ -145,9 +145,9 @@ Efeito: Após uma rodadas uma área de 10 tiles é coberta com uma explosão que
 Efeito extra: O jogador controlando o robô é expelido e é arremessado 6m para trás
 # Pontos Ímpeto (π)
 ## PARAGON Ticks: Aranhas Piscantes
- 
+Algumas Aranhas chamam bem mais atenção que outras. Se beneficie disso
  - Custo: 1π
-- Alcance: 9m. Cena de Furtividade
+- Alcance: 12m. Cena de Furtividade
 - Efeito: Você atira uma caixinha de música 9m adiante. Você faz uma ação de Criar Distração e recupera 2d20+2xBonus de Sombra. 
 ## MindFlayer:
 ## Materia Energiam Praebens:
