@@ -148,7 +148,7 @@ Efeito extra: O jogador controlando o robô é expelido e é arremessado 6m para
 Algumas Aranhas chamam bem mais atenção que outras. Se beneficie disso
  - Custo: 1π
 - Alcance: 12m. Cena de Furtividade
-- Efeito: Você atira uma caixinha de música 9m adiante. Você faz uma ação de Criar Distração e recupera 2d20+2xBonus de Sombra. 
+- Efeito: Você atira uma Aranha 12m adiante. Você faz uma ação de Criar Distração e leva um alvo para outro cômodo.  recupera 1d20+Bonus de Sombra. 
 ## MindFlayer:
 ## Materia Energiam Praebens:
 ## Uso Cabeça:
