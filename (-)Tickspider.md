@@ -155,4 +155,4 @@ Algumas Aranhas chamam bem mais atenção que outras. Se beneficie disso
 A clássica gambiarra de colocar uma camera colada com fita em uma Aranha
  - Custo: 1π
 - Alcance: Cena/Cena de Furtividade
-- Efeito: Você atira uma Aranha com camera q
+- Efeito: Você atira uma Aranha com camera que se move 12m por rodada. Você pode ver pelos olhos da sua Aranha
