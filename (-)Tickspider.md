@@ -150,7 +150,11 @@ Algumas Aranhas chamam bem mais atenção que outras. Se beneficie disso
 - Alcance: 12m. Cena de Furtividade
 - Efeito: Você atira uma Aranha 12m adiante. Você faz uma ação de Criar Distração e leva um alvo para outro cômodo.  recupera 1d20+Bonus de Sombra. 
 ## MindFlayer: Ilusão
-Uma Aranha que solta um hol
+Uma Aranha que solta um holograma de qualquer coisa
+- Custo: 1π
+- Alcance: 12m
+- Efeito: Você atira uma Aranha 12m adiante. Você faz uma ação de Criar Distração e leva um alvo para outro cômodo.  recupera 1d20+Bonus de Sombra. 
+
 ## Materia Energiam Praebens:
 ## Uso Cabeça: Camera Montada
 A clássica gambiarra de colocar uma camera colada com fita em uma Aranha
