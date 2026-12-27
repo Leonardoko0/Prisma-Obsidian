@@ -88,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -240,11 +240,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "07ed72be30fa2aed",
+  "active": "6c069b378749a1ec",
   "lastOpenFiles": [
+    "Crosslink.md",
     "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
-    "Crosslink.md",
     "Apostle.md",
     "Etérios.md",
     "Rpg/Inimigos/Reikgon.md",
