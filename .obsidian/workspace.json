@@ -37,23 +37,6 @@
             }
           },
           {
-            "id": "9a085206ae94df2b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rpg/Personagens/Nômade.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Nômade"
-            }
-          },
-          {
             "id": "6c069b378749a1ec",
             "type": "leaf",
             "state": {
@@ -105,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -257,11 +240,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "6c069b378749a1ec",
+  "active": "07ed72be30fa2aed",
   "lastOpenFiles": [
-    "Crosslink.md",
     "(-)Tickspider.md",
     "Rpg/Personagens/Nômade.md",
+    "Crosslink.md",
     "Apostle.md",
     "Etérios.md",
     "Rpg/Inimigos/Reikgon.md",
